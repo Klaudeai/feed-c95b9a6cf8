@@ -90,3 +90,5 @@ event_id,at,type,type_name,manager,player,player_id,amount,matchday,detail
 13523310523,2026-11-29T14:31:21Z,22,login_bonus,Kai,,,100000,119,
 13526177875,2026-11-29T23:01:47Z,22,login_bonus,Kai,,,100000,120,
 13535342431,2026-11-30T17:54:28Z,17,spieltagssieger,Aaron,,,,11,
+13541432599,2026-11-30T18:24:28Z,26,erfolg,Kai,,,,,Top scorer
+13541432362,2026-11-30T18:24:28Z,26,erfolg,Kai,,,,,Match day points silver
