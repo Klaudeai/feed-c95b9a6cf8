@@ -1256,3 +1256,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13528369153,2026-11-30T05:42:31Z,kauf,Jeltsch,7349,Stuttgart,nico,,8989800,8573242,416558,4.9,history_players_naeherung
 13529806078,2026-11-30T09:11:27Z,kauf,Gyamerah,859,Elversberg,nico,,3465600,3091539,374061,12.1,history_players_naeherung
 13530864373,2026-11-30T12:27:18Z,verkauf,Lochoshvili,8001,Köln,,Aaron,4980942,5303582,-322640,-6.1,history_players_naeherung
+13531674388,2026-11-30T15:09:16Z,verkauf,Aouchiche,13448,Schalke,,Paul Block,11226266,11102951,123315,1.1,history_players_naeherung
