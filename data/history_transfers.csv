@@ -1253,3 +1253,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13522670992,2026-11-29T12:37:16Z,kauf,Beier,2714,Dortmund,Paul Block,,26589999,23629427,2960572,12.5,history_players_naeherung
 13523597197,2026-11-29T15:21:02Z,kauf,Estève,15376,Leipzig,Paul Block,,5656999,3606157,2050842,56.9,history_players_naeherung
 13524181216,2026-11-29T17:05:59Z,verkauf,Müller,1910,Freiburg,,Kai,1445183,1921967,-476784,-24.8,history_players_naeherung
+13528369153,2026-11-30T05:42:31Z,kauf,Jeltsch,7349,Stuttgart,nico,,8989800,8573242,416558,4.9,history_players_naeherung
