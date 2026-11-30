@@ -125,4 +125,4 @@ player_id,player,team,position,bid_amount,market_value_at_bid,bid_vs_mv_pct,comp
 1012,Edin Džeko,Schalke,ST,1099666,1072540,2.5,1,2026-11-25T12:50:00+00:00,2026-11-25T11:01:17+00:00,2026-11-25T11:30:58+00:00,gewonnen,2026-11-25T12:50:57Z,1099666,ich,eigener Kauf in squad.json gefunden
 1954,Bernardo,Hoffenheim,ABW,2349963,2347056,0.1,1,2026-11-25T18:20:00+00:00,2026-11-25T11:01:17+00:00,2026-11-25T12:59:49+00:00,verloren,2026-11-25T18:20:24Z,5500000,nico,Kauf durch anderen Manager im Transfer-Archiv gefunden
 4563,Loïc Badé,Leverkusen,ABW,4727777,4724143,0.1,1,2026-11-25T11:14:00+00:00,2026-11-25T11:01:17+00:00,2026-11-25T11:01:17+00:00,verloren,2026-11-25T11:14:51Z,4800000,1. FC Infantino,Kauf durch anderen Manager im Transfer-Archiv gefunden
-2764,Yannik Keitel,Augsburg,MF,5477333,4743722,15.5,1,2026-11-30T17:33:00+00:00,2026-11-30T12:31:10+00:00,2026-11-30T12:31:10+00:00,offen,,,,
+2764,Yannik Keitel,Augsburg,MF,5477333,4743722,15.5,1,2026-11-30T17:33:00+00:00,2026-11-30T12:31:10+00:00,2026-11-30T12:31:10+00:00,gewonnen,2026-11-30T17:33:27Z,5477333,ich,eigener Kauf in squad.json gefunden
