@@ -1260,3 +1260,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13531971862,2026-11-30T16:09:37Z,kauf,Reitz,2897,Leipzig,nico,,8989000,8601873,387127,4.5,history_players_naeherung
 13533069400,2026-11-30T17:33:28Z,kauf,Keitel,2764,Augsburg,Kai,,5477333,4381199,1096134,25.0,history_players_naeherung
 13552167376,2026-12-01T16:36:10Z,kauf,Stiller,2694,Stuttgart,Paul Block,,29456999,22109903,7347096,33.2,history_players_naeherung
+13553321365,2026-12-01T18:28:02Z,verkauf,Kimmich,1685,Bayern,,Jonnhji,59721247,59721247,0,0.0,history_players_naeherung
