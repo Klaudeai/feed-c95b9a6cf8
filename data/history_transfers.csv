@@ -1262,3 +1262,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13552167376,2026-12-01T16:36:10Z,kauf,Stiller,2694,Stuttgart,Paul Block,,29456999,22109903,7347096,33.2,history_players_naeherung
 13553321365,2026-12-01T18:28:02Z,verkauf,Kimmich,1685,Bayern,,Jonnhji,59721247,59721247,0,0.0,history_players_naeherung
 13559193577,2026-12-02T12:00:58Z,kauf,Deman,7282,Bremen,Aaron,,11312564,11299639,12925,0.1,history_players_naeherung
+13561164613,2026-12-02T18:20:34Z,kauf,Backhaus,3218,Freiburg,1. FC Infantino,Jonnhji,11000000,10168202,831798,8.2,history_players_naeherung
