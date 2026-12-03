@@ -1267,3 +1267,5 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13562878462,2026-12-02T23:19:34Z,kauf,Ebnoutalib,10004,Frankfurt,Felix,,24888899,23394322,1494577,6.4,history_players_naeherung
 13563248002,2026-12-03T00:24:48Z,verkauf,Dina Ebimbe,4406,Schalke,,Jonnhji,4088832,4099356,-10524,-0.3,history_players_naeherung
 13564299322,2026-12-03T04:13:54Z,kauf,Marino,3336,Paderborn,Kai,,7223500,6512886,710614,10.9,history_players_naeherung
+13564873270,2026-12-03T05:45:47Z,kauf,Ndiaye,12314,Bayern,Kai,,3433533,2053373,1380160,67.2,history_players_naeherung
+13564994197,2026-12-03T05:58:05Z,kauf,Amaimouni,12294,Frankfurt,Jonnhji,,509999,500000,9999,2.0,history_players_naeherung
