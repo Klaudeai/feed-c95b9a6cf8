@@ -1273,3 +1273,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13565936656,2026-12-03T08:16:53Z,verkauf,Urbig,3072,Bayern,,1. FC Infantino,12059400,11915891,143509,1.2,history_players_naeherung
 13566222400,2026-12-03T09:04:56Z,verkauf,Fábio Silva,9698,Dortmund,,nico,13341524,13791704,-450180,-3.3,history_players_naeherung
 13566222658,2026-12-03T09:05:08Z,verkauf,Jeltsch,7349,Stuttgart,,nico,9459449,9005586,453863,5.0,history_players_naeherung
+13566746068,2026-12-03T10:38:46Z,kauf,Binder,15502,Bayern,Felix,,4666699,4141054,525645,12.7,history_players_naeherung
