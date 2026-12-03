@@ -1265,3 +1265,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13561164613,2026-12-02T18:20:34Z,kauf,Backhaus,3218,Freiburg,1. FC Infantino,Jonnhji,11000000,10168202,831798,8.2,history_players_naeherung
 13561761007,2026-12-02T20:01:10Z,kauf,Davies,2366,Bayern,Jonnhji,,30277999,17865412,12412587,69.5,history_players_naeherung
 13562878462,2026-12-02T23:19:34Z,kauf,Ebnoutalib,10004,Frankfurt,Felix,,24888899,23394322,1494577,6.4,history_players_naeherung
+13563248002,2026-12-03T00:24:48Z,verkauf,Dina Ebimbe,4406,Schalke,,Jonnhji,4088832,4099356,-10524,-0.3,history_players_naeherung
