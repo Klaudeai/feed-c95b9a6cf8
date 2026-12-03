@@ -1271,3 +1271,5 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13564994197,2026-12-03T05:58:05Z,kauf,Amaimouni,12294,Frankfurt,Jonnhji,,509999,500000,9999,2.0,history_players_naeherung
 13565084047,2026-12-03T06:09:11Z,kauf,Jóhannesson,7219,Köln,Felix,,3555999,3359052,196947,5.9,history_players_naeherung
 13565936656,2026-12-03T08:16:53Z,verkauf,Urbig,3072,Bayern,,1. FC Infantino,12059400,11915891,143509,1.2,history_players_naeherung
+13566222400,2026-12-03T09:04:56Z,verkauf,Fábio Silva,9698,Dortmund,,nico,13341524,13791704,-450180,-3.3,history_players_naeherung
+13566222658,2026-12-03T09:05:08Z,verkauf,Jeltsch,7349,Stuttgart,,nico,9459449,9005586,453863,5.0,history_players_naeherung
