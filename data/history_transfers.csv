@@ -1276,3 +1276,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13566746068,2026-12-03T10:38:46Z,kauf,Binder,15502,Bayern,Felix,,4666699,4141054,525645,12.7,history_players_naeherung
 13567886248,2026-12-03T14:21:02Z,kauf,Gosens,7242,Schalke,Felix,,4555969,3959732,596237,15.1,history_players_naeherung
 13570862971,2026-12-03T23:09:38Z,verkauf,Karl,10789,Bayern,,Felix,21230144,20844987,385157,1.8,history_players_naeherung
+13571596870,2026-12-04T01:22:46Z,kauf,Güther,13629,Union Berlin,Felix,,888888,500000,388888,77.8,history_players_naeherung
