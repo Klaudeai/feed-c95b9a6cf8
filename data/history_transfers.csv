@@ -1287,3 +1287,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13576097683,2026-12-04T13:15:54Z,kauf,Møller Wolfe,14425,Hamburg,Aaron,,6361265,6699663,-338398,-5.1,history_players_naeherung
 13577228536,2026-12-04T16:11:29Z,verkauf,Krauß,2358,Köln,,Jonnhji,8785574,8303880,481694,5.8,history_players_naeherung
 13577330503,2026-12-04T16:25:16Z,kauf,Batz,577,M'gladbach,Kai,,8633325,6402663,2230662,34.8,history_players_naeherung
+13577547919,2026-12-04T16:56:37Z,kauf,Kramarić,1815,Hoffenheim,Jonnhji,,5203149,5884241,-681092,-11.6,history_players_naeherung
