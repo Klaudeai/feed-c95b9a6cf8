@@ -1280,3 +1280,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13575199132,2026-12-04T10:54:04Z,kauf,Uzun,6081,Frankfurt,nico,,27500009,21250474,6249535,29.4,history_players_naeherung
 13575210217,2026-12-04T10:55:54Z,verkauf,Gyamerah,859,Elversberg,,nico,4176122,3643379,532743,14.6,history_players_naeherung
 13575210361,2026-12-04T10:55:58Z,verkauf,Aebischer,7684,Union Berlin,,nico,6265833,5744782,521051,9.1,history_players_naeherung
+13575549970,2026-12-04T11:48:13Z,kauf,Kade,3183,Augsburg,Jonnhji,Aaron,17000000,15408263,1591737,10.3,history_players_naeherung
