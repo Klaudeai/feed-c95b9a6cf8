@@ -1293,3 +1293,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13578176491,2026-12-04T18:30:41Z,verkauf,Chabot,3190,Stuttgart,,schwungzent,23282438,24657983,-1375545,-5.6,history_players_naeherung
 13578493000,2026-12-04T18:56:55Z,verkauf,Estève,15376,Leipzig,,Paul Block,6598200,5782558,815642,14.1,history_players_naeherung
 13578503296,2026-12-04T18:58:01Z,verkauf,Rohr,3284,Elversberg,,Kai,16352450,17406766,-1054316,-6.1,history_players_naeherung
+13578726949,2026-12-04T19:23:25Z,kauf,Nartey,2120,Stuttgart,Jonnhji,,3627999,3718467,-90468,-2.4,history_players_naeherung
