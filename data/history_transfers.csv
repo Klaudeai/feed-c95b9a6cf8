@@ -1283,3 +1283,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13575549970,2026-12-04T11:48:13Z,kauf,Kade,3183,Augsburg,Jonnhji,Aaron,17000000,15408263,1591737,10.3,history_players_naeherung
 13575843154,2026-12-04T12:34:16Z,kauf,Simpson-Pusey,12321,Köln,Kai,Aaron,12500000,11234487,1265513,11.3,history_players_naeherung
 13575871276,2026-12-04T12:39:04Z,kauf,Marino,3336,Paderborn,Aaron,Kai,8000000,6512886,1487114,22.8,history_players_naeherung
+13575929869,2026-12-04T12:48:22Z,verkauf,Medina,14241,Leverkusen,,Aaron,16009663,15484378,525285,3.4,history_players_naeherung
