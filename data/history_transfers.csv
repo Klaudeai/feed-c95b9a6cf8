@@ -1296,3 +1296,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13578726949,2026-12-04T19:23:25Z,kauf,Nartey,2120,Stuttgart,Jonnhji,,3627999,3718467,-90468,-2.4,history_players_naeherung
 13583147602,2026-12-05T08:58:54Z,kauf,Nkunku,2687,Leipzig,Paul Block,,32599999,29451075,3148924,10.7,history_players_naeherung
 13584301768,2026-12-05T12:29:27Z,kauf,Honorat,6319,M'gladbach,1. FC Infantino,,7000000,5775433,1224567,21.2,history_players_naeherung
+13584603886,2026-12-05T13:29:28Z,verkauf,Kramarić,1815,Hoffenheim,,Jonnhji,5023901,5884241,-860340,-14.6,history_players_naeherung
