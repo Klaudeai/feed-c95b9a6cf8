@@ -1300,3 +1300,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13586673184,2026-12-05T19:24:59Z,kauf,Moore,17282,Köln,Kai,,9656639,7840572,1816067,23.2,history_players_naeherung
 13590390298,2026-12-06T07:03:50Z,kauf,Posch,2006,Mainz,Jonnhji,,9027799,8374408,653391,7.8,history_players_naeherung
 13590630553,2026-12-06T07:43:43Z,kauf,Grønbæk,9605,Hamburg,1. FC Infantino,,12600000,12415655,184345,1.5,history_players_naeherung
+13592348902,2026-12-06T12:24:30Z,verkauf,Scherhant,4335,Freiburg,,1. FC Infantino,24337932,24571329,-233397,-0.9,history_players_naeherung
