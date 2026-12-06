@@ -1298,3 +1298,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13584301768,2026-12-05T12:29:27Z,kauf,Honorat,6319,M'gladbach,1. FC Infantino,,7000000,5775433,1224567,21.2,history_players_naeherung
 13584603886,2026-12-05T13:29:28Z,verkauf,Kramarić,1815,Hoffenheim,,Jonnhji,5023901,5884241,-860340,-14.6,history_players_naeherung
 13586673184,2026-12-05T19:24:59Z,kauf,Moore,17282,Köln,Kai,,9656639,7840572,1816067,23.2,history_players_naeherung
+13590390298,2026-12-06T07:03:50Z,kauf,Posch,2006,Mainz,Jonnhji,,9027799,8374408,653391,7.8,history_players_naeherung
