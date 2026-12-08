@@ -1315,3 +1315,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13619022739,2026-12-08T07:41:52Z,kauf,Suzuki,11006,Freiburg,Aaron,,21600000,21536574,63426,0.3,history_players_naeherung
 13619474071,2026-12-08T08:56:06Z,kauf,Makengo,7215,Freiburg,Kai,,22863872,20298717,2565155,12.6,history_players_naeherung
 13623709039,2026-12-08T20:42:38Z,kauf,Bah,9754,Augsburg,1. FC Infantino,Paul Block,10500000,10392861,107139,1.0,history_players_naeherung
+13623871021,2026-12-08T21:12:31Z,verkauf,Seol,13806,Augsburg,,1. FC Infantino,2244329,2427300,-182971,-7.5,history_players_naeherung
