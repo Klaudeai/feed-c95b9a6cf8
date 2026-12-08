@@ -132,4 +132,4 @@ player_id,player,team,position,bid_amount,market_value_at_bid,bid_vs_mv_pct,comp
 577,Daniel Batz,M'gladbach,TW,8633325,7441588,16.0,1,2026-12-04T16:25:00+00:00,2026-12-04T14:01:12+00:00,2026-12-04T14:01:12+00:00,gewonnen,2026-12-04T16:25:16Z,8633325,ich,eigener Kauf in squad.json gefunden
 17282,Mikey Moore,Köln,MF,9656639,9136713,5.7,1,2026-12-05T19:24:00+00:00,2026-12-05T14:30:53+00:00,2026-12-05T14:30:53+00:00,gewonnen,2026-12-05T19:24:59Z,9656639,ich,eigener Kauf in squad.json gefunden
 3279,Mario Vušković,Hamburg,ABW,9567223,8181034,16.9,1,2026-12-07T01:20:00+00:00,2026-12-06T23:01:12+00:00,2026-12-06T23:01:12+00:00,verloren,2026-12-07T01:20:39Z,10377999,Jonnhji,Kauf durch anderen Manager im Transfer-Archiv gefunden
-7215,Jordy Makengo,Freiburg,ABW,22863872,20182633,13.3,1,2026-12-08T08:55:00+00:00,2026-12-07T14:31:06+00:00,2026-12-07T14:31:06+00:00,offen,,,,
+7215,Jordy Makengo,Freiburg,ABW,22863872,20182633,13.3,1,2026-12-08T08:55:00+00:00,2026-12-07T14:31:06+00:00,2026-12-07T14:31:06+00:00,gewonnen,2026-12-08T08:56:06Z,22863872,ich,eigener Kauf in squad.json gefunden
