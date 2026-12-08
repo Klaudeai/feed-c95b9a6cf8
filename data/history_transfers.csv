@@ -1311,3 +1311,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13598509249,2026-12-07T06:46:12Z,verkauf,Nartey,2120,Stuttgart,,Jonnhji,3597244,3519053,78191,2.2,history_players_naeherung
 13599138730,2026-12-07T08:22:23Z,kauf,Prass,7717,Hoffenheim,Jonnhji,,15027999,13433027,1594972,11.9,history_players_naeherung
 13615119982,2026-12-07T19:59:24Z,verkauf,Demirović,2854,Stuttgart,,Paul Block,18390210,18348786,41424,0.2,history_players_naeherung
+13617834601,2026-12-08T04:51:53Z,verkauf,Khedira,51,Union Berlin,,schwungzent,2443057,2443057,0,0.0,history_players_naeherung
