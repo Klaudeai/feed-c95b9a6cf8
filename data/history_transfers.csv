@@ -1317,3 +1317,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13623709039,2026-12-08T20:42:38Z,kauf,Bah,9754,Augsburg,1. FC Infantino,Paul Block,10500000,10392861,107139,1.0,history_players_naeherung
 13623871021,2026-12-08T21:12:31Z,verkauf,Seol,13806,Augsburg,,1. FC Infantino,2244329,2427300,-182971,-7.5,history_players_naeherung
 13624105957,2026-12-08T21:55:47Z,verkauf,Svensson,10115,Dortmund,,Jonnhji,23669657,23739586,-69929,-0.3,history_players_naeherung
+13624815736,2026-12-09T00:02:05Z,kauf,Diaby,2661,Leverkusen,Jonnhji,,24518999,18356893,6162106,33.6,history_players_naeherung
