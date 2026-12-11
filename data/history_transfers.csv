@@ -1326,3 +1326,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13644957700,2026-12-11T11:30:46Z,kauf,Riedl,15391,Dortmund,Jonnhji,,653099,,,,unbekannt
 13645092580,2026-12-11T11:53:24Z,verkauf,Ndiaye,12314,Bayern,,Kai,3622088,3607507,14581,0.4,history_players_naeherung
 13645501879,2026-12-11T12:54:36Z,verkauf,Hendriks,8247,Stuttgart,,Jonnhji,14983647,14927097,56550,0.4,history_players_naeherung
+13645948153,2026-12-11T14:01:22Z,verkauf,Tillman,2846,Leverkusen,,nico,9503870,9072851,431019,4.8,history_players_naeherung
