@@ -1323,3 +1323,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13640430310,2026-12-10T23:01:33Z,verkauf,Binder,15502,Bayern,,Felix,5525776,5499432,26344,0.5,history_players_naeherung
 13643797207,2026-12-11T08:25:20Z,verkauf,Amaimouni,12294,Frankfurt,,Jonnhji,2338030,1690609,647421,38.3,history_players_naeherung
 13643797360,2026-12-11T08:25:23Z,verkauf,Posch,2006,Mainz,,Jonnhji,8790436,8390398,400038,4.8,history_players_naeherung
+13644957700,2026-12-11T11:30:46Z,kauf,Riedl,15391,Dortmund,Jonnhji,,653099,,,,unbekannt
