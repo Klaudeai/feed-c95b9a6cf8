@@ -1331,3 +1331,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13647769759,2026-12-11T18:28:04Z,kauf,Lemke,13433,Hamburg,Aaron,,2600000,2021468,578532,28.6,history_players_naeherung
 13647854494,2026-12-11T18:37:03Z,verkauf,Vandevoordt,8227,Leipzig,,Kai,21948365,21863402,84963,0.4,history_players_naeherung
 13647902068,2026-12-11T18:41:54Z,kauf,Krattenmacher,8252,Elversberg,nico,,7750000,5705826,2044174,35.8,history_players_naeherung
+13650600034,2026-12-12T02:24:18Z,kauf,Jaquez,10112,Stuttgart,1. FC Infantino,,7500000,5598372,1901628,34.0,history_players_naeherung
