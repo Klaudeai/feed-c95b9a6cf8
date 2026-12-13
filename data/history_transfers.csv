@@ -1333,3 +1333,5 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13647902068,2026-12-11T18:41:54Z,kauf,Krattenmacher,8252,Elversberg,nico,,7750000,5705826,2044174,35.8,history_players_naeherung
 13650600034,2026-12-12T02:24:18Z,kauf,Jaquez,10112,Stuttgart,1. FC Infantino,,7500000,5598372,1901628,34.0,history_players_naeherung
 13656700273,2026-12-12T21:31:14Z,verkauf,Koch,2144,Frankfurt,,1. FC Infantino,19891615,19891615,0,0.0,mv_history_exakt
+13660421161,2026-12-13T09:09:09Z,verkauf,Conté,3204,Hoffenheim,,1. FC Infantino,10893842,10893842,0,0.0,history_players_naeherung
+13660421806,2026-12-13T09:09:20Z,verkauf,Ribeiro,12341,Augsburg,,1. FC Infantino,1736038,1736038,0,0.0,history_players_naeherung
