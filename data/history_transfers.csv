@@ -1337,3 +1337,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13660421806,2026-12-13T09:09:20Z,verkauf,Ribeiro,12341,Augsburg,,1. FC Infantino,1736038,1736038,0,0.0,history_players_naeherung
 13664408788,2026-12-13T21:13:26Z,kauf,Daghim,11959,Hoffenheim,1. FC Infantino,,14000000,12843141,1156859,9.0,history_players_naeherung
 13667309854,2026-12-14T06:07:46Z,verkauf,Deman,7282,Bremen,,Aaron,9703493,10452778,-749285,-7.2,history_players_naeherung
+13668047683,2026-12-14T07:54:00Z,verkauf,Krattenmacher,8252,Elversberg,,nico,6788375,6788375,0,0.0,history_players_naeherung
