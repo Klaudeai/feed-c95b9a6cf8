@@ -1344,3 +1344,5 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13670995861,2026-12-14T17:17:52Z,verkauf,Regeer,17288,Bremen,,Kai,14511427,14511427,0,0.0,history_players_naeherung
 13671018991,2026-12-14T17:20:18Z,auto_verkauf_mvp,Onyeka,7463,Elversberg,,Clainsman,7526776,7526776,0,0.0,history_players_naeherung
 13683741934,2026-12-14T18:37:30Z,kauf,Zieler,417,Köln,Jonnhji,,1169799,1169728,71,0.0,history_players_naeherung
+13684157953,2026-12-14T19:44:08Z,verkauf,Reitz,2897,Leipzig,,nico,11291692,11291692,0,0.0,history_players_naeherung
+13684164094,2026-12-14T19:45:09Z,verkauf,Seimen,6085,Stuttgart,,nico,13334826,13334826,0,0.0,history_players_naeherung
