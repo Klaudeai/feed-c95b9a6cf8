@@ -1341,3 +1341,5 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13668650131,2026-12-14T09:35:49Z,kauf,El Mala,8274,Köln,1. FC Infantino,Aaron,24000000,23232771,767229,3.3,history_players_naeherung
 13669099072,2026-12-14T10:58:50Z,kauf,Günther,3026,Elversberg,Aaron,,7500001,7357651,142350,1.9,history_players_naeherung
 13669540222,2026-12-14T12:19:05Z,kauf,Zentner,1590,Mainz,nico,,13500000,11219928,2280072,20.3,history_players_naeherung
+13670995861,2026-12-14T17:17:52Z,verkauf,Regeer,17288,Bremen,,Kai,14511427,14511427,0,0.0,history_players_naeherung
+13671018991,2026-12-14T17:20:18Z,auto_verkauf_mvp,Onyeka,7463,Elversberg,,Clainsman,7526776,7526776,0,0.0,history_players_naeherung
