@@ -5631,478 +5631,478 @@ nr,archived_at,player_id,player,position,team,market_value,season_points,matchda
 12,2026-12-08T01:28:28+01:00,12297,Tanaka,MF,Schalke,3796682,416,0,34.7,0.0,44641,0,4,angeschlagen,,,Aaron,ja,0,bank,0,0,
 12,2026-12-08T01:28:28+01:00,13431,Siebeking,TW,Schalke,500000,,0,,0.0,,,5,fit,,,,ja,0,bank,0,0,
 12,2026-12-08T01:28:28+01:00,13448,Aouchiche,MF,Schalke,11555995,883,-4,73.6,-0.3,57350,2763,3,fit,,,,ja,46,startelf,0,0,16
-13,2026-12-13T08:44:41+01:00,4199,García,MF,Leverkusen,41775395,1918,0,147.5,0.0,68584,0,1,fit,gekauft,42680003,Kai,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,6080,Pavlović,MF,Bayern,39996040,1938,0,149.1,0.0,57475,0,1,fit,gekauft,34676324,Kai,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,12321,Simpson-Pusey,ABW,Köln,12875836,1217,145,93.6,11.3,75186,5717,1,fit,gekauft,12500000,Kai,vorlaeufig,95,startelf,0,0,115
-13,2026-12-13T08:44:41+01:00,11255,Katic,ABW,Schalke,13625411,1351,231,103.9,17.0,72945,5880,2,fit,gekauft,12430089,Kai,vorlaeufig,98,startelf,0,1,151
-13,2026-12-13T08:44:41+01:00,2746,Schick,ST,Leverkusen,35415535,2069,0,159.2,0.0,57518,0,3,angeschlagen,gekauft,30783332,Kai,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2247,Sosa,ABW,Köln,14419940,1110,178,85.4,12.3,52214,3967,1,angeschlagen,gekauft,7210368,Kai,vorlaeufig,66,startelf,0,1,98
-13,2026-12-13T08:44:41+01:00,17288,Regeer,MF,Bremen,14988716,998,0,76.8,0.0,59590,0,1,fit,gekauft,14273888,Kai,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,4596,Gruda,MF,Leipzig,25903618,1276,90,98.2,3.5,45812,5717,1,fit,gekauft,18767693,Kai,vorlaeufig,95,startelf,0,0,120
-13,2026-12-13T08:44:41+01:00,11675,Díaz,ST,Bayern,44415359,1268,0,97.5,0.0,33447,0,2,fit,gekauft,46233893,Kai,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,9507,Nusa,MF,Leipzig,35572343,2075,114,159.6,3.2,60813,5717,1,fit,gekauft,40673323,Kai,vorlaeufig,95,startelf,0,0,144
-13,2026-12-13T08:44:41+01:00,577,Batz,TW,M'gladbach,10297853,882,135,67.8,13.1,34708,5824,1,fit,gekauft,8633325,Kai,vorlaeufig,97,startelf,0,0,135
-13,2026-12-13T08:44:41+01:00,17282,Moore,MF,Köln,9697115,1033,299,79.5,30.8,51038,5717,3,fit,gekauft,9656639,Kai,vorlaeufig,95,startelf,2,0,109
-13,2026-12-13T08:44:41+01:00,7215,Makengo,ABW,Freiburg,20959900,1264,0,97.2,0.0,63274,0,2,fit,gekauft,22863872,Kai,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,60,Kohr,ABW,Mainz,500000,96,0,7.4,0.0,4824,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,550,Bell,ABW,Mainz,500000,,,,,,,4,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,620,Schwolow,TW,Mainz,541679,582,0,44.8,0.0,29575,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1540,Da Costa,ABW,Mainz,6252361,819,0,63.0,0.0,48774,0,1,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1590,Zentner,TW,Mainz,11157438,748,0,57.5,0.0,40839,0,1,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1639,Amiri,MF,Mainz,28494412,1275,0,98.1,0.0,65924,0,1,fit,,,Felix,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2006,Posch,ABW,Mainz,8998821,875,0,67.3,0.0,58313,0,1,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2030,Tietz,ST,Mainz,25217839,1354,0,104.2,0.0,59807,0,1,fit,,,Paul Block,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2232,Mwene,ABW,Mainz,4683785,695,0,53.5,0.0,49256,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2399,Maloney,MF,Mainz,500000,97,0,7.5,0.0,4083,0,4,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2476,Lee,MF,Mainz,4665322,773,0,59.5,0.0,33525,0,4,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2646,Becker,ST,Mainz,12746853,1070,0,82.3,0.0,52571,0,3,fit,,,schwungzent,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2702,Martel,MF,Mainz,4031228,268,0,20.6,0.0,19162,0,2,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2822,Silas,ST,Mainz,530641,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2895,Nebel,MF,Mainz,3552395,34,0,2.6,0.0,11541,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3041,Widmer,ABW,Mainz,2741037,149,0,11.5,0.0,21158,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3318,Königsdörffer,ST,Mainz,4209194,477,0,36.7,0.0,29633,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3470,Caci,ABW,Mainz,18867843,1464,0,112.6,0.0,59068,0,1,fit,,,schwungzent,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,6111,Hollerbach,ST,Mainz,2218514,333,0,25.6,0.0,10001,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,8307,Sano,MF,Mainz,17787037,1133,0,87.2,0.0,68164,0,1,fit,,,Jonnhji,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,10122,Gruber,ABW,Mainz,11195310,834,0,64.2,0.0,46910,0,1,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11261,Kawasaki,MF,Mainz,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11665,Potulski,ABW,Mainz,5092299,810,0,62.3,0.0,55240,0,5,verletzt,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11666,Kinzig,TW,Mainz,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,13438,Ruoppi,MF,Mainz,500000,85,0,6.5,0.0,2479,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,17179,Nakuzola,ABW,Mainz,500000,53,0,4.1,0.0,3585,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1664,Mittelstädt,ABW,Stuttgart,33268861,1817,85,139.8,2.6,55187,2404,3,fit,,,nico,vorlaeufig,40,eingewechselt,0,0,70
-13,2026-12-13T08:44:41+01:00,1671,Prömel,MF,Stuttgart,16077032,1077,17,82.8,1.1,53108,117,3,fit,,,Felix,vorlaeufig,2,eingewechselt,0,0,2
-13,2026-12-13T08:44:41+01:00,2068,Zagadou,ABW,Stuttgart,1267747,133,133,10.2,104.9,4379,,3,fit,,,,vorlaeufig,73,startelf,0,0,108
-13,2026-12-13T08:44:41+01:00,2120,Nartey,MF,Stuttgart,4256515,272,102,20.9,24.0,14560,3520,3,fit,,,,vorlaeufig,59,startelf,0,0,82
-13,2026-12-13T08:44:41+01:00,2172,Führich,MF,Stuttgart,22546510,1266,335,97.4,14.9,50892,4392,2,fit,,,Jonnhji,vorlaeufig,73,startelf,1,0,220
-13,2026-12-13T08:44:41+01:00,2199,Vagnoman,ABW,Stuttgart,9825700,741,0,57.0,0.0,34380,0,3,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2214,Karazor,MF,Stuttgart,4348562,583,155,44.8,35.6,34729,5925,3,fit,,,,vorlaeufig,99,startelf,0,0,135
-13,2026-12-13T08:44:41+01:00,2237,Bredlow,TW,Stuttgart,500000,421,25,32.4,50.0,29110,5925,5,fit,,,,vorlaeufig,99,startelf,0,0,5
-13,2026-12-13T08:44:41+01:00,2445,Funk,TW,Stuttgart,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2694,Stiller,MF,Stuttgart,23996898,1037,224,79.8,9.3,49784,5925,2,fit,,,Paul Block,vorlaeufig,99,startelf,0,0,204
-13,2026-12-13T08:44:41+01:00,2854,Demirović,ST,Stuttgart,18478001,905,15,69.6,0.8,49016,1540,3,fit,,,,vorlaeufig,26,eingewechselt,0,0,5
-13,2026-12-13T08:44:41+01:00,2988,Leweling,MF,Stuttgart,14095651,687,43,52.8,3.1,42155,1533,3,fit,,,Paul Block,vorlaeufig,26,eingewechselt,0,0,33
-13,2026-12-13T08:44:41+01:00,3190,Chabot,ABW,Stuttgart,16777394,1143,0,87.9,0.0,55168,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,3193,Tiago Tomás,ST,Stuttgart,2892117,225,108,17.3,37.3,12832,4385,4,fit,,,,vorlaeufig,73,startelf,0,0,83
-13,2026-12-13T08:44:41+01:00,4296,Pejčinović,ST,Stuttgart,4977472,395,23,30.4,4.6,33564,5925,3,fit,,,,vorlaeufig,99,startelf,0,0,3
-13,2026-12-13T08:44:41+01:00,4589,Diehl,ST,Stuttgart,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,6085,Seimen,TW,Stuttgart,13451866,794,0,61.1,0.0,46063,0,1,angeschlagen,,,nico,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,7158,Undav,ST,Stuttgart,30322578,848,0,65.2,0.0,50179,0,3,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,7257,Stergiou,ABW,Stuttgart,500000,-8,0,-0.6,0.0,1286,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,7349,Jeltsch,ABW,Stuttgart,8800840,880,153,67.7,17.4,50726,5925,2,fit,,,,vorlaeufig,99,startelf,0,0,133
-13,2026-12-13T08:44:41+01:00,7781,Sauer,MF,Stuttgart,1674268,72,0,5.5,0.0,8179,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,8247,Hendriks,ABW,Stuttgart,12692411,907,0,69.8,0.0,56088,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,9615,Al Dakhil,ABW,Stuttgart,1969766,23,0,1.8,0.0,6447,0,3,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,10112,Jaquez,ABW,Stuttgart,7435037,460,21,35.4,2.8,20585,1545,1,fit,,,1. FC Infantino,vorlaeufig,26,eingewechselt,0,0,11
-13,2026-12-13T08:44:41+01:00,11043,Assignon,ABW,Stuttgart,500000,146,124,11.2,248.0,9774,5925,5,fit,,,,vorlaeufig,99,startelf,0,0,104
-13,2026-12-13T08:44:41+01:00,11955,El Khannouss,MF,Stuttgart,18922684,1255,294,96.5,15.5,44777,5808,3,fit,,,MicheleFerra,vorlaeufig,97,startelf,1,0,184
-13,2026-12-13T08:44:41+01:00,12367,Spalt,MF,Stuttgart,1943635,190,0,14.6,0.0,13465,0,5,verletzt,,,MicheleFerra,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,524,Baumann,TW,Hoffenheim,12016040,1176,0,90.5,0.0,70853,0,1,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1815,Kramarić,MF,Hoffenheim,4159985,290,0,22.3,0.0,30621,0,4,angeschlagen,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1954,Bernardo,ABW,Hoffenheim,4186680,207,0,15.9,0.0,21987,0,5,verletzt,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2373,Kabak,ABW,Hoffenheim,12757966,1049,0,80.7,0.0,53046,0,5,gesperrt (Rot),,,MicheleFerra,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2803,Lemperle,ST,Hoffenheim,7371550,494,0,38.0,0.0,38263,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2852,Philipp,TW,Hoffenheim,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3124,Wimmer,MF,Hoffenheim,4291731,323,0,24.8,0.0,21407,0,3,fit,,,Paul Block,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3158,Asllani,ST,Hoffenheim,16704153,902,0,69.4,0.0,37275,0,2,fit,,,Jonnhji,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3204,Conté,ST,Hoffenheim,10893842,845,0,65.0,0.0,35898,0,3,fit,,,1. FC Infantino,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3471,Hložek,ST,Hoffenheim,6489481,793,0,61.0,0.0,41719,0,3,fit,,,Clainsman,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,7543,Moerstedt,ST,Hoffenheim,1176592,114,0,8.8,0.0,10318,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,7673,Hajdari,ABW,Hoffenheim,500000,230,0,17.7,0.0,20201,0,5,verletzt,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,7717,Prass,MF,Hoffenheim,14487415,853,0,65.6,0.0,35370,0,1,fit,,,Jonnhji,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,7745,Coufal,ABW,Hoffenheim,23548364,1118,0,86.0,0.0,63498,0,1,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,7750,Hranác,ABW,Hoffenheim,749171,159,0,12.2,0.0,11597,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,8289,Petersson,TW,Hoffenheim,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,9598,Gendrey,ABW,Hoffenheim,500000,40,0,3.1,0.0,2148,0,5,verletzt,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11161,Machida,ABW,Hoffenheim,15639403,1057,0,81.3,0.0,53290,0,1,fit,,,Jonnhji,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11162,Avdullahu,MF,Hoffenheim,12588562,952,0,73.2,0.0,69040,0,1,fit,,,1. FC Infantino,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11591,Lenz,MF,Hoffenheim,500000,-21,0,-1.6,0.0,1088,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11631,Burger,MF,Hoffenheim,10766285,853,0,65.6,0.0,50538,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11959,Daghim,ST,Hoffenheim,12843141,1132,0,87.1,0.0,54513,0,2,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,14908,Abraha,ABW,Hoffenheim,1758751,51,0,3.9,0.0,7566,0,4,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,15193,Rots,ABW,Hoffenheim,5114045,507,0,39.0,0.0,38254,0,1,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,15262,De Cat,MF,Hoffenheim,500000,-11,0,-0.8,0.0,2514,0,5,verletzt,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,49,Ginter,ABW,Freiburg,30769067,1577,0,121.3,0.0,69121,0,1,fit,,,Felix,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,89,Günter,ABW,Freiburg,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,118,Grifo,MF,Freiburg,5408332,625,0,48.1,0.0,15762,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1257,Kübler,ABW,Freiburg,500874,367,0,28.2,0.0,21522,0,4,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1645,Eggestein,MF,Freiburg,25342959,1464,0,112.6,0.0,69121,0,1,fit,,,Maurice,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1767,Huth,TW,Freiburg,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1858,Jung,ABW,Freiburg,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1910,Müller,TW,Freiburg,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2084,Lienhart,ABW,Freiburg,23160223,1237,0,95.2,0.0,66454,0,3,fit,,,1. FC Infantino,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2125,Beste,MF,Freiburg,15043864,984,0,75.7,0.0,49924,0,1,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2176,Höler,ST,Freiburg,2010082,265,0,20.4,0.0,19707,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2722,Osterhage,MF,Freiburg,500000,76,0,5.8,0.0,5894,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3209,Engelhardt,MF,Freiburg,18854794,1139,0,87.6,0.0,57029,0,1,fit,,,schwungzent,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3218,Backhaus,TW,Freiburg,10952621,1076,0,82.8,0.0,69121,0,1,fit,,,1. FC Infantino,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3304,Matanović,ST,Freiburg,29081263,1504,0,115.7,0.0,53488,0,2,fit,,,Maurice,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,4335,Scherhant,MF,Freiburg,19354803,1316,0,101.2,0.0,52742,0,5,verletzt,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,6209,Treu,ABW,Freiburg,14809735,815,0,62.7,0.0,53945,0,1,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,7216,Rosenfelder,ABW,Freiburg,1131727,103,0,7.9,0.0,4715,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,8363,Yilmaz,ABW,Freiburg,500000,24,0,1.8,0.0,1390,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,8364,Ogbus,ABW,Freiburg,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11006,Suzuki,MF,Freiburg,21815505,1096,0,84.3,0.0,50479,0,2,fit,,,Aaron,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11007,Irié,MF,Freiburg,2737909,502,0,38.6,0.0,16102,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,14048,Goto,ST,Freiburg,2609726,318,0,24.5,0.0,14894,0,4,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,15196,Yamamoto,MF,Freiburg,500000,6,0,0.5,0.0,3806,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,4,Blaswich,TW,Leverkusen,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,72,Flekken,TW,Leverkusen,10357270,1065,0,81.9,0.0,70120,0,1,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,78,Hofmann,MF,Leverkusen,3104688,285,0,21.9,0.0,9873,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,663,Andrich,ABW,Leverkusen,3063242,367,0,28.2,0.0,14453,0,5,angeschlagen,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2661,Diaby,ST,Leverkusen,19029304,752,0,57.8,0.0,34543,0,2,fit,,,Jonnhji,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2783,Tapsoba,ABW,Leverkusen,26230839,1131,0,87.0,0.0,69151,0,1,fit,,,schwungzent,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2846,Tillman,MF,Leverkusen,9259349,700,0,53.8,0.0,29834,0,4,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3754,Vázquez,ABW,Leverkusen,967287,62,0,4.8,0.0,8814,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3759,Gutiérrez,ABW,Leverkusen,29855814,1702,0,130.9,0.0,68537,0,1,fit,,,nico,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,4318,Oermann,ABW,Leverkusen,500000,36,0,2.8,0.0,968,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,4563,Badé,ABW,Leverkusen,6244281,359,0,27.6,0.0,17565,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,6061,Maza,MF,Leverkusen,35686687,1634,0,125.7,0.0,61231,0,1,fit,,,nico,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,6745,Boniface,ST,Leverkusen,500000,49,0,3.8,0.0,1442,0,5,angeschlagen,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,7269,Tella,MF,Leverkusen,8536319,515,0,39.6,0.0,17198,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,7963,Quansah,ABW,Leverkusen,23281431,1285,0,98.8,0.0,62631,0,1,fit,,,1. FC Infantino,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,8374,Terrier,ST,Leverkusen,500000,39,0,3.0,0.0,3012,0,5,angeschlagen,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11513,Kofane,ST,Leverkusen,6572581,429,0,33.0,0.0,14319,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11680,Eichhorn,MF,Leverkusen,2060932,,,,,,,5,angeschlagen,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11756,Culbreath,MF,Leverkusen,1473526,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11956,Fernández,MF,Leverkusen,18001626,1209,0,93.0,0.0,49760,0,2,fit,,,Clainsman,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11957,Ben Seghir,MF,Leverkusen,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,13888,Doué,ABW,Leverkusen,5899592,137,0,10.5,0.0,3302,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,14241,Medina,ABW,Leverkusen,9908534,910,0,70.0,0.0,51783,0,5,gesperrt (Rot),,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,15199,Moreira,ST,Leverkusen,20205856,1172,0,90.2,0.0,56283,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1225,Zingerle,TW,Leipzig,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,1246,Orban,ABW,Leipzig,32309221,1782,97,137.1,3.0,74018,5717,1,fit,,,Jonnhji,vorlaeufig,95,startelf,0,0,127
-13,2026-12-13T08:44:41+01:00,1333,Klostermann,ABW,Leipzig,500000,-22,0,-1.7,0.0,3656,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,1689,Henrichs,ABW,Leipzig,8136591,677,0,52.1,0.0,33994,0,3,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,1728,Nyland,TW,Leipzig,914252,260,0,20.0,0.0,11601,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2141,Baku,ABW,Leipzig,19753196,1178,101,90.6,5.1,37587,5717,3,fit,,,,vorlaeufig,95,startelf,0,0,131
-13,2026-12-13T08:44:41+01:00,2275,Baumgartner,MF,Leipzig,16544309,655,159,50.4,9.6,16420,4443,3,fit,,,nico,vorlaeufig,74,startelf,1,0,94
-13,2026-12-13T08:44:41+01:00,2522,Raum,ABW,Leipzig,33096112,1602,145,123.2,4.4,63639,5717,1,fit,,,Felix,vorlaeufig,95,startelf,0,0,175
-13,2026-12-13T08:44:41+01:00,2687,Nkunku,ST,Leipzig,30291018,1388,7,106.8,0.2,40941,1274,3,fit,,,Paul Block,vorlaeufig,21,eingewechselt,0,0,27
-13,2026-12-13T08:44:41+01:00,2897,Reitz,MF,Leipzig,11204014,788,0,60.6,0.0,28427,1768,3,fit,,,nico,vorlaeufig,29,eingewechselt,0,0,20
-13,2026-12-13T08:44:41+01:00,6104,Guiu,ST,Leipzig,500000,-13,0,-1.0,0.0,1327,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,6176,Seiwald,MF,Leipzig,571518,384,0,29.5,0.0,28047,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,6300,Ouédraogo,MF,Leipzig,1124929,61,0,4.7,0.0,2047,0,5,Aufbautraining,,,Clainsman,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,7224,Castello Jr.,ABW,Leipzig,20591996,873,0,67.2,0.0,40579,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,7239,Finkgräfe,ABW,Leipzig,2049482,207,0,15.9,0.0,14237,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,8061,Bakayoko,ST,Leipzig,1296314,69,0,5.3,0.0,5798,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,8227,Vandevoordt,TW,Leipzig,22031953,1625,78,125.0,3.5,63639,5717,1,fit,,,,vorlaeufig,95,startelf,0,0,153
-13,2026-12-13T08:44:41+01:00,9776,Maksimović,MF,Leipzig,3642310,586,0,45.1,0.0,16734,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,10113,Gomis,ST,Leipzig,16358110,1222,-7,94.0,-0.4,38657,1271,3,fit,,,Maurice,vorlaeufig,21,eingewechselt,0,0,13
-13,2026-12-13T08:44:41+01:00,11008,Banzuzi,MF,Leipzig,14167491,1096,84,84.3,5.9,57332,5717,3,fit,,,Maurice,vorlaeufig,95,startelf,0,0,114
-13,2026-12-13T08:44:41+01:00,11886,Rômulo,ST,Leipzig,21522737,1264,24,97.2,1.1,46055,4446,3,fit,,,Felix,vorlaeufig,74,startelf,0,0,34
-13,2026-12-13T08:44:41+01:00,14249,El Aynaoui,MF,Leipzig,19379540,948,81,72.9,4.2,58781,5717,1,fit,,,Paul Block,vorlaeufig,95,startelf,0,0,111
-13,2026-12-13T08:44:41+01:00,14896,Koné,ABW,Leipzig,577689,128,-13,9.8,-22.5,5657,3949,1,fit,,,,vorlaeufig,66,startelf,0,0,57
-13,2026-12-13T08:44:41+01:00,15376,Estève,ABW,Leipzig,5369047,618,0,47.5,0.0,28943,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,51,Khedira,MF,Union Berlin,1774243,361,0,27.8,0.0,58672,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,1223,Friedrich,ABW,Union Berlin,3315473,353,36,27.2,10.9,28835,5925,4,fit,,,,vorlaeufig,99,startelf,0,0,56
-13,2026-12-13T08:44:41+01:00,1553,Haberer,MF,Union Berlin,6680378,711,35,54.7,5.2,57335,5925,1,fit,,,,vorlaeufig,99,startelf,0,0,55
-13,2026-12-13T08:44:41+01:00,1955,Burke,ST,Union Berlin,2823489,85,1,6.5,0.4,19956,1985,3,fit,,,,vorlaeufig,33,eingewechselt,0,0,16
-13,2026-12-13T08:44:41+01:00,2065,Uduokhai,ABW,Union Berlin,1994072,410,0,31.5,0.0,30515,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2279,Rönnow,TW,Union Berlin,11658027,1410,117,108.5,10.0,70140,5925,1,fit,,,Maurice,vorlaeufig,99,startelf,0,0,137
-13,2026-12-13T08:44:41+01:00,2302,Jeong,MF,Union Berlin,500000,359,-44,27.6,-88.0,49442,4891,3,fit,,,,vorlaeufig,82,startelf,0,0,21
-13,2026-12-13T08:44:41+01:00,2400,Trimmel,ABW,Union Berlin,500000,33,0,2.5,0.0,10442,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2491,Skarke,MF,Union Berlin,500000,354,-18,27.2,-36.0,29977,1034,5,fit,,,,vorlaeufig,17,eingewechselt,0,0,-3
-13,2026-12-13T08:44:41+01:00,2717,Skov,MF,Union Berlin,500000,-12,0,-0.9,0.0,742,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,3102,Rothe,ABW,Union Berlin,4133793,728,140,56.0,33.9,53999,5925,2,fit,,,,vorlaeufig,99,startelf,1,0,70
-13,2026-12-13T08:44:41+01:00,3187,Schäfer,MF,Union Berlin,4575557,700,2,53.8,0.4,60420,3944,1,fit,,,schwungzent,vorlaeufig,66,startelf,0,0,22
-13,2026-12-13T08:44:41+01:00,3364,Klaus,TW,Union Berlin,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,3419,Raab,TW,Union Berlin,500000,9,0,0.7,0.0,6161,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,3453,Köhn,ABW,Union Berlin,4725525,260,-55,20.0,-11.6,31918,2103,5,gesperrt (Gelb-Rot),,,,vorlaeufig,35,startelf,0,0,-40
-13,2026-12-13T08:44:41+01:00,4352,Nsoki,ABW,Union Berlin,500000,,0,,0.0,,,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,4446,Kemlein,MF,Union Berlin,896429,78,19,6.0,21.2,21187,1980,5,fit,,,,vorlaeufig,33,eingewechselt,0,0,34
-13,2026-12-13T08:44:41+01:00,4598,Juranović,ABW,Union Berlin,500000,300,0,23.1,0.0,16940,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,7684,Aebischer,MF,Union Berlin,4230630,451,13,34.7,3.1,66750,4895,2,fit,,,,vorlaeufig,82,startelf,0,0,78
-13,2026-12-13T08:44:41+01:00,7723,Querfeld,ABW,Union Berlin,9513671,654,41,50.3,4.3,40307,5925,2,fit,,,nico,vorlaeufig,99,startelf,0,0,61
-13,2026-12-13T08:44:41+01:00,8381,Burcu,MF,Union Berlin,500000,284,31,21.8,62.0,25930,1029,3,fit,,,,vorlaeufig,17,eingewechselt,0,0,46
-13,2026-12-13T08:44:41+01:00,9683,Ilic,ST,Union Berlin,4672567,157,3,12.1,0.6,20005,3939,1,fit,,,,vorlaeufig,66,startelf,0,0,23
-13,2026-12-13T08:44:41+01:00,10106,Ljubičić,ST,Union Berlin,500000,-27,0,-2.1,0.0,15107,0,4,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,12763,Latte Lath,ST,Union Berlin,1239323,167,-10,12.8,-8.1,25722,2445,3,fit,,,,vorlaeufig,41,startelf,0,0,10
-13,2026-12-13T08:44:41+01:00,13629,Güther,MF,Union Berlin,500000,0,0,0.0,0.0,2251,0,5,fit,,,Felix,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,14917,Van den Bosch,ABW,Union Berlin,5345986,540,23,41.5,4.3,57398,3479,1,fit,,,,vorlaeufig,58,eingewechselt,0,0,38
-13,2026-12-13T08:44:41+01:00,15301,Gray,ST,Union Berlin,500000,44,0,3.4,0.0,8158,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,17306,Imeri,MF,Union Berlin,2366645,285,0,21.9,0.0,22584,0,3,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,173,Tah,ABW,Bayern,31391711,1137,0,87.5,0.0,47558,0,1,fit,,,Jonnhji,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,237,Neuer,TW,Bayern,1431064,537,0,41.3,0.0,26096,0,5,verletzt,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,383,Ulreich,TW,Bayern,3253629,312,0,24.0,0.0,5717,0,4,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1685,Kimmich,MF,Bayern,53364459,1950,0,150.0,0.0,50833,0,5,gesperrt (Rot),,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1961,Gnabry,MF,Bayern,11062638,320,0,24.6,0.0,10643,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1991,Upamecano,ABW,Bayern,34595545,1658,0,127.5,0.0,54695,0,3,fit,,,Jonnhji,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2038,Laimer,ABW,Bayern,15568920,996,0,76.6,0.0,39238,0,5,verletzt,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2300,Stanišić,ABW,Bayern,19131249,1060,0,81.5,0.0,48939,0,3,fit,,,Paul Block,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2366,Davies,ABW,Bayern,20157826,1008,0,77.5,0.0,32316,0,3,fit,,,Jonnhji,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2804,Musiala,MF,Bayern,13891666,462,0,35.5,0.0,11058,0,5,verletzt,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3072,Urbig,TW,Bayern,9698518,712,0,54.8,0.0,38498,0,2,angeschlagen,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3089,Ito,ABW,Bayern,6324768,57,0,4.4,0.0,1761,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3120,Bischof,MF,Bayern,24709008,1156,0,88.9,0.0,34353,0,1,fit,,,nico,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3543,Brown,ABW,Bayern,24776330,1205,0,92.7,0.0,45247,0,2,fit,,,Felix,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,6668,Minjae,ABW,Bayern,14868185,879,0,67.6,0.0,37393,0,3,fit,,,Clainsman,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,7226,Kane,ST,Bayern,46317031,1685,0,129.6,0.0,47709,0,5,verletzt,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,7498,Boey,ABW,Bayern,7311063,398,0,30.6,0.0,15064,0,3,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,8329,Olise,MF,Bayern,66485726,2875,0,221.2,0.0,57475,0,5,angeschlagen,,,nico,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,10789,Karl,MF,Bayern,22148156,1047,0,80.5,0.0,34096,0,2,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,12314,Ndiaye,MF,Bayern,3089011,54,0,4.2,0.0,2959,0,4,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,14251,Saibari,ST,Bayern,5500038,859,0,66.1,0.0,23349,0,5,verletzt,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,15502,Binder,MF,Bayern,4645946,39,0,3.0,0.0,2860,0,4,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,18550,Codjo-Evora,ST,Bayern,7090139,161,0,12.4,0.0,11709,0,2,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,357,Grahl,TW,Frankfurt,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,461,Chandler,ABW,Frankfurt,500000,12,0,0.9,0.0,1847,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,513,Götze,MF,Frankfurt,3242151,396,0,30.5,0.0,22081,0,3,fit,,,MicheleFerra,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2144,Koch,ABW,Frankfurt,19891615,1421,0,109.3,0.0,63015,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,2255,Burkardt,ST,Frankfurt,29688649,1370,62,105.4,2.1,65180,5824,1,fit,,,nico,vorlaeufig,97,startelf,0,0,62
-13,2026-12-13T08:44:41+01:00,2863,Knauff,MF,Frankfurt,10070893,847,73,65.2,7.2,38722,5824,1,fit,,,,vorlaeufig,97,startelf,0,0,73
-13,2026-12-13T08:44:41+01:00,2864,Collins,ABW,Frankfurt,3283692,253,0,19.5,0.0,21299,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2887,Dōan,MF,Frankfurt,9085228,792,14,60.9,1.5,52271,1192,4,fit,,,,vorlaeufig,20,eingewechselt,0,0,9
-13,2026-12-13T08:44:41+01:00,3019,Atubolu,TW,Frankfurt,16214444,1379,45,106.1,2.8,75590,5824,1,fit,,,Paul Block,vorlaeufig,97,startelf,0,0,45
-13,2026-12-13T08:44:41+01:00,6081,Uzun,MF,Frankfurt,23362505,1100,171,84.6,7.3,48069,5824,2,fit,,,nico,vorlaeufig,97,startelf,0,1,126
-13,2026-12-13T08:44:41+01:00,7275,Santos,TW,Frankfurt,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,7277,Chaïbi,MF,Frankfurt,16412939,1262,91,97.1,5.5,53522,4631,1,fit,,,Paul Block,vorlaeufig,77,startelf,0,0,96
-13,2026-12-13T08:44:41+01:00,7325,Baum,ABW,Frankfurt,8770921,846,84,65.1,9.6,57114,5824,1,fit,,,,vorlaeufig,97,startelf,0,0,84
-13,2026-12-13T08:44:41+01:00,7417,Aséko,MF,Frankfurt,4479229,610,79,46.9,17.6,38036,5824,3,fit,,,,vorlaeufig,97,startelf,0,0,79
-13,2026-12-13T08:44:41+01:00,8351,Højlund,MF,Frankfurt,739358,68,0,5.2,0.0,8602,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,10004,Ebnoutalib,ST,Frankfurt,25655673,1354,132,104.2,5.1,58358,5824,1,fit,,,Felix,vorlaeufig,97,startelf,1,0,52
-13,2026-12-13T08:44:41+01:00,11186,Maluze,ABW,Frankfurt,6536455,685,182,52.7,27.8,21706,5824,1,fit,,,,vorlaeufig,97,startelf,1,0,82
-13,2026-12-13T08:44:41+01:00,12284,Kosugi,ABW,Frankfurt,3597293,523,0,40.2,0.0,40645,0,5,fit,,,Clainsman,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,12285,Arrhov,MF,Frankfurt,500000,-11,0,-0.8,0.0,3274,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,12294,Amaimouni,MF,Frankfurt,2331936,143,0,11.0,0.0,9815,0,4,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,14920,Pimpong,ST,Frankfurt,500000,20,0,1.5,0.0,3006,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,15529,Ilicevic,MF,Frankfurt,694744,122,18,9.4,25.9,4643,1197,5,fit,,,,vorlaeufig,20,eingewechselt,0,0,13
-13,2026-12-13T08:44:41+01:00,15589,Otávio,ABW,Frankfurt,500000,-1,0,-0.1,0.0,611,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,16369,Onyedika,MF,Frankfurt,12322245,988,94,76.0,7.6,73869,4626,1,fit,,,Aaron,vorlaeufig,77,startelf,0,0,99
-13,2026-12-13T08:44:41+01:00,17285,Brassier,ABW,Frankfurt,18507488,1235,142,95.0,7.7,69429,5824,1,fit,,,,vorlaeufig,97,startelf,0,0,142
-13,2026-12-13T08:44:41+01:00,43,Weiser,ABW,Bremen,4413786,437,0,33.6,0.0,16642,0,5,verletzt,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,157,Stark,ABW,Bremen,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,608,Füllkrug,ST,Bremen,27264251,1776,0,136.6,0.0,64972,0,1,fit,,,Paul Block,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,1996,Friedl,ABW,Bremen,19775855,1305,0,100.4,0.0,70176,0,1,fit,,,Maurice,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2294,Pieper,ABW,Bremen,19757202,1285,0,98.8,0.0,64145,0,1,fit,,,schwungzent,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2842,Agu,ABW,Bremen,500000,,,,,,,5,angeschlagen,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,2939,Dinkçi,MF,Bremen,11383274,997,0,76.7,0.0,50608,0,1,fit,,,Maurice,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3139,Itten,ST,Bremen,500000,134,0,10.3,0.0,9737,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3166,Topp,ST,Bremen,500000,,,,,,,5,angeschlagen,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3228,Njinmah,ST,Bremen,4374486,349,0,26.8,0.0,10751,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3281,Reis,MF,Bremen,16324066,1175,0,90.4,0.0,65587,0,1,fit,,,schwungzent,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3450,Kolke,TW,Bremen,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,3481,Stage,MF,Bremen,1969903,,,,,,,5,Aufbautraining,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,6174,Arthur,ABW,Bremen,10201553,857,0,65.9,0.0,53812,0,1,fit,,,Clainsman,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,7167,Lynen,MF,Bremen,2070921,88,0,6.8,0.0,10721,0,4,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,7282,Deman,ABW,Bremen,10452778,968,0,74.5,0.0,63095,0,5,verletzt,,,Aaron,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,7721,Grüll,MF,Bremen,20364434,1333,0,102.5,0.0,53364,0,1,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,8166,Chuki,MF,Bremen,12250365,930,0,71.5,0.0,54728,0,2,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,9513,Hein,TW,Bremen,15744570,1490,0,114.6,0.0,70214,0,1,fit,,,Jonnhji,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,9600,Schlager,TW,Bremen,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,10131,Stalmach,MF,Bremen,500000,268,0,20.6,0.0,9687,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,10134,Schmetgens,ABW,Bremen,4570882,455,0,35.0,0.0,23183,0,1,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,11262,Musah,ST,Bremen,500000,26,0,2.0,0.0,3874,0,5,verletzt,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,13449,Ndiaye,ABW,Bremen,500000,,,,,,,5,Aufbautraining,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,14923,Quetant,ST,Bremen,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,14926,Soylu,MF,Bremen,500000,,,,,,,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,15256,Wójcik,ABW,Bremen,500000,296,0,22.8,0.0,8883,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,15313,Erevbenagie,ST,Bremen,1607707,188,0,14.5,0.0,8184,0,5,fit,,,,vorlaeufig,,,,,
-13,2026-12-13T08:44:41+01:00,54,Can,ABW,Dortmund,500000,,0,,0.0,,,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,75,Drewes,TW,Dortmund,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,1704,Anton,ABW,Dortmund,36944857,1498,37,115.2,1.0,64836,4532,4,fit,,,,vorlaeufig,76,startelf,0,0,57
-13,2026-12-13T08:44:41+01:00,1856,Sabitzer,MF,Dortmund,3422119,477,0,36.7,0.0,19072,0,5,angeschlagen,,,Clainsman,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,1873,Kobel,TW,Dortmund,19482975,1595,0,122.7,0.0,70119,0,5,verletzt,,,Clainsman,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,1920,Guirassy,ST,Dortmund,35274011,1312,128,100.9,3.6,58954,4526,1,fit,,,MicheleFerra,vorlaeufig,75,startelf,1,0,23
-13,2026-12-13T08:44:41+01:00,2148,Meyer,TW,Dortmund,1064105,93,93,7.2,87.4,5893,,1,fit,,,,vorlaeufig,98,startelf,0,0,68
-13,2026-12-13T08:44:41+01:00,2383,Schlotterbeck,ABW,Dortmund,33304048,1622,132,124.8,4.0,63251,5893,1,fit,,,Paul Block,vorlaeufig,98,startelf,0,0,107
-13,2026-12-13T08:44:41+01:00,2395,Ryerson,ABW,Dortmund,13782424,853,95,65.6,6.9,47354,5893,2,fit,,,,vorlaeufig,98,startelf,0,0,70
-13,2026-12-13T08:44:41+01:00,2714,Beier,ST,Dortmund,25520921,1348,120,103.7,4.7,58094,5630,2,fit,,,Paul Block,vorlaeufig,94,startelf,0,0,95
-13,2026-12-13T08:44:41+01:00,2736,Bensebaini,ABW,Dortmund,6880706,654,42,50.3,6.1,23146,1366,3,fit,,,,vorlaeufig,23,eingewechselt,0,0,27
-13,2026-12-13T08:44:41+01:00,3069,Nmecha,MF,Dortmund,33173041,2073,254,159.5,7.7,65669,5893,5,gesperrt (5. Gelbe),,,Jonnhji,vorlaeufig,98,startelf,1,0,139
-13,2026-12-13T08:44:41+01:00,7737,Veerman,MF,Dortmund,19831140,1432,294,110.2,14.8,50825,5893,2,fit,,,Felix,vorlaeufig,98,startelf,0,2,179
-13,2026-12-13T08:44:41+01:00,9440,Mane,ABW,Dortmund,2330265,215,23,16.5,9.9,10037,1360,3,fit,,,,vorlaeufig,23,eingewechselt,0,0,8
-13,2026-12-13T08:44:41+01:00,9698,Fábio Silva,ST,Dortmund,13920653,1007,153,77.5,11.0,39270,5124,2,fit,,,,vorlaeufig,85,startelf,1,0,48
-13,2026-12-13T08:44:41+01:00,10114,Chukwuemeka,MF,Dortmund,5689955,379,18,29.2,3.2,13351,769,3,fit,,,Felix,vorlaeufig,13,eingewechselt,0,0,3
-13,2026-12-13T08:44:41+01:00,10115,Svensson,ABW,Dortmund,21274447,1136,0,87.4,0.0,62858,0,4,angeschlagen,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,11099,Bellingham,MF,Dortmund,21701657,1237,112,95.2,5.2,59850,5893,2,fit,,,,vorlaeufig,98,startelf,0,0,87
-13,2026-12-13T08:44:41+01:00,11100,Inácio,MF,Dortmund,500000,-53,0,-4.1,0.0,673,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,11101,Albert,ST,Dortmund,1766273,66,21,5.1,11.9,3116,263,3,fit,,,,vorlaeufig,4,eingewechselt,0,0,6
-13,2026-12-13T08:44:41+01:00,13472,Reggiani,ABW,Dortmund,500000,57,0,4.4,0.0,1999,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,14662,Lerma,MF,Dortmund,500000,,0,,0.0,,,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,14899,Prates,ABW,Dortmund,500000,51,0,3.9,0.0,817,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,15211,Gadou,ABW,Dortmund,26059501,1235,96,95.0,3.7,63408,5893,1,fit,,,Paul Block,vorlaeufig,98,startelf,0,0,71
-13,2026-12-13T08:44:41+01:00,15391,Riedl,ABW,Dortmund,807012,24,0,1.8,0.0,506,,5,fit,,,Jonnhji,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,16378,Karetsas,MF,Dortmund,14567276,639,0,49.2,0.0,25113,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,16948,Konstantelias,MF,Dortmund,781304,181,0,13.9,0.0,3348,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,17309,Nwaneri,MF,Dortmund,4663171,555,0,42.7,0.0,23511,0,4,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,493,Gregoritsch,ST,Augsburg,19905743,1322,51,101.7,2.6,45669,2976,3,fit,,,Clainsman,vorlaeufig,50,eingewechselt,0,0,56
-13,2026-12-13T08:44:41+01:00,1809,Wolf,MF,Augsburg,10234801,1093,22,84.1,2.1,48088,4395,3,fit,,,schwungzent,vorlaeufig,73,startelf,0,0,47
-13,2026-12-13T08:44:41+01:00,1811,Gouweleeuw,ABW,Augsburg,3036572,334,0,25.7,0.0,22677,0,3,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2195,Dahmen,TW,Augsburg,14501603,1554,52,119.5,3.6,76483,5893,1,fit,,,Felix,vorlaeufig,98,startelf,0,0,77
-13,2026-12-13T08:44:41+01:00,2764,Keitel,MF,Augsburg,6909442,601,0,46.2,0.0,32598,0,3,fit,,,schwungzent,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,3176,Ibrahimović,MF,Augsburg,6488996,755,0,58.1,0.0,33672,0,3,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,3183,Kade,ST,Augsburg,16356403,1023,173,78.7,10.6,48739,5893,2,fit,,,Jonnhji,vorlaeufig,98,startelf,1,0,118
-13,2026-12-13T08:44:41+01:00,4654,Kömür,MF,Augsburg,1424582,525,89,40.4,62.5,18364,4726,3,fit,,,,vorlaeufig,79,startelf,0,0,114
-13,2026-12-13T08:44:41+01:00,6168,Fellhauer,MF,Augsburg,10576115,1007,103,77.5,9.7,66320,5893,1,fit,,,Clainsman,vorlaeufig,98,startelf,0,1,68
-13,2026-12-13T08:44:41+01:00,7283,Brackelmann,ABW,Augsburg,10580352,937,51,72.1,4.8,50941,5893,3,fit,,,,vorlaeufig,98,startelf,0,0,76
-13,2026-12-13T08:44:41+01:00,7336,Suso,MF,Augsburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,7676,Rieder,MF,Augsburg,26382077,2005,177,154.2,6.7,75841,5893,1,fit,,,Maurice,vorlaeufig,98,startelf,1,0,112
-13,2026-12-13T08:44:41+01:00,7696,Labrović,TW,Augsburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,8355,Banks,ABW,Augsburg,3951760,398,0,30.6,0.0,23079,0,4,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,9642,Matsima,ABW,Augsburg,9478358,918,19,70.6,2.0,56902,3845,3,fit,,,Paul Block,vorlaeufig,64,startelf,0,0,49
-13,2026-12-13T08:44:41+01:00,9684,Claude-Maurice,MF,Augsburg,9432034,646,3,49.7,0.3,24902,1167,3,fit,,,,vorlaeufig,19,eingewechselt,0,0,18
-13,2026-12-13T08:44:41+01:00,9754,Bah,ABW,Augsburg,11481479,663,-34,51.0,-3.0,32980,5893,1,fit,,,1. FC Infantino,vorlaeufig,98,startelf,0,0,-9
-13,2026-12-13T08:44:41+01:00,9965,Sakar,MF,Augsburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,10049,Behrens,ABW,Augsburg,14864739,1059,-24,81.5,-1.6,71169,2945,1,fit,,,Maurice,vorlaeufig,49,startelf,0,0,11
-13,2026-12-13T08:44:41+01:00,11556,Massengo,MF,Augsburg,3755665,671,19,51.6,5.1,48974,1497,3,fit,,,schwungzent,vorlaeufig,25,eingewechselt,0,0,34
-13,2026-12-13T08:44:41+01:00,12263,Schnitzer,MF,Augsburg,4290712,258,13,19.8,3.0,12955,2047,3,fit,,,,vorlaeufig,34,eingewechselt,0,0,23
-13,2026-12-13T08:44:41+01:00,12341,Ribeiro,ST,Augsburg,1736038,353,-24,27.2,-13.8,28488,2945,3,fit,,,1. FC Infantino,vorlaeufig,49,startelf,0,0,11
-13,2026-12-13T08:44:41+01:00,13479,Ogundu,ST,Augsburg,1202426,205,0,15.8,0.0,4555,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,13671,Wisbereit,TW,Augsburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,13806,Seol,ABW,Augsburg,1711920,279,27,21.5,15.8,15589,2976,5,fit,,,,vorlaeufig,50,eingewechselt,0,0,32
-13,2026-12-13T08:44:41+01:00,619,Stöger,MF,M'gladbach,500000,-4,0,-0.3,0.0,10285,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,849,Kleindienst,ST,M'gladbach,6129085,28,30,2.2,4.9,17003,1874,4,fit,,,,vorlaeufig,31,eingewechselt,0,0,30
-13,2026-12-13T08:44:41+01:00,1883,Nicolas,TW,M'gladbach,3860707,642,0,49.4,0.0,41416,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2074,Hack,MF,M'gladbach,2523807,159,0,12.2,0.0,29498,0,5,fit,,,Clainsman,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2126,Kühn,MF,M'gladbach,500000,44,0,3.4,0.0,3114,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2261,Neuhaus,MF,M'gladbach,7774396,879,197,67.6,25.3,50703,5824,1,fit,,,Aaron,vorlaeufig,97,startelf,1,0,107
-13,2026-12-13T08:44:41+01:00,2560,Sander,MF,M'gladbach,4757984,640,63,49.2,13.2,76124,5824,3,fit,,,,vorlaeufig,97,startelf,0,0,108
-13,2026-12-13T08:44:41+01:00,2850,Olschowsky,TW,M'gladbach,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2862,Castrop,MF,M'gladbach,4482485,182,47,14.0,10.5,22652,5824,1,fit,,,,vorlaeufig,97,startelf,0,0,47
-13,2026-12-13T08:44:41+01:00,2941,Scally,ABW,M'gladbach,10453789,926,56,71.2,5.4,66827,5824,1,fit,,,,vorlaeufig,97,startelf,0,0,56
-13,2026-12-13T08:44:41+01:00,3063,Chiarodia,ABW,M'gladbach,4519303,580,99,44.6,21.9,45363,5824,2,fit,,,,vorlaeufig,97,startelf,0,0,99
-13,2026-12-13T08:44:41+01:00,3129,Itakura,ABW,M'gladbach,1118050,110,0,8.5,0.0,27455,0,3,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,3516,Leopold,MF,M'gladbach,500000,,0,,0.0,,,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,4292,Herold,ABW,M'gladbach,500000,19,0,1.5,0.0,12044,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,4333,Ullrich,ABW,M'gladbach,500000,485,0,37.3,0.0,43601,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,6199,Machino,ST,M'gladbach,4643000,480,49,36.9,10.6,41508,3949,2,fit,,,,vorlaeufig,66,startelf,0,0,49
-13,2026-12-13T08:44:41+01:00,6319,Honorat,MF,M'gladbach,8550981,597,24,45.9,2.8,31586,3959,1,fit,,,1. FC Infantino,vorlaeufig,66,startelf,0,0,24
-13,2026-12-13T08:44:41+01:00,7774,Konoplia,ABW,M'gladbach,500000,19,0,1.5,0.0,1461,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,9540,Lidberg,ST,M'gladbach,500000,151,0,11.6,0.0,22078,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,11010,Diks,ABW,M'gladbach,10052926,475,77,36.5,7.7,61003,5824,1,fit,,,,vorlaeufig,97,startelf,0,0,77
-13,2026-12-13T08:44:41+01:00,11748,Mohya,MF,M'gladbach,12277694,1042,200,80.2,16.3,57719,5824,1,fit,,,1. FC Infantino,vorlaeufig,97,startelf,1,0,120
-13,2026-12-13T08:44:41+01:00,12243,Fleck,MF,M'gladbach,500000,-4,0,-0.3,0.0,1738,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,13442,Bolin,MF,M'gladbach,2453927,495,7,38.1,2.9,38590,1864,4,fit,,,MicheleFerra,vorlaeufig,31,eingewechselt,0,0,7
-13,2026-12-13T08:44:41+01:00,15181,Leszczynski,ABW,M'gladbach,500000,104,0,8.0,0.0,12476,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,15202,Uno,MF,M'gladbach,3750115,357,66,27.5,17.6,42793,5824,2,fit,,,Clainsman,vorlaeufig,97,startelf,0,0,66
-13,2026-12-13T08:44:41+01:00,15613,Hashioka,ABW,M'gladbach,500000,227,0,17.5,0.0,24775,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,16564,Nguefack,MF,M'gladbach,500000,33,0,2.5,0.0,14105,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,16567,Danfa,ST,M'gladbach,500000,-21,0,-1.6,0.0,922,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,1863,Heuer Fernandes,TW,Hamburg,12331042,1158,9,89.1,0.7,75623,5880,1,fit,,,Aaron,vorlaeufig,98,startelf,0,0,34
-13,2026-12-13T08:44:41+01:00,1865,Poulsen,ST,Hamburg,500000,394,0,30.3,0.0,17861,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,1889,Jatta,MF,Hamburg,500000,56,0,4.3,0.0,8118,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,1978,Torunarigha,ABW,Hamburg,2340866,251,0,19.3,0.0,25418,0,4,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2725,Bornauw,ABW,Hamburg,10815129,945,153,72.7,14.1,57157,5249,2,fit,,,,vorlaeufig,87,startelf,1,0,78
-13,2026-12-13T08:44:41+01:00,3277,Muheim,ABW,Hamburg,4846931,737,0,56.7,0.0,26728,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,3279,Vušković,ABW,Hamburg,10189825,285,43,21.9,4.2,17543,5880,1,fit,,,Jonnhji,vorlaeufig,98,startelf,0,0,68
-13,2026-12-13T08:44:41+01:00,6201,Remberg,MF,Hamburg,500000,214,0,16.5,0.0,25254,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,7350,Stange,ST,Hamburg,505226,26,-7,2.0,-13.9,21138,4118,3,fit,,,,vorlaeufig,69,startelf,0,0,23
-13,2026-12-13T08:44:41+01:00,7394,Amoako,MF,Hamburg,500000,107,0,8.2,0.0,7058,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,8367,Sambi Lokonga,MF,Hamburg,3078736,371,-10,28.5,-3.2,32875,631,5,fit,,,,vorlaeufig,11,eingewechselt,0,0,5
-13,2026-12-13T08:44:41+01:00,9605,Grønbæk,MF,Hamburg,13656088,1062,93,81.7,6.8,57206,5880,1,fit,,,1. FC Infantino,vorlaeufig,98,startelf,0,0,118
-13,2026-12-13T08:44:41+01:00,10120,Røssing-Lelesiit,ST,Hamburg,5612735,353,3,27.2,0.5,23166,5247,3,fit,,,,vorlaeufig,87,startelf,0,0,28
-13,2026-12-13T08:44:41+01:00,11512,Capaldo,ABW,Hamburg,7947961,752,45,57.8,5.7,47317,5880,2,fit,,,,vorlaeufig,98,startelf,0,0,70
-13,2026-12-13T08:44:41+01:00,11752,Omari,ABW,Hamburg,4898732,702,0,54.0,0.0,53865,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,11949,Nandja,ABW,Hamburg,1291484,158,0,12.2,0.0,23103,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,11967,Vieira,MF,Hamburg,11175857,540,129,41.5,11.5,36340,5880,1,fit,,,,vorlaeufig,98,startelf,0,1,109
-13,2026-12-13T08:44:41+01:00,12368,Tangvik,TW,Hamburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,13433,Lemke,ABW,Hamburg,2445494,150,0,11.5,0.0,24511,0,4,fit,,,Aaron,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,14256,El Ouahdi,ABW,Hamburg,6347941,548,67,42.2,10.6,51963,5880,1,fit,,,MicheleFerra,vorlaeufig,98,startelf,0,0,92
-13,2026-12-13T08:44:41+01:00,14425,Møller Wolfe,ABW,Hamburg,7336874,662,23,50.9,3.1,68281,5880,1,fit,,,Aaron,vorlaeufig,98,startelf,0,0,48
-13,2026-12-13T08:44:41+01:00,15283,Adeline,MF,Hamburg,6542835,632,38,48.6,5.8,53011,4115,2,fit,,,,vorlaeufig,69,startelf,0,0,68
-13,2026-12-13T08:44:41+01:00,15472,Daka,ST,Hamburg,4743531,221,23,17.0,4.8,36446,1762,3,fit,,,,vorlaeufig,29,eingewechselt,0,0,33
-13,2026-12-13T08:44:41+01:00,15478,Nadir,MF,Hamburg,500000,147,0,11.3,0.0,12987,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,17203,Moffi,ST,Hamburg,2286035,342,4,26.3,1.7,27768,1764,3,fit,,,,vorlaeufig,29,eingewechselt,0,0,14
-13,2026-12-13T08:44:41+01:00,417,Zieler,TW,Köln,1151095,217,217,16.7,188.5,5717,,3,fit,,,,vorlaeufig,95,startelf,0,0,187
-13,2026-12-13T08:44:41+01:00,737,Waldschmidt,MF,Köln,500000,19,0,1.5,0.0,4529,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,1580,Schwäbe,TW,Köln,10097870,1355,0,104.2,0.0,69469,0,3,angeschlagen,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2069,Hübers,ABW,Köln,500000,,0,,0.0,,,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2201,Maina,ST,Köln,8651168,837,91,64.4,10.5,56957,4728,2,fit,,,MicheleFerra,vorlaeufig,79,startelf,0,0,61
-13,2026-12-13T08:44:41+01:00,2358,Krauß,MF,Köln,6423722,952,95,73.2,14.8,62910,5508,2,fit,,,,vorlaeufig,92,startelf,0,0,65
-13,2026-12-13T08:44:41+01:00,2536,Köbbing,TW,Köln,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2552,Bülter,ST,Köln,7158244,835,0,64.2,0.0,44772,0,3,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2718,Skhiri,MF,Köln,500000,405,0,31.2,0.0,19285,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2765,Thielmann,MF,Köln,1495813,251,28,19.3,18.7,17488,989,3,fit,,,,vorlaeufig,16,eingewechselt,0,0,13
-13,2026-12-13T08:44:41+01:00,2855,Ache,ST,Köln,4031844,455,167,35.0,41.4,16641,1748,3,fit,,,,vorlaeufig,29,eingewechselt,1,0,67
-13,2026-12-13T08:44:41+01:00,7219,Jóhannesson,MF,Köln,2421187,815,132,62.7,54.5,48475,3969,3,fit,,,Felix,vorlaeufig,66,startelf,0,0,107
-13,2026-12-13T08:44:41+01:00,8001,Lochoshvili,ABW,Köln,3869365,795,117,61.2,30.2,57677,5717,3,fit,,,,vorlaeufig,95,startelf,0,0,87
-13,2026-12-13T08:44:41+01:00,8273,El Mala,ST,Köln,2839981,157,34,12.1,12.0,4128,982,4,fit,,,,vorlaeufig,16,eingewechselt,0,0,19
-13,2026-12-13T08:44:41+01:00,8274,El Mala,MF,Köln,23097056,1341,285,103.2,12.3,58294,4735,1,fit,,,Aaron,vorlaeufig,79,startelf,1,2,95
-13,2026-12-13T08:44:41+01:00,10024,Schmied,ABW,Köln,3973164,535,0,41.2,0.0,28607,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,11570,Sebulonsen,ABW,Köln,5919101,598,89,46.0,15.0,48441,5717,1,fit,,,,vorlaeufig,95,startelf,0,0,59
-13,2026-12-13T08:44:41+01:00,11875,van den Berg,ABW,Köln,500000,,0,,0.0,,,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,11958,Castro-Montes,MF,Köln,500000,333,0,25.6,0.0,24133,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,14140,Mensah,ABW,Köln,500000,273,43,21.0,86.0,22971,1750,4,fit,,,MicheleFerra,vorlaeufig,29,eingewechselt,0,0,23
-13,2026-12-13T08:44:41+01:00,14300,Okon-Engstler,MF,Köln,6248059,537,104,41.3,16.6,42094,5717,1,fit,,,,vorlaeufig,95,startelf,0,0,74
-13,2026-12-13T08:44:41+01:00,15373,Heskey,MF,Köln,500000,29,0,2.2,0.0,5219,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,16945,Dallinga,ST,Köln,500000,258,0,19.8,0.0,9678,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,168,Michel,ST,Paderborn,500000,120,0,9.2,0.0,1934,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,1964,Götze,ABW,Paderborn,2410927,472,81,36.3,33.6,21109,6006,3,fit,,,,vorlaeufig,100,startelf,0,0,111
-13,2026-12-13T08:44:41+01:00,2015,Obermair,MF,Paderborn,9614283,1035,42,79.6,4.4,61424,2926,2,fit,,,MicheleFerra,vorlaeufig,49,eingewechselt,0,0,62
-13,2026-12-13T08:44:41+01:00,2301,Batista Meier,MF,Paderborn,500000,32,0,2.5,0.0,5170,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2471,Schubert,TW,Paderborn,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2498,Baack,MF,Paderborn,5258517,408,4,31.4,0.8,34139,3117,1,fit,,,Maurice,vorlaeufig,52,startelf,0,0,29
-13,2026-12-13T08:44:41+01:00,2749,Tigges,ST,Paderborn,4607401,756,41,58.2,8.9,35021,6006,3,fit,,,,vorlaeufig,100,startelf,0,0,71
-13,2026-12-13T08:44:41+01:00,2977,Noll,TW,Paderborn,17391611,1680,73,129.2,4.2,74981,6006,1,fit,,,MicheleFerra,vorlaeufig,100,startelf,0,0,103
-13,2026-12-13T08:44:41+01:00,3027,Pieringer,ST,Paderborn,2073807,366,23,28.2,11.1,33898,1584,4,fit,,,,vorlaeufig,26,eingewechselt,0,0,33
-13,2026-12-13T08:44:41+01:00,3081,Vidović,MF,Paderborn,4261438,760,25,58.5,5.9,50287,2926,3,fit,,,,vorlaeufig,49,eingewechselt,0,0,45
-13,2026-12-13T08:44:41+01:00,3336,Marino,ST,Paderborn,7503350,850,-11,65.4,-1.5,51364,3117,1,fit,,,Aaron,vorlaeufig,52,startelf,0,0,14
-13,2026-12-13T08:44:41+01:00,3491,Klaas,MF,Paderborn,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,3492,Hoffmeier,ABW,Paderborn,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,3559,Ulrich,MF,Paderborn,1266902,428,-52,32.9,-41.0,41449,2926,4,fit,,,,vorlaeufig,49,eingewechselt,0,0,58
-13,2026-12-13T08:44:41+01:00,6197,Curda,ABW,Paderborn,7511723,1263,0,97.2,0.0,67377,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,6217,Philippe,ST,Paderborn,500000,306,0,23.5,0.0,12461,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,6292,Hansen,ABW,Paderborn,11561200,1076,25,82.8,2.2,69133,4422,1,fit,,,Aaron,vorlaeufig,74,startelf,0,0,60
-13,2026-12-13T08:44:41+01:00,6751,Pruhs,TW,Paderborn,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,7320,Scheller,ABW,Paderborn,11656205,1289,76,99.2,6.5,74467,6006,1,fit,,,Clainsman,vorlaeufig,100,startelf,0,0,106
-13,2026-12-13T08:44:41+01:00,7616,ter Horst,ABW,Paderborn,6383772,1017,67,78.2,10.5,62072,6006,2,fit,,,MicheleFerra,vorlaeufig,100,startelf,0,1,52
-13,2026-12-13T08:44:41+01:00,8292,Castañeda,MF,Paderborn,16178959,1269,84,97.6,5.2,74981,6006,1,fit,,,Paul Block,vorlaeufig,100,startelf,0,0,114
-13,2026-12-13T08:44:41+01:00,8872,Sticker,ABW,Paderborn,500000,162,0,12.5,0.0,7134,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,8984,Awortwie-Grant,ABW,Paderborn,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,9283,Zeitler,ST,Paderborn,2275828,349,158,26.8,69.4,14250,2926,3,fit,,,,vorlaeufig,49,eingewechselt,1,0,88
-13,2026-12-13T08:44:41+01:00,10048,Duric,MF,Paderborn,500000,-16,0,-1.2,0.0,1010,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,11170,Müller,MF,Paderborn,2206775,261,-13,20.1,-5.9,19105,3117,2,fit,,,,vorlaeufig,52,startelf,0,0,12
-13,2026-12-13T08:44:41+01:00,12262,Millgramm,ST,Paderborn,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,14911,Lippmann,ABW,Paderborn,500000,26,-20,2.0,-40.0,11347,3117,3,fit,,,,vorlaeufig,52,startelf,0,0,5
-13,2026-12-13T08:44:41+01:00,14914,Gayret,MF,Paderborn,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,859,Gyamerah,ABW,Elversberg,2720445,262,0,20.2,0.0,32413,0,3,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,1745,Condé,MF,Elversberg,500000,92,24,7.1,48.0,4958,436,5,fit,,,,vorlaeufig,7,eingewechselt,0,0,9
-13,2026-12-13T08:44:41+01:00,2495,Boss,TW,Elversberg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2928,Petkov,MF,Elversberg,14898455,1453,291,111.8,19.5,74000,5570,1,fit,,,Maurice,vorlaeufig,93,startelf,1,1,136
-13,2026-12-13T08:44:41+01:00,3026,Günther,ABW,Elversberg,7239128,986,79,75.8,10.9,68202,5574,1,fit,,,,vorlaeufig,93,startelf,0,0,49
-13,2026-12-13T08:44:41+01:00,3232,Pfeiffer,ST,Elversberg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,3284,Rohr,ABW,Elversberg,15513349,1266,90,97.4,5.8,74884,6006,1,fit,,,,vorlaeufig,100,startelf,0,0,60
-13,2026-12-13T08:44:41+01:00,3350,Keidel,ABW,Elversberg,14363071,1192,108,91.7,7.5,72506,6006,1,fit,,,Aaron,vorlaeufig,100,startelf,0,0,78
-13,2026-12-13T08:44:41+01:00,6148,Pinckert,ABW,Elversberg,10869314,1118,111,86.0,10.2,72219,6006,1,fit,,,Maurice,vorlaeufig,100,startelf,0,0,81
-13,2026-12-13T08:44:41+01:00,6149,Lehmann,TW,Elversberg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,6158,Schnellbacher,ST,Elversberg,500000,36,0,2.8,0.0,2386,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,6160,Kristof,TW,Elversberg,9229916,1197,147,92.1,15.9,75978,6006,1,fit,,,,vorlaeufig,100,startelf,0,0,117
-13,2026-12-13T08:44:41+01:00,6183,Futkeu,ST,Elversberg,4960374,764,303,58.8,61.1,22627,4569,1,fit,,,,vorlaeufig,76,startelf,1,2,108
-13,2026-12-13T08:44:41+01:00,7278,Poreba,MF,Elversberg,9424665,941,68,72.4,7.2,75978,6006,1,fit,,,,vorlaeufig,100,startelf,0,0,38
-13,2026-12-13T08:44:41+01:00,7441,Campbell,MF,Elversberg,3227664,457,0,35.2,0.0,27596,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,7463,Onyeka,MF,Elversberg,7329444,882,304,67.8,41.5,36660,3878,1,fit,,,Clainsman,vorlaeufig,65,startelf,2,0,89
-13,2026-12-13T08:44:41+01:00,7514,Le Joncour,ABW,Elversberg,2110127,99,0,7.6,0.0,4614,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,8252,Krattenmacher,MF,Elversberg,6606772,992,27,76.3,4.1,38578,2125,3,fit,,,nico,vorlaeufig,35,eingewechselt,0,0,17
-13,2026-12-13T08:44:41+01:00,8296,Schmahl,MF,Elversberg,500000,99,0,7.6,0.0,11305,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,8301,Sirch,ABW,Elversberg,2273710,486,71,37.4,31.2,41582,6006,3,fit,,,,vorlaeufig,100,startelf,0,0,41
-13,2026-12-13T08:44:41+01:00,9224,Zimmerschied,MF,Elversberg,1689089,161,52,12.4,30.8,12744,3880,3,fit,,,,vorlaeufig,65,startelf,0,0,17
-13,2026-12-13T08:44:41+01:00,9384,Darvich,MF,Elversberg,500000,199,24,15.3,48.0,19901,2127,5,fit,,,,vorlaeufig,35,eingewechselt,0,0,14
-13,2026-12-13T08:44:41+01:00,9995,Mokwa,ST,Elversberg,5975543,504,9,38.8,1.5,53998,1437,5,fit,,,,vorlaeufig,24,eingewechselt,0,0,-1
-13,2026-12-13T08:44:41+01:00,11253,Mickelson,ABW,Elversberg,500000,142,0,10.9,0.0,6278,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,12317,Adam,ST,Elversberg,500000,71,17,5.5,34.0,6393,432,5,fit,,,,vorlaeufig,7,eingewechselt,0,0,2
-13,2026-12-13T08:44:41+01:00,32,Karius,TW,Schalke,16268830,1456,143,112.0,8.8,73095,5880,1,fit,,,schwungzent,vorlaeufig,98,startelf,0,0,118
-13,2026-12-13T08:44:41+01:00,670,Karaman,ST,Schalke,6976944,735,195,56.5,27.9,54544,4768,1,fit,,,Aaron,vorlaeufig,79,startelf,1,0,85
-13,2026-12-13T08:44:41+01:00,755,Müller,TW,Schalke,500000,72,0,5.5,0.0,2906,0,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,1012,Džeko,ST,Schalke,1748497,117,23,9.0,13.2,21843,1116,5,fit,,,,vorlaeufig,19,eingewechselt,0,0,13
-13,2026-12-13T08:44:41+01:00,1691,Porath,MF,Schalke,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2449,Hwang,ST,Schalke,2304311,439,174,33.8,75.5,35815,4140,3,fit,,,,vorlaeufig,69,startelf,1,0,64
-13,2026-12-13T08:44:41+01:00,2762,Becker,ABW,Schalke,2021687,589,30,45.3,14.8,40536,1113,5,fit,,,,vorlaeufig,19,eingewechselt,0,0,20
-13,2026-12-13T08:44:41+01:00,2876,Schallenberg,MF,Schalke,500000,-53,0,-4.1,0.0,6263,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,2967,El-Faouzi,MF,Schalke,5207950,670,131,51.5,25.2,66785,5880,1,fit,,,,vorlaeufig,98,startelf,0,1,61
-13,2026-12-13T08:44:41+01:00,3022,Lasme,ST,Schalke,500000,-30,0,-2.3,0.0,596,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,3029,Ljubičić,MF,Schalke,4603857,372,54,28.6,11.7,39460,4766,1,fit,,,,vorlaeufig,79,startelf,0,0,24
-13,2026-12-13T08:44:41+01:00,3307,Bachmann,MF,Schalke,500000,84,11,6.5,22.0,6003,1111,5,fit,,,,vorlaeufig,19,eingewechselt,0,0,1
-13,2026-12-13T08:44:41+01:00,4406,Dina Ebimbe,MF,Schalke,2406013,470,0,36.2,0.0,33856,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
-13,2026-12-13T08:44:41+01:00,4606,Kuruçay,ABW,Schalke,9468949,1024,89,78.8,9.4,72901,5880,1,fit,,,schwungzent,vorlaeufig,98,startelf,0,0,64
-13,2026-12-13T08:44:41+01:00,6172,Adamu,ST,Schalke,2440055,298,13,22.9,5.3,37250,1739,3,fit,,,,vorlaeufig,29,eingewechselt,0,0,3
-13,2026-12-13T08:44:41+01:00,7156,Wöber,ABW,Schalke,500000,227,0,17.5,0.0,12753,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,7242,Gosens,ABW,Schalke,4530283,663,152,51.0,33.6,42388,5102,2,fit,,,Felix,vorlaeufig,85,startelf,0,1,77
-13,2026-12-13T08:44:41+01:00,8222,Sylla,ST,Schalke,2207345,190,121,14.6,54.8,30771,4763,3,fit,,,,vorlaeufig,79,startelf,1,0,11
-13,2026-12-13T08:44:41+01:00,8235,Gantenbein,ABW,Schalke,1964970,170,14,13.1,7.1,10519,777,4,fit,,,Clainsman,vorlaeufig,13,eingewechselt,0,0,4
-13,2026-12-13T08:44:41+01:00,8277,Becker,ABW,Schalke,4898118,454,66,34.9,13.5,41825,5880,1,fit,,,,vorlaeufig,98,startelf,0,0,41
-13,2026-12-13T08:44:41+01:00,10916,Ayhan,ABW,Schalke,3538005,211,127,16.2,35.9,27902,5880,2,fit,,,,vorlaeufig,98,startelf,0,0,67
-13,2026-12-13T08:44:41+01:00,12158,Vozar,MF,Schalke,500000,5,0,0.4,0.0,1178,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,12297,Tanaka,MF,Schalke,3131100,416,0,32.0,0.0,44641,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,13431,Siebeking,TW,Schalke,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
-13,2026-12-13T08:44:41+01:00,13448,Aouchiche,MF,Schalke,11298236,883,0,67.9,0.0,57350,0,3,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,4199,García,MF,Leverkusen,41851955,2138,220,164.5,5.3,74299,5715,1,fit,gekauft,42680003,Kai,vorlaeufig,95,startelf,0,1,125
+13,2026-12-14T08:12:38+01:00,6080,Pavlović,MF,Bayern,40069290,2005,67,154.2,1.7,63199,5724,1,fit,gekauft,34676324,Kai,vorlaeufig,95,startelf,0,0,137
+13,2026-12-14T08:12:38+01:00,12321,Simpson-Pusey,ABW,Köln,12923632,1217,145,93.6,11.2,75186,5717,1,fit,gekauft,12500000,Kai,vorlaeufig,95,startelf,0,0,115
+13,2026-12-14T08:12:38+01:00,11255,Katic,ABW,Schalke,13703622,1351,231,103.9,16.9,72945,5880,2,fit,gekauft,12430089,Kai,vorlaeufig,98,startelf,0,1,151
+13,2026-12-14T08:12:38+01:00,2746,Schick,ST,Leverkusen,35476960,2069,0,159.2,0.0,57518,0,3,angeschlagen,gekauft,30783332,Kai,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2247,Sosa,ABW,Köln,14504968,1110,178,85.4,12.3,52214,3967,1,fit,gekauft,7210368,Kai,vorlaeufig,66,startelf,0,1,98
+13,2026-12-14T08:12:38+01:00,17288,Regeer,MF,Bremen,14511427,993,-5,76.4,-0.3,61439,1849,1,angeschlagen,gekauft,14273888,Kai,vorlaeufig,31,startelf,0,0,15
+13,2026-12-14T08:12:38+01:00,4596,Gruda,MF,Leipzig,26008819,1276,90,98.2,3.5,45812,5717,1,fit,gekauft,18767693,Kai,vorlaeufig,95,startelf,0,0,120
+13,2026-12-14T08:12:38+01:00,11675,Díaz,ST,Bayern,44518608,1242,-26,95.5,-0.6,39171,5724,2,fit,gekauft,46233893,Kai,vorlaeufig,95,startelf,0,0,44
+13,2026-12-14T08:12:38+01:00,9507,Nusa,MF,Leipzig,35662435,2075,114,159.6,3.2,60813,5717,1,fit,gekauft,40673323,Kai,vorlaeufig,95,startelf,0,0,144
+13,2026-12-14T08:12:38+01:00,577,Batz,TW,M'gladbach,10441254,882,135,67.8,12.9,34708,5824,1,fit,gekauft,8633325,Kai,vorlaeufig,97,startelf,0,0,135
+13,2026-12-14T08:12:38+01:00,17282,Moore,MF,Köln,9757101,1033,299,79.5,30.6,51038,5717,3,fit,gekauft,9656639,Kai,vorlaeufig,95,startelf,2,0,109
+13,2026-12-14T08:12:38+01:00,7215,Makengo,ABW,Freiburg,21071716,1264,0,97.2,0.0,63274,0,2,fit,gekauft,22863872,Kai,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,60,Kohr,ABW,Mainz,500000,96,0,7.4,0.0,4824,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,550,Bell,ABW,Mainz,500000,,0,,0.0,,,4,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,620,Schwolow,TW,Mainz,500000,582,0,44.8,0.0,29575,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1540,Da Costa,ABW,Mainz,6390550,847,28,65.2,4.4,53179,4405,1,fit,,,,vorlaeufig,73,startelf,0,0,48
+13,2026-12-14T08:12:38+01:00,1590,Zentner,TW,Mainz,11219928,871,123,67.0,11.0,46485,5646,1,fit,,,,vorlaeufig,94,startelf,0,0,153
+13,2026-12-14T08:12:38+01:00,1639,Amiri,MF,Mainz,28520832,1316,41,101.2,1.4,71570,5646,1,fit,,,Felix,vorlaeufig,94,startelf,0,0,71
+13,2026-12-14T08:12:38+01:00,2006,Posch,ABW,Mainz,9201313,1007,132,77.5,14.3,63959,5646,1,fit,,,,vorlaeufig,94,startelf,0,1,107
+13,2026-12-14T08:12:38+01:00,2030,Tietz,ST,Mainz,25281549,1369,15,105.3,0.6,64746,4939,1,fit,,,Paul Block,vorlaeufig,82,startelf,0,0,40
+13,2026-12-14T08:12:38+01:00,2232,Mwene,ABW,Mainz,4608676,695,0,53.5,0.0,50502,1246,3,fit,,,,vorlaeufig,21,eingewechselt,0,0,25
+13,2026-12-14T08:12:38+01:00,2399,Maloney,MF,Mainz,500000,97,0,7.5,0.0,4083,0,4,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2476,Lee,MF,Mainz,4581785,762,-11,58.6,-2.4,34244,719,4,fit,,,,vorlaeufig,12,eingewechselt,0,0,9
+13,2026-12-14T08:12:38+01:00,2646,Becker,ST,Mainz,12361691,1107,37,85.2,3.0,54513,1942,3,fit,,,schwungzent,vorlaeufig,32,eingewechselt,0,0,62
+13,2026-12-14T08:12:38+01:00,2702,Martel,MF,Mainz,4268518,326,58,25.1,13.6,24808,5646,2,fit,,,,vorlaeufig,94,startelf,0,0,88
+13,2026-12-14T08:12:38+01:00,2822,Silas,ST,Mainz,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2895,Nebel,MF,Mainz,3435070,35,1,2.7,0.3,12782,1241,5,fit,,,,vorlaeufig,21,eingewechselt,0,0,26
+13,2026-12-14T08:12:38+01:00,3041,Widmer,ABW,Mainz,2655858,139,-10,10.7,-3.8,25558,4400,3,fit,,,,vorlaeufig,73,startelf,0,0,10
+13,2026-12-14T08:12:38+01:00,3318,Königsdörffer,ST,Mainz,4117481,580,103,44.6,25.0,33337,3704,3,fit,,,,vorlaeufig,62,startelf,1,0,43
+13,2026-12-14T08:12:38+01:00,3470,Caci,ABW,Mainz,19011449,1492,28,114.8,1.5,64714,5646,1,fit,,,schwungzent,vorlaeufig,94,startelf,0,0,58
+13,2026-12-14T08:12:38+01:00,6111,Hollerbach,ST,Mainz,2094480,312,-21,24.0,-10.0,10707,706,5,fit,,,,vorlaeufig,12,eingewechselt,0,0,-1
+13,2026-12-14T08:12:38+01:00,8307,Sano,MF,Mainz,17840930,1153,20,88.7,1.1,73090,4926,1,fit,,,Jonnhji,vorlaeufig,82,startelf,0,0,45
+13,2026-12-14T08:12:38+01:00,10122,Gruber,ABW,Mainz,11387155,881,47,67.8,4.1,52556,5646,1,fit,,,,vorlaeufig,94,startelf,0,0,77
+13,2026-12-14T08:12:38+01:00,11261,Kawasaki,MF,Mainz,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,11665,Potulski,ABW,Mainz,4722670,810,0,62.3,0.0,55240,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,11666,Kinzig,TW,Mainz,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,13438,Ruoppi,MF,Mainz,500000,85,0,6.5,0.0,2479,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,17179,Nakuzola,ABW,Mainz,500000,53,0,4.1,0.0,3585,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1664,Mittelstädt,ABW,Stuttgart,33302595,1817,85,139.8,2.6,55187,2404,3,fit,,,nico,vorlaeufig,40,eingewechselt,0,0,70
+13,2026-12-14T08:12:38+01:00,1671,Prömel,MF,Stuttgart,16079886,1077,17,82.8,1.1,53108,117,3,fit,,,Felix,vorlaeufig,2,eingewechselt,0,0,2
+13,2026-12-14T08:12:38+01:00,2068,Zagadou,ABW,Stuttgart,1526149,133,133,10.2,87.1,4379,,3,fit,,,,vorlaeufig,73,startelf,0,0,108
+13,2026-12-14T08:12:38+01:00,2120,Nartey,MF,Stuttgart,4310435,272,102,20.9,23.7,14560,3520,3,fit,,,,vorlaeufig,59,startelf,0,0,82
+13,2026-12-14T08:12:38+01:00,2172,Führich,MF,Stuttgart,22607138,1266,335,97.4,14.8,50892,4392,2,fit,,,Jonnhji,vorlaeufig,73,startelf,1,0,220
+13,2026-12-14T08:12:38+01:00,2199,Vagnoman,ABW,Stuttgart,9847581,741,0,57.0,0.0,34380,0,3,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2214,Karazor,MF,Stuttgart,4455079,583,155,44.8,34.8,34729,5925,3,fit,,,,vorlaeufig,99,startelf,0,0,135
+13,2026-12-14T08:12:38+01:00,2237,Bredlow,TW,Stuttgart,507868,421,25,32.4,49.2,29110,5925,5,fit,,,,vorlaeufig,99,startelf,0,0,5
+13,2026-12-14T08:12:38+01:00,2445,Funk,TW,Stuttgart,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2694,Stiller,MF,Stuttgart,24155181,1037,224,79.8,9.3,49784,5925,2,fit,,,Paul Block,vorlaeufig,99,startelf,0,0,204
+13,2026-12-14T08:12:38+01:00,2854,Demirović,ST,Stuttgart,18367096,905,15,69.6,0.8,49016,1540,3,fit,,,,vorlaeufig,26,eingewechselt,0,0,5
+13,2026-12-14T08:12:38+01:00,2988,Leweling,MF,Stuttgart,13659417,687,43,52.8,3.1,42155,1533,3,fit,,,Paul Block,vorlaeufig,26,eingewechselt,0,0,33
+13,2026-12-14T08:12:38+01:00,3190,Chabot,ABW,Stuttgart,16224030,1143,0,87.9,0.0,55168,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,3193,Tiago Tomás,ST,Stuttgart,2889212,225,108,17.3,37.4,12832,4385,4,fit,,,,vorlaeufig,73,startelf,0,0,83
+13,2026-12-14T08:12:38+01:00,4296,Pejčinović,ST,Stuttgart,5135217,395,23,30.4,4.5,33564,5925,3,fit,,,,vorlaeufig,99,startelf,0,0,3
+13,2026-12-14T08:12:38+01:00,4589,Diehl,ST,Stuttgart,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,6085,Seimen,TW,Stuttgart,13334826,794,0,61.1,0.0,46063,0,1,angeschlagen,,,nico,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,7158,Undav,ST,Stuttgart,30332557,848,0,65.2,0.0,50179,0,3,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,7257,Stergiou,ABW,Stuttgart,500000,-8,0,-0.6,0.0,1286,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,7349,Jeltsch,ABW,Stuttgart,8971392,880,153,67.7,17.1,50726,5925,2,fit,,,,vorlaeufig,99,startelf,0,0,133
+13,2026-12-14T08:12:38+01:00,7781,Sauer,MF,Stuttgart,1539156,72,0,5.5,0.0,8179,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,8247,Hendriks,ABW,Stuttgart,11753631,907,0,69.8,0.0,56088,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,9615,Al Dakhil,ABW,Stuttgart,1758721,23,0,1.8,0.0,6447,0,3,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,10112,Jaquez,ABW,Stuttgart,7731737,460,21,35.4,2.7,20585,1545,1,fit,,,1. FC Infantino,vorlaeufig,26,eingewechselt,0,0,11
+13,2026-12-14T08:12:38+01:00,11043,Assignon,ABW,Stuttgart,517979,146,124,11.2,239.4,9774,5925,5,fit,,,,vorlaeufig,99,startelf,0,0,104
+13,2026-12-14T08:12:38+01:00,11955,El Khannouss,MF,Stuttgart,19031943,1255,294,96.5,15.4,44777,5808,3,fit,,,MicheleFerra,vorlaeufig,97,startelf,1,0,184
+13,2026-12-14T08:12:38+01:00,12367,Spalt,MF,Stuttgart,1814523,190,0,14.6,0.0,13465,0,5,verletzt,,,MicheleFerra,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,524,Baumann,TW,Hoffenheim,12071017,1249,73,96.1,6.0,76577,5724,1,fit,,,,vorlaeufig,95,startelf,0,0,48
+13,2026-12-14T08:12:38+01:00,1815,Kramarić,MF,Hoffenheim,4046757,295,5,22.7,1.2,30955,334,4,fit,,,,vorlaeufig,6,eingewechselt,0,0,-10
+13,2026-12-14T08:12:38+01:00,1954,Bernardo,ABW,Hoffenheim,4054336,207,0,15.9,0.0,21987,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,2373,Kabak,ABW,Hoffenheim,12668855,1049,0,80.7,0.0,53046,0,5,gesperrt (Rot),,,MicheleFerra,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2803,Lemperle,ST,Hoffenheim,7147352,547,53,42.1,7.4,39225,962,3,fit,,,,vorlaeufig,16,eingewechselt,0,1,-2
+13,2026-12-14T08:12:38+01:00,2852,Philipp,TW,Hoffenheim,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3124,Wimmer,MF,Hoffenheim,4171376,356,33,27.4,7.9,23203,1796,3,fit,,,Paul Block,vorlaeufig,30,eingewechselt,0,0,8
+13,2026-12-14T08:12:38+01:00,3158,Asllani,ST,Hoffenheim,16789642,1068,166,82.2,9.9,42663,5388,2,fit,,,Jonnhji,vorlaeufig,90,startelf,1,0,61
+13,2026-12-14T08:12:38+01:00,3204,Conté,ST,Hoffenheim,10620543,898,53,69.1,5.0,39826,3928,3,fit,,,1. FC Infantino,vorlaeufig,65,startelf,0,0,38
+13,2026-12-14T08:12:38+01:00,3471,Hložek,ST,Hoffenheim,6460467,1080,287,83.1,44.4,46481,4762,3,fit,,,Clainsman,vorlaeufig,79,startelf,2,0,107
+13,2026-12-14T08:12:38+01:00,7543,Moerstedt,ST,Hoffenheim,1047408,114,0,8.8,0.0,10318,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,7673,Hajdari,ABW,Hoffenheim,500000,230,0,17.7,0.0,20201,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,7717,Prass,MF,Hoffenheim,14685203,880,27,67.7,1.8,38194,2824,1,fit,,,Jonnhji,vorlaeufig,47,startelf,0,0,12
+13,2026-12-14T08:12:38+01:00,7745,Coufal,ABW,Hoffenheim,23602633,1253,135,96.4,5.7,69222,5724,1,fit,,,,vorlaeufig,95,startelf,0,0,110
+13,2026-12-14T08:12:38+01:00,7750,Hranác,ABW,Hoffenheim,1015486,229,70,17.6,68.9,17321,5724,3,fit,,,,vorlaeufig,95,startelf,0,0,45
+13,2026-12-14T08:12:38+01:00,8289,Petersson,TW,Hoffenheim,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,9598,Gendrey,ABW,Hoffenheim,500000,40,0,3.1,0.0,2148,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,11161,Machida,ABW,Hoffenheim,15731704,1151,94,88.5,6.0,59014,5724,1,fit,,,Jonnhji,vorlaeufig,95,startelf,0,0,69
+13,2026-12-14T08:12:38+01:00,11162,Avdullahu,MF,Hoffenheim,12622851,1042,90,80.2,7.1,74764,5724,1,fit,,,1. FC Infantino,vorlaeufig,95,startelf,0,0,65
+13,2026-12-14T08:12:38+01:00,11591,Lenz,MF,Hoffenheim,500000,-21,0,-1.6,0.0,1088,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,11631,Burger,MF,Hoffenheim,10905312,947,94,72.8,8.6,53464,2926,5,gesperrt (5. Gelbe),,,,vorlaeufig,49,eingewechselt,0,1,24
+13,2026-12-14T08:12:38+01:00,11959,Daghim,ST,Hoffenheim,12951372,1224,92,94.2,7.1,59903,5390,2,fit,,,1. FC Infantino,vorlaeufig,90,startelf,0,0,67
+13,2026-12-14T08:12:38+01:00,14908,Abraha,ABW,Hoffenheim,1543569,92,41,7.1,26.6,7902,336,4,fit,,,,vorlaeufig,6,eingewechselt,0,0,26
+13,2026-12-14T08:12:38+01:00,15193,Rots,ABW,Hoffenheim,5322612,608,101,46.8,19.0,43978,5724,1,fit,,,,vorlaeufig,95,startelf,0,0,76
+13,2026-12-14T08:12:38+01:00,15262,De Cat,MF,Hoffenheim,500000,-11,0,-0.8,0.0,2514,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,49,Ginter,ABW,Freiburg,30828353,1669,92,128.4,3.0,74767,5646,1,fit,,,Felix,vorlaeufig,94,startelf,0,0,62
+13,2026-12-14T08:12:38+01:00,89,Günter,ABW,Freiburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,118,Grifo,MF,Freiburg,5672550,719,94,55.3,16.6,16428,666,3,fit,,,,vorlaeufig,11,eingewechselt,0,1,29
+13,2026-12-14T08:12:38+01:00,1257,Kübler,ABW,Freiburg,500000,502,135,38.6,270.0,26508,4986,4,fit,,,,vorlaeufig,83,startelf,0,1,55
+13,2026-12-14T08:12:38+01:00,1645,Eggestein,MF,Freiburg,25396377,1530,66,117.7,2.6,74767,5646,1,fit,,,Maurice,vorlaeufig,94,startelf,0,0,36
+13,2026-12-14T08:12:38+01:00,1767,Huth,TW,Freiburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1858,Jung,ABW,Freiburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1910,Müller,TW,Freiburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2084,Lienhart,ABW,Freiburg,23208205,1383,146,106.4,6.3,72100,5646,3,fit,,,1. FC Infantino,vorlaeufig,94,startelf,0,0,116
+13,2026-12-14T08:12:38+01:00,2125,Beste,MF,Freiburg,15089385,1241,257,95.5,17.0,55489,5565,1,fit,,,,vorlaeufig,93,startelf,1,1,92
+13,2026-12-14T08:12:38+01:00,2176,Höler,ST,Freiburg,1896663,349,84,26.8,44.3,24687,4980,3,fit,,,,vorlaeufig,83,startelf,0,0,104
+13,2026-12-14T08:12:38+01:00,2722,Osterhage,MF,Freiburg,500000,76,0,5.8,0.0,5894,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3209,Engelhardt,MF,Freiburg,18924278,1214,75,93.4,4.0,62675,5646,1,fit,,,schwungzent,vorlaeufig,94,startelf,0,0,45
+13,2026-12-14T08:12:38+01:00,3218,Backhaus,TW,Freiburg,10981855,1222,146,94.0,13.3,74767,5646,1,fit,,,1. FC Infantino,vorlaeufig,94,startelf,0,0,116
+13,2026-12-14T08:12:38+01:00,3304,Matanović,ST,Freiburg,29157851,1763,259,135.6,8.9,57873,4385,2,fit,,,Maurice,vorlaeufig,73,startelf,2,0,79
+13,2026-12-14T08:12:38+01:00,4335,Scherhant,MF,Freiburg,18817525,1316,0,101.2,0.0,52742,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,6209,Treu,ABW,Freiburg,14859392,891,76,68.5,5.1,59591,5646,1,fit,,,,vorlaeufig,94,startelf,0,0,46
+13,2026-12-14T08:12:38+01:00,7216,Rosenfelder,ABW,Freiburg,1006882,128,25,9.8,24.8,5375,660,3,fit,,,,vorlaeufig,11,eingewechselt,0,0,5
+13,2026-12-14T08:12:38+01:00,8363,Yilmaz,ABW,Freiburg,500000,24,0,1.8,0.0,1390,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,8364,Ogbus,ABW,Freiburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,11006,Suzuki,MF,Freiburg,21897003,1279,183,98.4,8.4,56037,5558,2,fit,,,Aaron,vorlaeufig,93,startelf,1,0,63
+13,2026-12-14T08:12:38+01:00,11007,Irié,MF,Freiburg,2958753,522,20,40.2,6.8,16182,80,3,fit,,,,vorlaeufig,1,eingewechselt,0,0,5
+13,2026-12-14T08:12:38+01:00,14048,Goto,ST,Freiburg,2480431,359,41,27.6,16.5,16155,1261,4,fit,,,,vorlaeufig,21,eingewechselt,0,0,16
+13,2026-12-14T08:12:38+01:00,15196,Yamamoto,MF,Freiburg,500000,24,18,1.8,36.0,3894,88,5,fit,,,,vorlaeufig,1,eingewechselt,0,0,3
+13,2026-12-14T08:12:38+01:00,4,Blaswich,TW,Leverkusen,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,72,Flekken,TW,Leverkusen,10396978,1214,149,93.4,14.3,75835,5715,1,fit,,,,vorlaeufig,95,startelf,0,0,69
+13,2026-12-14T08:12:38+01:00,78,Hofmann,MF,Leverkusen,2991761,285,0,21.9,0.0,9873,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,663,Andrich,ABW,Leverkusen,2931650,367,0,28.2,0.0,14453,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2661,Diaby,ST,Leverkusen,19163327,900,148,69.2,7.7,38648,4105,2,fit,,,Jonnhji,vorlaeufig,68,startelf,0,1,66
+13,2026-12-14T08:12:38+01:00,2783,Tapsoba,ABW,Leverkusen,26286206,1305,174,100.4,6.6,74866,5715,1,fit,,,schwungzent,vorlaeufig,95,startelf,0,0,114
+13,2026-12-14T08:12:38+01:00,2846,Tillman,MF,Leverkusen,8998757,825,125,63.5,13.9,30338,504,4,fit,,,,vorlaeufig,8,eingewechselt,1,0,25
+13,2026-12-14T08:12:38+01:00,3754,Vázquez,ABW,Leverkusen,830067,62,0,4.8,0.0,8814,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3759,Gutiérrez,ABW,Leverkusen,29912387,1874,172,144.2,5.8,74252,5715,1,fit,,,nico,vorlaeufig,95,startelf,0,0,112
+13,2026-12-14T08:12:38+01:00,4318,Oermann,ABW,Leverkusen,500000,36,0,2.8,0.0,968,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,4563,Badé,ABW,Leverkusen,6470766,534,175,41.1,27.0,23280,5715,3,fit,,,,vorlaeufig,95,startelf,0,0,115
+13,2026-12-14T08:12:38+01:00,6061,Maza,MF,Leverkusen,35761906,1844,210,141.8,5.9,66441,5210,1,fit,,,nico,vorlaeufig,87,startelf,0,1,124
+13,2026-12-14T08:12:38+01:00,6745,Boniface,ST,Leverkusen,500000,49,0,3.8,0.0,1442,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,7269,Tella,MF,Leverkusen,8552913,586,71,45.1,8.3,18808,1610,3,fit,,,,vorlaeufig,27,eingewechselt,0,0,47
+13,2026-12-14T08:12:38+01:00,7963,Quansah,ABW,Leverkusen,23423171,1404,119,108.0,5.1,67850,5219,1,fit,,,1. FC Infantino,vorlaeufig,87,startelf,0,0,70
+13,2026-12-14T08:12:38+01:00,8374,Terrier,ST,Leverkusen,500000,39,0,3.0,0.0,3012,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,11513,Kofane,ST,Leverkusen,6726977,610,181,46.9,26.9,20034,5715,3,fit,,,,vorlaeufig,95,startelf,1,0,61
+13,2026-12-14T08:12:38+01:00,11680,Eichhorn,MF,Leverkusen,1957306,,0,,0.0,,,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,11756,Culbreath,MF,Leverkusen,1342269,16,16,1.2,11.9,230,,5,fit,,,,vorlaeufig,4,eingewechselt,0,0,1
+13,2026-12-14T08:12:38+01:00,11956,Fernández,MF,Leverkusen,18146974,1342,133,103.2,7.3,55475,5715,2,fit,,,Clainsman,vorlaeufig,95,startelf,0,0,83
+13,2026-12-14T08:12:38+01:00,11957,Ben Seghir,MF,Leverkusen,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,13888,Doué,ABW,Leverkusen,6071136,162,25,12.5,4.1,3797,495,3,fit,,,,vorlaeufig,8,eingewechselt,0,0,5
+13,2026-12-14T08:12:38+01:00,14241,Medina,ABW,Leverkusen,9601357,910,0,70.0,0.0,51783,0,5,gesperrt (Rot),,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,15199,Moreira,ST,Leverkusen,20386438,1430,258,110.0,12.7,61767,5484,3,fit,,,,vorlaeufig,91,startelf,1,0,97
+13,2026-12-14T08:12:38+01:00,1225,Zingerle,TW,Leipzig,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1246,Orban,ABW,Leipzig,32350993,1782,97,137.1,3.0,74018,5717,1,fit,,,Jonnhji,vorlaeufig,95,startelf,0,0,127
+13,2026-12-14T08:12:38+01:00,1333,Klostermann,ABW,Leipzig,500000,-22,0,-1.7,0.0,3656,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1689,Henrichs,ABW,Leipzig,7985628,677,0,52.1,0.0,33994,0,3,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1728,Nyland,TW,Leipzig,965439,260,0,20.0,0.0,11601,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2141,Baku,ABW,Leipzig,19817691,1178,101,90.6,5.1,37587,5717,3,fit,,,,vorlaeufig,95,startelf,0,0,131
+13,2026-12-14T08:12:38+01:00,2275,Baumgartner,MF,Leipzig,16612644,655,159,50.4,9.6,16420,4443,3,fit,,,nico,vorlaeufig,74,startelf,1,0,94
+13,2026-12-14T08:12:38+01:00,2522,Raum,ABW,Leipzig,33144246,1602,145,123.2,4.4,63639,5717,1,fit,,,Felix,vorlaeufig,95,startelf,0,0,175
+13,2026-12-14T08:12:38+01:00,2687,Nkunku,ST,Leipzig,30315763,1388,7,106.8,0.2,40941,1274,3,fit,,,Paul Block,vorlaeufig,21,eingewechselt,0,0,27
+13,2026-12-14T08:12:38+01:00,2897,Reitz,MF,Leipzig,11291692,788,0,60.6,0.0,28427,1768,3,fit,,,nico,vorlaeufig,29,eingewechselt,0,0,20
+13,2026-12-14T08:12:38+01:00,6104,Guiu,ST,Leipzig,500000,-13,0,-1.0,0.0,1327,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,6176,Seiwald,MF,Leipzig,500000,384,0,29.5,0.0,28047,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,6300,Ouédraogo,MF,Leipzig,1053902,61,0,4.7,0.0,2047,0,5,Aufbautraining,,,Clainsman,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,7224,Castello Jr.,ABW,Leipzig,20640700,873,0,67.2,0.0,40579,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,7239,Finkgräfe,ABW,Leipzig,1916385,207,0,15.9,0.0,14237,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,8061,Bakayoko,ST,Leipzig,1157399,69,0,5.3,0.0,5798,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,8227,Vandevoordt,TW,Leipzig,22070113,1625,78,125.0,3.5,63639,5717,1,fit,,,,vorlaeufig,95,startelf,0,0,153
+13,2026-12-14T08:12:38+01:00,9776,Maksimović,MF,Leipzig,3628796,586,0,45.1,0.0,16734,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,10113,Gomis,ST,Leipzig,16406515,1222,-7,94.0,-0.4,38657,1271,3,fit,,,Maurice,vorlaeufig,21,eingewechselt,0,0,13
+13,2026-12-14T08:12:38+01:00,11008,Banzuzi,MF,Leipzig,13854025,1096,84,84.3,6.1,57332,5717,3,fit,,,Maurice,vorlaeufig,95,startelf,0,0,114
+13,2026-12-14T08:12:38+01:00,11886,Rômulo,ST,Leipzig,21581166,1264,24,97.2,1.1,46055,4446,3,fit,,,Felix,vorlaeufig,74,startelf,0,0,34
+13,2026-12-14T08:12:38+01:00,14249,El Aynaoui,MF,Leipzig,19395863,948,81,72.9,4.2,58781,5717,1,fit,,,Paul Block,vorlaeufig,95,startelf,0,0,111
+13,2026-12-14T08:12:38+01:00,14896,Koné,ABW,Leipzig,779046,128,-13,9.8,-16.7,5657,3949,1,fit,,,,vorlaeufig,66,startelf,0,0,57
+13,2026-12-14T08:12:38+01:00,15376,Estève,ABW,Leipzig,5030260,618,0,47.5,0.0,28943,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,51,Khedira,MF,Union Berlin,1639783,361,0,27.8,0.0,58672,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1223,Friedrich,ABW,Union Berlin,3198535,353,36,27.2,11.3,28835,5925,4,fit,,,,vorlaeufig,99,startelf,0,0,56
+13,2026-12-14T08:12:38+01:00,1553,Haberer,MF,Union Berlin,6268606,711,35,54.7,5.6,57335,5925,1,fit,,,,vorlaeufig,99,startelf,0,0,55
+13,2026-12-14T08:12:38+01:00,1955,Burke,ST,Union Berlin,2685640,85,1,6.5,0.4,19956,1985,3,fit,,,,vorlaeufig,33,eingewechselt,0,0,16
+13,2026-12-14T08:12:38+01:00,2065,Uduokhai,ABW,Union Berlin,1868377,410,0,31.5,0.0,30515,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2279,Rönnow,TW,Union Berlin,11725390,1410,117,108.5,10.0,70140,5925,1,fit,,,Maurice,vorlaeufig,99,startelf,0,0,137
+13,2026-12-14T08:12:38+01:00,2302,Jeong,MF,Union Berlin,500000,359,-44,27.6,-88.0,49442,4891,3,fit,,,,vorlaeufig,82,startelf,0,0,21
+13,2026-12-14T08:12:38+01:00,2400,Trimmel,ABW,Union Berlin,500000,33,0,2.5,0.0,10442,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2491,Skarke,MF,Union Berlin,500000,354,-18,27.2,-36.0,29977,1034,5,fit,,,,vorlaeufig,17,eingewechselt,0,0,-3
+13,2026-12-14T08:12:38+01:00,2717,Skov,MF,Union Berlin,500000,-12,0,-0.9,0.0,742,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3102,Rothe,ABW,Union Berlin,4340853,728,140,56.0,32.3,53999,5925,2,fit,,,,vorlaeufig,99,startelf,1,0,70
+13,2026-12-14T08:12:38+01:00,3187,Schäfer,MF,Union Berlin,4490343,700,2,53.8,0.4,60420,3944,1,fit,,,schwungzent,vorlaeufig,66,startelf,0,0,22
+13,2026-12-14T08:12:38+01:00,3364,Klaus,TW,Union Berlin,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3419,Raab,TW,Union Berlin,500000,9,0,0.7,0.0,6161,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3453,Köhn,ABW,Union Berlin,4634297,260,-55,20.0,-11.9,31918,2103,5,gesperrt (Gelb-Rot),,,,vorlaeufig,35,startelf,0,0,-40
+13,2026-12-14T08:12:38+01:00,4352,Nsoki,ABW,Union Berlin,500000,,0,,0.0,,,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,4446,Kemlein,MF,Union Berlin,758572,78,19,6.0,25.0,21187,1980,5,fit,,,,vorlaeufig,33,eingewechselt,0,0,34
+13,2026-12-14T08:12:38+01:00,4598,Juranović,ABW,Union Berlin,500000,300,0,23.1,0.0,16940,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,7684,Aebischer,MF,Union Berlin,4111766,451,13,34.7,3.2,66750,4895,2,fit,,,,vorlaeufig,82,startelf,0,0,78
+13,2026-12-14T08:12:38+01:00,7723,Querfeld,ABW,Union Berlin,9643660,654,41,50.3,4.3,40307,5925,2,fit,,,nico,vorlaeufig,99,startelf,0,0,61
+13,2026-12-14T08:12:38+01:00,8381,Burcu,MF,Union Berlin,500000,284,31,21.8,62.0,25930,1029,3,fit,,,,vorlaeufig,17,eingewechselt,0,0,46
+13,2026-12-14T08:12:38+01:00,9683,Ilic,ST,Union Berlin,4581691,157,3,12.1,0.7,20005,3939,1,fit,,,,vorlaeufig,66,startelf,0,0,23
+13,2026-12-14T08:12:38+01:00,10106,Ljubičić,ST,Union Berlin,500000,-27,0,-2.1,0.0,15107,0,4,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,12763,Latte Lath,ST,Union Berlin,1353267,167,-10,12.8,-7.4,25722,2445,3,fit,,,,vorlaeufig,41,startelf,0,0,10
+13,2026-12-14T08:12:38+01:00,13629,Güther,MF,Union Berlin,500000,0,0,0.0,0.0,2251,0,5,fit,,,Felix,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,14917,Van den Bosch,ABW,Union Berlin,5479595,540,23,41.5,4.2,57398,3479,1,fit,,,,vorlaeufig,58,eingewechselt,0,0,38
+13,2026-12-14T08:12:38+01:00,15301,Gray,ST,Union Berlin,500000,44,0,3.4,0.0,8158,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,17306,Imeri,MF,Union Berlin,2235257,285,0,21.9,0.0,22584,0,3,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,173,Tah,ABW,Bayern,31451575,1191,54,91.6,1.7,53282,5724,1,fit,,,Jonnhji,vorlaeufig,95,startelf,0,0,79
+13,2026-12-14T08:12:38+01:00,237,Neuer,TW,Bayern,1343710,537,0,41.3,0.0,26096,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,383,Ulreich,TW,Bayern,3220558,458,146,35.2,45.3,11441,5724,4,fit,,,,vorlaeufig,95,startelf,0,0,171
+13,2026-12-14T08:12:38+01:00,1685,Kimmich,MF,Bayern,53321365,1950,0,150.0,0.0,50833,0,5,gesperrt (Rot),,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1961,Gnabry,MF,Bayern,11190061,315,-5,24.2,-0.4,12033,1390,5,fit,,,,vorlaeufig,23,eingewechselt,0,0,15
+13,2026-12-14T08:12:38+01:00,1991,Upamecano,ABW,Bayern,34630719,1719,61,132.2,1.8,60419,5724,3,fit,,,Jonnhji,vorlaeufig,95,startelf,0,0,86
+13,2026-12-14T08:12:38+01:00,2038,Laimer,ABW,Bayern,14999734,996,0,76.6,0.0,39238,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,2300,Stanišić,ABW,Bayern,19194752,1094,34,84.2,1.8,53261,4322,3,fit,,,Paul Block,vorlaeufig,72,startelf,0,0,54
+13,2026-12-14T08:12:38+01:00,2366,Davies,ABW,Bayern,20269063,1038,30,79.8,1.5,35242,2926,3,fit,,,Jonnhji,vorlaeufig,49,eingewechselt,0,0,55
+13,2026-12-14T08:12:38+01:00,2804,Musiala,MF,Bayern,13388279,462,0,35.5,0.0,11058,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,3072,Urbig,TW,Bayern,9775557,712,0,54.8,0.0,38498,0,2,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3089,Ito,ABW,Bayern,6423730,115,58,8.8,9.0,6095,4334,3,fit,,,,vorlaeufig,72,startelf,0,0,78
+13,2026-12-14T08:12:38+01:00,3120,Bischof,MF,Bayern,24929135,1220,64,93.8,2.6,40077,5724,1,fit,,,nico,vorlaeufig,95,startelf,0,0,89
+13,2026-12-14T08:12:38+01:00,3543,Brown,ABW,Bayern,24886675,1411,206,108.5,8.3,50971,5724,2,fit,,,Felix,vorlaeufig,95,startelf,1,0,141
+13,2026-12-14T08:12:38+01:00,6668,Minjae,ABW,Bayern,15006623,879,0,67.6,0.0,37393,0,3,fit,,,Clainsman,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,7226,Kane,ST,Bayern,46198397,1685,0,129.6,0.0,47709,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,7498,Boey,ABW,Bayern,7386547,407,9,31.3,1.2,16466,1402,3,fit,,,,vorlaeufig,23,eingewechselt,0,0,29
+13,2026-12-14T08:12:38+01:00,8329,Olise,MF,Bayern,66501460,2875,0,221.2,0.0,57475,0,5,angeschlagen,,,nico,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,10789,Karl,MF,Bayern,22224212,1149,102,88.4,4.6,39208,5112,2,fit,,,,vorlaeufig,85,startelf,0,1,77
+13,2026-12-14T08:12:38+01:00,12314,Ndiaye,MF,Bayern,2931876,54,0,4.2,0.0,2959,0,4,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,14251,Saibari,ST,Bayern,5338033,859,0,66.1,0.0,23349,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,15502,Binder,MF,Bayern,4497298,21,-18,1.6,-4.0,3472,612,4,fit,,,,vorlaeufig,10,eingewechselt,0,0,2
+13,2026-12-14T08:12:38+01:00,18550,Codjo-Evora,ST,Bayern,7398053,165,4,12.7,0.5,14533,2824,2,fit,,,,vorlaeufig,47,startelf,0,0,19
+13,2026-12-14T08:12:38+01:00,357,Grahl,TW,Frankfurt,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,461,Chandler,ABW,Frankfurt,500000,12,0,0.9,0.0,1847,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,513,Götze,MF,Frankfurt,3340492,396,0,30.5,0.0,22081,0,3,fit,,,MicheleFerra,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2144,Koch,ABW,Frankfurt,19294921,1421,0,109.3,0.0,63015,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,2255,Burkardt,ST,Frankfurt,29745852,1370,62,105.4,2.1,65180,5824,1,fit,,,nico,vorlaeufig,97,startelf,0,0,62
+13,2026-12-14T08:12:38+01:00,2863,Knauff,MF,Frankfurt,10249334,847,73,65.2,7.1,38722,5824,1,fit,,,,vorlaeufig,97,startelf,0,0,73
+13,2026-12-14T08:12:38+01:00,2864,Collins,ABW,Frankfurt,3159093,253,0,19.5,0.0,21299,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2887,Dōan,MF,Frankfurt,8782128,792,14,60.9,1.6,52271,1192,4,fit,,,,vorlaeufig,20,eingewechselt,0,0,9
+13,2026-12-14T08:12:38+01:00,3019,Atubolu,TW,Frankfurt,16275211,1379,45,106.1,2.8,75590,5824,1,fit,,,Paul Block,vorlaeufig,97,startelf,0,0,45
+13,2026-12-14T08:12:38+01:00,6081,Uzun,MF,Frankfurt,23565344,1100,171,84.6,7.3,48069,5824,2,fit,,,nico,vorlaeufig,97,startelf,0,1,126
+13,2026-12-14T08:12:38+01:00,7275,Santos,TW,Frankfurt,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,7277,Chaïbi,MF,Frankfurt,16585701,1262,91,97.1,5.5,53522,4631,1,fit,,,Paul Block,vorlaeufig,77,startelf,0,0,96
+13,2026-12-14T08:12:38+01:00,7325,Baum,ABW,Frankfurt,8945625,846,84,65.1,9.4,57114,5824,1,fit,,,,vorlaeufig,97,startelf,0,0,84
+13,2026-12-14T08:12:38+01:00,7417,Aséko,MF,Frankfurt,4423883,610,79,46.9,17.9,38036,5824,3,fit,,,,vorlaeufig,97,startelf,0,0,79
+13,2026-12-14T08:12:38+01:00,8351,Højlund,MF,Frankfurt,602819,68,0,5.2,0.0,8602,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,10004,Ebnoutalib,ST,Frankfurt,25739508,1354,132,104.2,5.1,58358,5824,1,fit,,,Felix,vorlaeufig,97,startelf,1,0,52
+13,2026-12-14T08:12:38+01:00,11186,Maluze,ABW,Frankfurt,6920759,685,182,52.7,26.3,21706,5824,1,fit,,,,vorlaeufig,97,startelf,1,0,82
+13,2026-12-14T08:12:38+01:00,12284,Kosugi,ABW,Frankfurt,3470787,523,0,40.2,0.0,40645,0,5,fit,,,Clainsman,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,12285,Arrhov,MF,Frankfurt,500000,-11,0,-0.8,0.0,3274,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,12294,Amaimouni,MF,Frankfurt,2168585,143,0,11.0,0.0,9815,0,4,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,14920,Pimpong,ST,Frankfurt,500000,20,0,1.5,0.0,3006,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,15529,Ilicevic,MF,Frankfurt,599403,122,18,9.4,30.0,4643,1197,5,fit,,,,vorlaeufig,20,eingewechselt,0,0,13
+13,2026-12-14T08:12:38+01:00,15589,Otávio,ABW,Frankfurt,500000,-1,0,-0.1,0.0,611,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,16369,Onyedika,MF,Frankfurt,12429400,988,94,76.0,7.6,73869,4626,1,fit,,,Aaron,vorlaeufig,77,startelf,0,0,99
+13,2026-12-14T08:12:38+01:00,17285,Brassier,ABW,Frankfurt,18650781,1235,142,95.0,7.6,69429,5824,1,fit,,,,vorlaeufig,97,startelf,0,0,142
+13,2026-12-14T08:12:38+01:00,43,Weiser,ABW,Bremen,4280160,437,0,33.6,0.0,16642,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,157,Stark,ABW,Bremen,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,608,Füllkrug,ST,Bremen,27376504,1849,73,142.2,2.7,70687,5715,1,fit,,,Paul Block,vorlaeufig,95,startelf,0,0,103
+13,2026-12-14T08:12:38+01:00,1996,Friedl,ABW,Bremen,19786127,1294,-11,99.5,-0.6,74791,4615,5,gesperrt (Gelb-Rot),,,Maurice,vorlaeufig,77,startelf,0,0,14
+13,2026-12-14T08:12:38+01:00,2294,Pieper,ABW,Bremen,19816162,1322,37,101.7,1.9,69860,5715,1,fit,,,schwungzent,vorlaeufig,95,startelf,0,0,67
+13,2026-12-14T08:12:38+01:00,2842,Agu,ABW,Bremen,500000,,0,,0.0,,,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2939,Dinkçi,MF,Bremen,11478726,991,-6,76.2,-0.5,56323,5715,1,fit,,,Maurice,vorlaeufig,95,startelf,0,0,24
+13,2026-12-14T08:12:38+01:00,3139,Itten,ST,Bremen,500000,146,12,11.2,24.0,11713,1976,5,fit,,,,vorlaeufig,33,eingewechselt,0,0,32
+13,2026-12-14T08:12:38+01:00,3166,Topp,ST,Bremen,500000,,0,,0.0,,,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3228,Njinmah,ST,Bremen,4298833,338,-11,26.0,-2.6,11405,654,5,fit,,,,vorlaeufig,11,eingewechselt,0,0,9
+13,2026-12-14T08:12:38+01:00,3281,Reis,MF,Bremen,16335481,1224,49,94.2,3.0,71302,5715,1,fit,,,schwungzent,vorlaeufig,95,startelf,0,0,79
+13,2026-12-14T08:12:38+01:00,3450,Kolke,TW,Bremen,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3481,Stage,MF,Bremen,1920535,,0,,0.0,,,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,6174,Arthur,ABW,Bremen,9754204,866,9,66.6,0.9,57551,3739,1,fit,,,Clainsman,vorlaeufig,62,startelf,0,0,34
+13,2026-12-14T08:12:38+01:00,7167,Lynen,MF,Bremen,1941736,79,-9,6.1,-4.6,14586,3865,4,fit,,,,vorlaeufig,64,eingewechselt,0,0,16
+13,2026-12-14T08:12:38+01:00,7282,Deman,ABW,Bremen,9703493,968,0,74.5,0.0,63095,0,5,verletzt,,,Aaron,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,7721,Grüll,MF,Bremen,20501988,1349,16,103.8,0.8,58424,5060,1,fit,,,,vorlaeufig,84,startelf,0,0,41
+13,2026-12-14T08:12:38+01:00,8166,Chuki,MF,Bremen,12192989,943,13,72.5,1.1,59783,5055,2,fit,,,,vorlaeufig,84,startelf,0,0,38
+13,2026-12-14T08:12:38+01:00,9513,Hein,TW,Bremen,15800593,1522,32,117.1,2.0,75929,5715,1,fit,,,Jonnhji,vorlaeufig,95,startelf,0,0,62
+13,2026-12-14T08:12:38+01:00,9600,Schlager,TW,Bremen,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,10131,Stalmach,MF,Bremen,500000,268,0,20.6,0.0,9687,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,10134,Schmetgens,ABW,Bremen,4648207,467,12,35.9,2.6,28898,5715,1,fit,,,,vorlaeufig,95,startelf,0,0,42
+13,2026-12-14T08:12:38+01:00,11262,Musah,ST,Bremen,500000,26,0,2.0,0.0,3874,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,13449,Ndiaye,ABW,Bremen,500000,,0,,0.0,,,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,14923,Quetant,ST,Bremen,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,14926,Soylu,MF,Bremen,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,15256,Wójcik,ABW,Bremen,500000,289,-7,22.2,-14.0,9542,659,5,fit,,,,vorlaeufig,11,eingewechselt,0,0,13
+13,2026-12-14T08:12:38+01:00,15313,Erevbenagie,ST,Bremen,1471637,188,0,14.5,0.0,8184,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,54,Can,ABW,Dortmund,500000,,0,,0.0,,,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,75,Drewes,TW,Dortmund,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1704,Anton,ABW,Dortmund,36955714,1498,37,115.2,1.0,64836,4532,4,angeschlagen,,,,vorlaeufig,76,startelf,0,0,57
+13,2026-12-14T08:12:38+01:00,1856,Sabitzer,MF,Dortmund,3301579,477,0,36.7,0.0,19072,0,5,angeschlagen,,,Clainsman,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1873,Kobel,TW,Dortmund,18888724,1595,0,122.7,0.0,70119,0,5,verletzt,,,Clainsman,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,1920,Guirassy,ST,Dortmund,35347956,1312,128,100.9,3.6,58954,4526,1,fit,,,MicheleFerra,vorlaeufig,75,startelf,1,0,23
+13,2026-12-14T08:12:38+01:00,2148,Meyer,TW,Dortmund,1468809,93,93,7.2,63.3,5893,,1,fit,,,,vorlaeufig,98,startelf,0,0,68
+13,2026-12-14T08:12:38+01:00,2383,Schlotterbeck,ABW,Dortmund,33366177,1622,132,124.8,4.0,63251,5893,1,fit,,,Paul Block,vorlaeufig,98,startelf,0,0,107
+13,2026-12-14T08:12:38+01:00,2395,Ryerson,ABW,Dortmund,13821533,853,95,65.6,6.9,47354,5893,2,fit,,,,vorlaeufig,98,startelf,0,0,70
+13,2026-12-14T08:12:38+01:00,2714,Beier,ST,Dortmund,25577488,1348,120,103.7,4.7,58094,5630,2,fit,,,Paul Block,vorlaeufig,94,startelf,0,0,95
+13,2026-12-14T08:12:38+01:00,2736,Bensebaini,ABW,Dortmund,6970249,654,42,50.3,6.0,23146,1366,3,fit,,,,vorlaeufig,23,eingewechselt,0,0,27
+13,2026-12-14T08:12:38+01:00,3069,Nmecha,MF,Dortmund,33237157,2073,254,159.5,7.6,65669,5893,5,gesperrt (5. Gelbe),,,Jonnhji,vorlaeufig,98,startelf,1,0,139
+13,2026-12-14T08:12:38+01:00,7737,Veerman,MF,Dortmund,20025378,1432,294,110.2,14.7,50825,5893,2,fit,,,Felix,vorlaeufig,98,startelf,0,2,179
+13,2026-12-14T08:12:38+01:00,9440,Mane,ABW,Dortmund,2610948,215,23,16.5,8.8,10037,1360,3,fit,,,,vorlaeufig,23,eingewechselt,0,0,8
+13,2026-12-14T08:12:38+01:00,9698,Fábio Silva,ST,Dortmund,14091177,1007,153,77.5,10.9,39270,5124,2,fit,,,,vorlaeufig,85,startelf,1,0,48
+13,2026-12-14T08:12:38+01:00,10114,Chukwuemeka,MF,Dortmund,5369873,379,18,29.2,3.4,13351,769,3,fit,,,Felix,vorlaeufig,13,eingewechselt,0,0,3
+13,2026-12-14T08:12:38+01:00,10115,Svensson,ABW,Dortmund,20715330,1136,0,87.4,0.0,62858,0,4,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,11099,Bellingham,MF,Dortmund,21794388,1237,112,95.2,5.1,59850,5893,2,fit,,,,vorlaeufig,98,startelf,0,0,87
+13,2026-12-14T08:12:38+01:00,11100,Inácio,MF,Dortmund,500000,-53,0,-4.1,0.0,673,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,11101,Albert,ST,Dortmund,1634594,66,21,5.1,12.8,3116,263,3,fit,,,,vorlaeufig,4,eingewechselt,0,0,6
+13,2026-12-14T08:12:38+01:00,13472,Reggiani,ABW,Dortmund,500000,57,0,4.4,0.0,1999,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,14662,Lerma,MF,Dortmund,500000,,0,,0.0,,,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,14899,Prates,ABW,Dortmund,500000,51,0,3.9,0.0,817,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,15211,Gadou,ABW,Dortmund,26130509,1235,96,95.0,3.7,63408,5893,1,fit,,,Paul Block,vorlaeufig,98,startelf,0,0,71
+13,2026-12-14T08:12:38+01:00,15391,Riedl,ABW,Dortmund,1003652,24,0,1.8,0.0,506,,5,fit,,,Jonnhji,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,16378,Karetsas,MF,Dortmund,14231329,639,0,49.2,0.0,25113,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,16948,Konstantelias,MF,Dortmund,733038,181,0,13.9,0.0,3348,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,17309,Nwaneri,MF,Dortmund,4547421,555,0,42.7,0.0,23511,0,4,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,493,Gregoritsch,ST,Augsburg,19925030,1322,51,101.7,2.6,45669,2976,3,fit,,,Clainsman,vorlaeufig,50,eingewechselt,0,0,56
+13,2026-12-14T08:12:38+01:00,1809,Wolf,MF,Augsburg,10320351,1093,22,84.1,2.1,48088,4395,3,fit,,,schwungzent,vorlaeufig,73,startelf,0,0,47
+13,2026-12-14T08:12:38+01:00,1811,Gouweleeuw,ABW,Augsburg,2919473,334,0,25.7,0.0,22677,0,3,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2195,Dahmen,TW,Augsburg,14591123,1554,52,119.5,3.6,76483,5893,1,fit,,,Felix,vorlaeufig,98,startelf,0,0,77
+13,2026-12-14T08:12:38+01:00,2764,Keitel,MF,Augsburg,6488853,601,0,46.2,0.0,32598,0,3,fit,,,schwungzent,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3176,Ibrahimović,MF,Augsburg,6196090,755,0,58.1,0.0,33672,0,3,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3183,Kade,ST,Augsburg,16449708,1023,173,78.7,10.5,48739,5893,2,fit,,,Jonnhji,vorlaeufig,98,startelf,1,0,118
+13,2026-12-14T08:12:38+01:00,4654,Kömür,MF,Augsburg,1664518,525,89,40.4,53.5,18364,4726,3,fit,,,,vorlaeufig,79,startelf,0,0,114
+13,2026-12-14T08:12:38+01:00,6168,Fellhauer,MF,Augsburg,10653185,1007,103,77.5,9.7,66320,5893,1,fit,,,Clainsman,vorlaeufig,98,startelf,0,1,68
+13,2026-12-14T08:12:38+01:00,7283,Brackelmann,ABW,Augsburg,10651484,937,51,72.1,4.8,50941,5893,3,fit,,,,vorlaeufig,98,startelf,0,0,76
+13,2026-12-14T08:12:38+01:00,7336,Suso,MF,Augsburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,7676,Rieder,MF,Augsburg,26478915,2005,177,154.2,6.7,75841,5893,1,fit,,,Maurice,vorlaeufig,98,startelf,1,0,112
+13,2026-12-14T08:12:38+01:00,7696,Labrović,TW,Augsburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,8355,Banks,ABW,Augsburg,3888278,398,0,30.6,0.0,23079,0,4,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,9642,Matsima,ABW,Augsburg,9651744,918,19,70.6,2.0,56902,3845,3,fit,,,Paul Block,vorlaeufig,64,startelf,0,0,49
+13,2026-12-14T08:12:38+01:00,9684,Claude-Maurice,MF,Augsburg,9372520,646,3,49.7,0.3,24902,1167,3,fit,,,,vorlaeufig,19,eingewechselt,0,0,18
+13,2026-12-14T08:12:38+01:00,9754,Bah,ABW,Augsburg,11669688,663,-34,51.0,-2.9,32980,5893,1,fit,,,1. FC Infantino,vorlaeufig,98,startelf,0,0,-9
+13,2026-12-14T08:12:38+01:00,9965,Sakar,MF,Augsburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,10049,Behrens,ABW,Augsburg,14883568,1059,-24,81.5,-1.6,71169,2945,1,fit,,,Maurice,vorlaeufig,49,startelf,0,0,11
+13,2026-12-14T08:12:38+01:00,11556,Massengo,MF,Augsburg,3796638,671,19,51.6,5.0,48974,1497,3,fit,,,schwungzent,vorlaeufig,25,eingewechselt,0,0,34
+13,2026-12-14T08:12:38+01:00,12263,Schnitzer,MF,Augsburg,4084590,258,13,19.8,3.2,12955,2047,3,fit,,,,vorlaeufig,34,eingewechselt,0,0,23
+13,2026-12-14T08:12:38+01:00,12341,Ribeiro,ST,Augsburg,1891196,353,-24,27.2,-12.7,28488,2945,3,fit,,,1. FC Infantino,vorlaeufig,49,startelf,0,0,11
+13,2026-12-14T08:12:38+01:00,13479,Ogundu,ST,Augsburg,1069673,205,0,15.8,0.0,4555,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,13671,Wisbereit,TW,Augsburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,13806,Seol,ABW,Augsburg,1580961,279,27,21.5,17.1,15589,2976,5,fit,,,,vorlaeufig,50,eingewechselt,0,0,32
+13,2026-12-14T08:12:38+01:00,619,Stöger,MF,M'gladbach,500000,-4,0,-0.3,0.0,10285,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,849,Kleindienst,ST,M'gladbach,6158641,28,30,2.2,4.9,17003,1874,4,fit,,,,vorlaeufig,31,eingewechselt,0,0,30
+13,2026-12-14T08:12:38+01:00,1883,Nicolas,TW,M'gladbach,3741829,642,0,49.4,0.0,41416,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2074,Hack,MF,M'gladbach,2396842,159,0,12.2,0.0,29498,0,5,fit,,,Clainsman,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2126,Kühn,MF,M'gladbach,500000,44,0,3.4,0.0,3114,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2261,Neuhaus,MF,M'gladbach,7824727,879,197,67.6,25.2,50703,5824,1,fit,,,Aaron,vorlaeufig,97,startelf,1,0,107
+13,2026-12-14T08:12:38+01:00,2560,Sander,MF,M'gladbach,4648464,640,63,49.2,13.6,76124,5824,3,fit,,,,vorlaeufig,97,startelf,0,0,108
+13,2026-12-14T08:12:38+01:00,2850,Olschowsky,TW,M'gladbach,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2862,Castrop,MF,M'gladbach,4411211,182,47,14.0,10.7,22652,5824,1,fit,,,,vorlaeufig,97,startelf,0,0,47
+13,2026-12-14T08:12:38+01:00,2941,Scally,ABW,M'gladbach,10389962,926,56,71.2,5.4,66827,5824,1,fit,,,,vorlaeufig,97,startelf,0,0,56
+13,2026-12-14T08:12:38+01:00,3063,Chiarodia,ABW,M'gladbach,4503394,580,99,44.6,22.0,45363,5824,2,fit,,,,vorlaeufig,97,startelf,0,0,99
+13,2026-12-14T08:12:38+01:00,3129,Itakura,ABW,M'gladbach,1011678,110,0,8.5,0.0,27455,0,3,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3516,Leopold,MF,M'gladbach,500000,,0,,0.0,,,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,4292,Herold,ABW,M'gladbach,500000,19,0,1.5,0.0,12044,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,4333,Ullrich,ABW,M'gladbach,500000,485,0,37.3,0.0,43601,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,6199,Machino,ST,M'gladbach,4587167,480,49,36.9,10.7,41508,3949,2,fit,,,,vorlaeufig,66,startelf,0,0,49
+13,2026-12-14T08:12:38+01:00,6319,Honorat,MF,M'gladbach,8711866,597,24,45.9,2.8,31586,3959,1,fit,,,1. FC Infantino,vorlaeufig,66,startelf,0,0,24
+13,2026-12-14T08:12:38+01:00,7774,Konoplia,ABW,M'gladbach,500000,19,0,1.5,0.0,1461,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,9540,Lidberg,ST,M'gladbach,500000,151,0,11.6,0.0,22078,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,11010,Diks,ABW,M'gladbach,10102538,475,77,36.5,7.6,61003,5824,1,fit,,,,vorlaeufig,97,startelf,0,0,77
+13,2026-12-14T08:12:38+01:00,11748,Mohya,MF,M'gladbach,12489914,1042,200,80.2,16.0,57719,5824,1,fit,,,1. FC Infantino,vorlaeufig,97,startelf,1,0,120
+13,2026-12-14T08:12:38+01:00,12243,Fleck,MF,M'gladbach,500000,-4,0,-0.3,0.0,1738,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,13442,Bolin,MF,M'gladbach,2359513,495,7,38.1,3.0,38590,1864,4,fit,,,MicheleFerra,vorlaeufig,31,eingewechselt,0,0,7
+13,2026-12-14T08:12:38+01:00,15181,Leszczynski,ABW,M'gladbach,500000,104,0,8.0,0.0,12476,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,15202,Uno,MF,M'gladbach,3801743,357,66,27.5,17.4,42793,5824,2,fit,,,Clainsman,vorlaeufig,97,startelf,0,0,66
+13,2026-12-14T08:12:38+01:00,15613,Hashioka,ABW,M'gladbach,500000,227,0,17.5,0.0,24775,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,16564,Nguefack,MF,M'gladbach,500000,33,0,2.5,0.0,14105,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,16567,Danfa,ST,M'gladbach,500000,-21,0,-1.6,0.0,922,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1863,Heuer Fernandes,TW,Hamburg,12352560,1158,9,89.1,0.7,75623,5880,1,fit,,,Aaron,vorlaeufig,98,startelf,0,0,34
+13,2026-12-14T08:12:38+01:00,1865,Poulsen,ST,Hamburg,500000,394,0,30.3,0.0,17861,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1889,Jatta,MF,Hamburg,500000,56,0,4.3,0.0,8118,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1978,Torunarigha,ABW,Hamburg,2208038,251,0,19.3,0.0,25418,0,4,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2725,Bornauw,ABW,Hamburg,10949118,945,153,72.7,14.0,57157,5249,2,fit,,,,vorlaeufig,87,startelf,1,0,78
+13,2026-12-14T08:12:38+01:00,3277,Muheim,ABW,Hamburg,4923769,737,0,56.7,0.0,26728,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3279,Vušković,ABW,Hamburg,10326751,285,43,21.9,4.2,17543,5880,1,fit,,,Jonnhji,vorlaeufig,98,startelf,0,0,68
+13,2026-12-14T08:12:38+01:00,6201,Remberg,MF,Hamburg,500000,214,0,16.5,0.0,25254,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,7350,Stange,ST,Hamburg,565596,26,-7,2.0,-12.4,21138,4118,3,fit,,,,vorlaeufig,69,startelf,0,0,23
+13,2026-12-14T08:12:38+01:00,7394,Amoako,MF,Hamburg,500000,107,0,8.2,0.0,7058,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,8367,Sambi Lokonga,MF,Hamburg,2987465,371,-10,28.5,-3.3,32875,631,5,fit,,,,vorlaeufig,11,eingewechselt,0,0,5
+13,2026-12-14T08:12:38+01:00,9605,Grønbæk,MF,Hamburg,13797822,1062,93,81.7,6.7,57206,5880,1,fit,,,1. FC Infantino,vorlaeufig,98,startelf,0,0,118
+13,2026-12-14T08:12:38+01:00,10120,Røssing-Lelesiit,ST,Hamburg,5780363,353,3,27.2,0.5,23166,5247,3,fit,,,,vorlaeufig,87,startelf,0,0,28
+13,2026-12-14T08:12:38+01:00,11512,Capaldo,ABW,Hamburg,8111951,752,45,57.8,5.5,47317,5880,2,fit,,,,vorlaeufig,98,startelf,0,0,70
+13,2026-12-14T08:12:38+01:00,11752,Omari,ABW,Hamburg,4764049,702,0,54.0,0.0,53865,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,11949,Nandja,ABW,Hamburg,1153754,158,0,12.2,0.0,23103,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,11967,Vieira,MF,Hamburg,11342354,540,129,41.5,11.4,36340,5880,1,fit,,,,vorlaeufig,98,startelf,0,1,109
+13,2026-12-14T08:12:38+01:00,12368,Tangvik,TW,Hamburg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,13433,Lemke,ABW,Hamburg,2225385,150,0,11.5,0.0,24511,0,4,fit,,,Aaron,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,14256,El Ouahdi,ABW,Hamburg,6545182,548,67,42.2,10.2,51963,5880,1,fit,,,MicheleFerra,vorlaeufig,98,startelf,0,0,92
+13,2026-12-14T08:12:38+01:00,14425,Møller Wolfe,ABW,Hamburg,7416118,662,23,50.9,3.1,68281,5880,1,fit,,,Aaron,vorlaeufig,98,startelf,0,0,48
+13,2026-12-14T08:12:38+01:00,15283,Adeline,MF,Hamburg,6720396,632,38,48.6,5.7,53011,4115,2,fit,,,,vorlaeufig,69,startelf,0,0,68
+13,2026-12-14T08:12:38+01:00,15472,Daka,ST,Hamburg,4524666,221,23,17.0,5.1,36446,1762,3,fit,,,,vorlaeufig,29,eingewechselt,0,0,33
+13,2026-12-14T08:12:38+01:00,15478,Nadir,MF,Hamburg,500000,147,0,11.3,0.0,12987,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,17203,Moffi,ST,Hamburg,2158323,342,4,26.3,1.9,27768,1764,3,fit,,,,vorlaeufig,29,eingewechselt,0,0,14
+13,2026-12-14T08:12:38+01:00,417,Zieler,TW,Köln,1169728,217,217,16.7,185.5,5717,,3,fit,,,,vorlaeufig,95,startelf,0,0,187
+13,2026-12-14T08:12:38+01:00,737,Waldschmidt,MF,Köln,500000,19,0,1.5,0.0,4529,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1580,Schwäbe,TW,Köln,10114762,1355,0,104.2,0.0,69469,0,3,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2069,Hübers,ABW,Köln,500000,,0,,0.0,,,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2201,Maina,ST,Köln,8398294,837,91,64.4,10.8,56957,4728,2,fit,,,MicheleFerra,vorlaeufig,79,startelf,0,0,61
+13,2026-12-14T08:12:38+01:00,2358,Krauß,MF,Köln,6168142,952,95,73.2,15.4,62910,5508,2,fit,,,,vorlaeufig,92,startelf,0,0,65
+13,2026-12-14T08:12:38+01:00,2536,Köbbing,TW,Köln,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2552,Bülter,ST,Köln,6772494,835,0,64.2,0.0,44772,0,3,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2718,Skhiri,MF,Köln,500000,405,0,31.2,0.0,19285,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2765,Thielmann,MF,Köln,1592451,251,28,19.3,17.6,17488,989,3,fit,,,,vorlaeufig,16,eingewechselt,0,0,13
+13,2026-12-14T08:12:38+01:00,2855,Ache,ST,Köln,4045385,455,167,35.0,41.3,16641,1748,3,fit,,,,vorlaeufig,29,eingewechselt,1,0,67
+13,2026-12-14T08:12:38+01:00,7219,Jóhannesson,MF,Köln,2421287,815,132,62.7,54.5,48475,3969,3,fit,,,Felix,vorlaeufig,66,startelf,0,0,107
+13,2026-12-14T08:12:38+01:00,8001,Lochoshvili,ABW,Köln,3855498,795,117,61.2,30.3,57677,5717,3,fit,,,,vorlaeufig,95,startelf,0,0,87
+13,2026-12-14T08:12:38+01:00,8273,El Mala,ST,Köln,2732321,157,34,12.1,12.4,4128,982,4,fit,,,,vorlaeufig,16,eingewechselt,0,0,19
+13,2026-12-14T08:12:38+01:00,8274,El Mala,MF,Köln,23232771,1341,285,103.2,12.3,58294,4735,1,fit,,,Aaron,vorlaeufig,79,startelf,1,2,95
+13,2026-12-14T08:12:38+01:00,10024,Schmied,ABW,Köln,3836722,535,0,41.2,0.0,28607,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,11570,Sebulonsen,ABW,Köln,5960624,598,89,46.0,14.9,48441,5717,1,fit,,,,vorlaeufig,95,startelf,0,0,59
+13,2026-12-14T08:12:38+01:00,11875,van den Berg,ABW,Köln,500000,,0,,0.0,,,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,11958,Castro-Montes,MF,Köln,500000,333,0,25.6,0.0,24133,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,14140,Mensah,ABW,Köln,500000,273,43,21.0,86.0,22971,1750,4,fit,,,MicheleFerra,vorlaeufig,29,eingewechselt,0,0,23
+13,2026-12-14T08:12:38+01:00,14300,Okon-Engstler,MF,Köln,5929991,537,104,41.3,17.5,42094,5717,1,fit,,,,vorlaeufig,95,startelf,0,0,74
+13,2026-12-14T08:12:38+01:00,15373,Heskey,MF,Köln,500000,29,0,2.2,0.0,5219,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,16945,Dallinga,ST,Köln,500000,258,0,19.8,0.0,9678,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,168,Michel,ST,Paderborn,500000,120,0,9.2,0.0,1934,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1964,Götze,ABW,Paderborn,2551096,472,81,36.3,31.8,21109,6006,3,fit,,,,vorlaeufig,100,startelf,0,0,111
+13,2026-12-14T08:12:38+01:00,2015,Obermair,MF,Paderborn,9406130,1035,42,79.6,4.5,61424,2926,2,fit,,,MicheleFerra,vorlaeufig,49,eingewechselt,0,0,62
+13,2026-12-14T08:12:38+01:00,2301,Batista Meier,MF,Paderborn,500000,32,0,2.5,0.0,5170,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2471,Schubert,TW,Paderborn,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2498,Baack,MF,Paderborn,4913343,408,4,31.4,0.8,34139,3117,1,fit,,,Maurice,vorlaeufig,52,startelf,0,0,29
+13,2026-12-14T08:12:38+01:00,2749,Tigges,ST,Paderborn,4700670,756,41,58.2,8.7,35021,6006,3,fit,,,,vorlaeufig,100,startelf,0,0,71
+13,2026-12-14T08:12:38+01:00,2977,Noll,TW,Paderborn,17491578,1680,73,129.2,4.2,74981,6006,1,fit,,,MicheleFerra,vorlaeufig,100,startelf,0,0,103
+13,2026-12-14T08:12:38+01:00,3027,Pieringer,ST,Paderborn,1944295,366,23,28.2,11.8,33898,1584,4,fit,,,,vorlaeufig,26,eingewechselt,0,0,33
+13,2026-12-14T08:12:38+01:00,3081,Vidović,MF,Paderborn,4144909,760,25,58.5,6.0,50287,2926,3,fit,,,,vorlaeufig,49,eingewechselt,0,0,45
+13,2026-12-14T08:12:38+01:00,3336,Marino,ST,Paderborn,7605051,850,-11,65.4,-1.4,51364,3117,1,fit,,,Aaron,vorlaeufig,52,startelf,0,0,14
+13,2026-12-14T08:12:38+01:00,3491,Klaas,MF,Paderborn,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3492,Hoffmeier,ABW,Paderborn,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3559,Ulrich,MF,Paderborn,1135910,428,-52,32.9,-45.8,41449,2926,4,fit,,,,vorlaeufig,49,eingewechselt,0,0,58
+13,2026-12-14T08:12:38+01:00,6197,Curda,ABW,Paderborn,7142915,1263,0,97.2,0.0,67377,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,6217,Philippe,ST,Paderborn,500000,306,0,23.5,0.0,12461,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,6292,Hansen,ABW,Paderborn,11584415,1076,25,82.8,2.2,69133,4422,1,fit,,,Aaron,vorlaeufig,74,startelf,0,0,60
+13,2026-12-14T08:12:38+01:00,6751,Pruhs,TW,Paderborn,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,7320,Scheller,ABW,Paderborn,11748178,1289,76,99.2,6.5,74467,6006,1,fit,,,Clainsman,vorlaeufig,100,startelf,0,0,106
+13,2026-12-14T08:12:38+01:00,7616,ter Horst,ABW,Paderborn,6443732,1017,67,78.2,10.4,62072,6006,2,fit,,,MicheleFerra,vorlaeufig,100,startelf,0,1,52
+13,2026-12-14T08:12:38+01:00,8292,Castañeda,MF,Paderborn,16211354,1269,84,97.6,5.2,74981,6006,1,fit,,,Paul Block,vorlaeufig,100,startelf,0,0,114
+13,2026-12-14T08:12:38+01:00,8872,Sticker,ABW,Paderborn,500000,162,0,12.5,0.0,7134,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,8984,Awortwie-Grant,ABW,Paderborn,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,9283,Zeitler,ST,Paderborn,2232388,349,158,26.8,70.8,14250,2926,3,fit,,,,vorlaeufig,49,eingewechselt,1,0,88
+13,2026-12-14T08:12:38+01:00,10048,Duric,MF,Paderborn,500000,-16,0,-1.2,0.0,1010,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,11170,Müller,MF,Paderborn,2362444,261,-13,20.1,-5.5,19105,3117,2,fit,,,,vorlaeufig,52,startelf,0,0,12
+13,2026-12-14T08:12:38+01:00,12262,Millgramm,ST,Paderborn,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,14911,Lippmann,ABW,Paderborn,500000,26,-20,2.0,-40.0,11347,3117,3,fit,,,,vorlaeufig,52,startelf,0,0,5
+13,2026-12-14T08:12:38+01:00,14914,Gayret,MF,Paderborn,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,859,Gyamerah,ABW,Elversberg,2584506,262,0,20.2,0.0,32413,0,3,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1745,Condé,MF,Elversberg,500000,92,24,7.1,48.0,4958,436,5,fit,,,,vorlaeufig,7,eingewechselt,0,0,9
+13,2026-12-14T08:12:38+01:00,2495,Boss,TW,Elversberg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2928,Petkov,MF,Elversberg,15028897,1453,291,111.8,19.4,74000,5570,1,fit,,,Maurice,vorlaeufig,93,startelf,1,1,136
+13,2026-12-14T08:12:38+01:00,3026,Günther,ABW,Elversberg,7357651,986,79,75.8,10.7,68202,5574,1,fit,,,,vorlaeufig,93,startelf,0,0,49
+13,2026-12-14T08:12:38+01:00,3232,Pfeiffer,ST,Elversberg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3284,Rohr,ABW,Elversberg,15586414,1266,90,97.4,5.8,74884,6006,1,fit,,,,vorlaeufig,100,startelf,0,0,60
+13,2026-12-14T08:12:38+01:00,3350,Keidel,ABW,Elversberg,14440672,1192,108,91.7,7.5,72506,6006,1,fit,,,Aaron,vorlaeufig,100,startelf,0,0,78
+13,2026-12-14T08:12:38+01:00,6148,Pinckert,ABW,Elversberg,10985015,1118,111,86.0,10.1,72219,6006,1,fit,,,Maurice,vorlaeufig,100,startelf,0,0,81
+13,2026-12-14T08:12:38+01:00,6149,Lehmann,TW,Elversberg,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,6158,Schnellbacher,ST,Elversberg,500000,36,0,2.8,0.0,2386,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,6160,Kristof,TW,Elversberg,9349810,1197,147,92.1,15.7,75978,6006,1,fit,,,,vorlaeufig,100,startelf,0,0,117
+13,2026-12-14T08:12:38+01:00,6183,Futkeu,ST,Elversberg,5394935,764,303,58.8,56.2,22627,4569,1,fit,,,,vorlaeufig,76,startelf,1,2,108
+13,2026-12-14T08:12:38+01:00,7278,Poreba,MF,Elversberg,9486235,941,68,72.4,7.2,75978,6006,1,fit,,,,vorlaeufig,100,startelf,0,0,38
+13,2026-12-14T08:12:38+01:00,7441,Campbell,MF,Elversberg,3103779,457,0,35.2,0.0,27596,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,7463,Onyeka,MF,Elversberg,7526776,882,304,67.8,40.4,36660,3878,1,fit,,,Clainsman,vorlaeufig,65,startelf,2,0,89
+13,2026-12-14T08:12:38+01:00,7514,Le Joncour,ABW,Elversberg,1979608,99,0,7.6,0.0,4614,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,8252,Krattenmacher,MF,Elversberg,6788375,992,27,76.3,4.0,38578,2125,3,fit,,,nico,vorlaeufig,35,eingewechselt,0,0,17
+13,2026-12-14T08:12:38+01:00,8296,Schmahl,MF,Elversberg,500000,99,0,7.6,0.0,11305,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,8301,Sirch,ABW,Elversberg,2183679,486,71,37.4,32.5,41582,6006,3,fit,,,,vorlaeufig,100,startelf,0,0,41
+13,2026-12-14T08:12:38+01:00,9224,Zimmerschied,MF,Elversberg,1733083,161,52,12.4,30.0,12744,3880,3,fit,,,,vorlaeufig,65,startelf,0,0,17
+13,2026-12-14T08:12:38+01:00,9384,Darvich,MF,Elversberg,500000,199,24,15.3,48.0,19901,2127,5,fit,,,,vorlaeufig,35,eingewechselt,0,0,14
+13,2026-12-14T08:12:38+01:00,9995,Mokwa,ST,Elversberg,5634120,504,9,38.8,1.6,53998,1437,5,fit,,,,vorlaeufig,24,eingewechselt,0,0,-1
+13,2026-12-14T08:12:38+01:00,11253,Mickelson,ABW,Elversberg,500000,142,0,10.9,0.0,6278,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,12317,Adam,ST,Elversberg,500000,71,17,5.5,34.0,6393,432,5,fit,,,,vorlaeufig,7,eingewechselt,0,0,2
+13,2026-12-14T08:12:38+01:00,32,Karius,TW,Schalke,16315779,1456,143,112.0,8.8,73095,5880,1,fit,,,schwungzent,vorlaeufig,98,startelf,0,0,118
+13,2026-12-14T08:12:38+01:00,670,Karaman,ST,Schalke,7185059,735,195,56.5,27.1,54544,4768,1,fit,,,Aaron,vorlaeufig,79,startelf,1,0,85
+13,2026-12-14T08:12:38+01:00,755,Müller,TW,Schalke,500000,72,0,5.5,0.0,2906,0,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,1012,Džeko,ST,Schalke,1612116,117,23,9.0,14.3,21843,1116,5,fit,,,,vorlaeufig,19,eingewechselt,0,0,13
+13,2026-12-14T08:12:38+01:00,1691,Porath,MF,Schalke,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2449,Hwang,ST,Schalke,2435478,439,174,33.8,71.4,35815,4140,3,fit,,,,vorlaeufig,69,startelf,1,0,64
+13,2026-12-14T08:12:38+01:00,2762,Becker,ABW,Schalke,1938417,589,30,45.3,15.5,40536,1113,5,fit,,,,vorlaeufig,19,eingewechselt,0,0,20
+13,2026-12-14T08:12:38+01:00,2876,Schallenberg,MF,Schalke,500000,-53,0,-4.1,0.0,6263,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,2967,El-Faouzi,MF,Schalke,5403417,670,131,51.5,24.2,66785,5880,1,fit,,,,vorlaeufig,98,startelf,0,1,61
+13,2026-12-14T08:12:38+01:00,3022,Lasme,ST,Schalke,500000,-30,0,-2.3,0.0,596,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,3029,Ljubičić,MF,Schalke,4500098,372,54,28.6,12.0,39460,4766,1,fit,,,,vorlaeufig,79,startelf,0,0,24
+13,2026-12-14T08:12:38+01:00,3307,Bachmann,MF,Schalke,500000,84,11,6.5,22.0,6003,1111,5,fit,,,,vorlaeufig,19,eingewechselt,0,0,1
+13,2026-12-14T08:12:38+01:00,4406,Dina Ebimbe,MF,Schalke,2268165,470,0,36.2,0.0,33856,0,5,verletzt,,,,vorlaeufig,0,nicht_im_kader,0,0,
+13,2026-12-14T08:12:38+01:00,4606,Kuruçay,ABW,Schalke,9490637,1024,89,78.8,9.4,72901,5880,1,fit,,,schwungzent,vorlaeufig,98,startelf,0,0,64
+13,2026-12-14T08:12:38+01:00,6172,Adamu,ST,Schalke,2315389,298,13,22.9,5.6,37250,1739,3,fit,,,,vorlaeufig,29,eingewechselt,0,0,3
+13,2026-12-14T08:12:38+01:00,7156,Wöber,ABW,Schalke,500000,227,0,17.5,0.0,12753,0,5,Aufbautraining,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,7242,Gosens,ABW,Schalke,4733865,663,152,51.0,32.1,42388,5102,2,fit,,,Felix,vorlaeufig,85,startelf,0,1,77
+13,2026-12-14T08:12:38+01:00,8222,Sylla,ST,Schalke,2247906,190,121,14.6,53.8,30771,4763,3,fit,,,,vorlaeufig,79,startelf,1,0,11
+13,2026-12-14T08:12:38+01:00,8235,Gantenbein,ABW,Schalke,1684004,170,14,13.1,8.3,10519,777,4,fit,,,Clainsman,vorlaeufig,13,eingewechselt,0,0,4
+13,2026-12-14T08:12:38+01:00,8277,Becker,ABW,Schalke,4979707,454,66,34.9,13.3,41825,5880,1,fit,,,,vorlaeufig,98,startelf,0,0,41
+13,2026-12-14T08:12:38+01:00,10916,Ayhan,ABW,Schalke,3792285,211,127,16.2,33.5,27902,5880,2,fit,,,,vorlaeufig,98,startelf,0,0,67
+13,2026-12-14T08:12:38+01:00,12158,Vozar,MF,Schalke,500000,5,0,0.4,0.0,1178,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,12297,Tanaka,MF,Schalke,2996273,416,0,32.0,0.0,44641,0,5,angeschlagen,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,13431,Siebeking,TW,Schalke,500000,,0,,0.0,,,5,fit,,,,vorlaeufig,0,bank,0,0,
+13,2026-12-14T08:12:38+01:00,13448,Aouchiche,MF,Schalke,10655701,883,0,67.9,0.0,57350,0,3,fit,,,,vorlaeufig,0,bank,0,0,
