@@ -1339,3 +1339,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13667309854,2026-12-14T06:07:46Z,verkauf,Deman,7282,Bremen,,Aaron,9703493,10452778,-749285,-7.2,history_players_naeherung
 13668047683,2026-12-14T07:54:00Z,verkauf,Krattenmacher,8252,Elversberg,,nico,6788375,6788375,0,0.0,history_players_naeherung
 13668650131,2026-12-14T09:35:49Z,kauf,El Mala,8274,Köln,1. FC Infantino,Aaron,24000000,23232771,767229,3.3,history_players_naeherung
+13669099072,2026-12-14T10:58:50Z,kauf,Günther,3026,Elversberg,Aaron,,7500001,7357651,142350,1.9,history_players_naeherung
