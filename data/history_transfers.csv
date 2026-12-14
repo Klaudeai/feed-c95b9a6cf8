@@ -1346,3 +1346,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13683741934,2026-12-14T18:37:30Z,kauf,Zieler,417,Köln,Jonnhji,,1169799,1169728,71,0.0,history_players_naeherung
 13684157953,2026-12-14T19:44:08Z,verkauf,Reitz,2897,Leipzig,,nico,11291692,11291692,0,0.0,history_players_naeherung
 13684164094,2026-12-14T19:45:09Z,verkauf,Seimen,6085,Stuttgart,,nico,13334826,13334826,0,0.0,history_players_naeherung
+13684340941,2026-12-14T20:13:32Z,kauf,Ayhan,10916,Schalke,Aaron,,3800000,3792285,7715,0.2,history_players_naeherung
