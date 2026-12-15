@@ -1349,3 +1349,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13684340941,2026-12-14T20:13:32Z,kauf,Ayhan,10916,Schalke,Aaron,,3800000,3792285,7715,0.2,history_players_naeherung
 13685065480,2026-12-14T22:22:20Z,kauf,Diks,11010,M'gladbach,nico,,11898900,10163239,1735661,17.1,history_players_naeherung
 13687465705,2026-12-15T05:58:07Z,verkauf,Querfeld,7723,Union Berlin,,nico,9760361,9760361,0,0.0,history_players_naeherung
+13690419943,2026-12-15T14:35:17Z,kauf,Ryerson,2395,Dortmund,Clainsman,,15000000,13873068,1126932,8.1,history_players_naeherung
