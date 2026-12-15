@@ -1352,3 +1352,5 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13690419943,2026-12-15T14:35:17Z,kauf,Ryerson,2395,Dortmund,Clainsman,,15000000,13873068,1126932,8.1,history_players_naeherung
 13691936191,2026-12-15T17:19:50Z,kauf,Undav,7158,Stuttgart,Aaron,,30333641,30333641,0,0.0,history_players_naeherung
 13692143539,2026-12-15T18:01:46Z,kauf,Poreba,7278,Elversberg,Felix,,13222999,9580418,3642581,38.0,history_players_naeherung
+13693912039,2026-12-15T23:23:31Z,verkauf,Wimmer,3124,Hoffenheim,,Paul Block,3942773,4053635,-110862,-2.7,history_players_naeherung
+13693921948,2026-12-15T23:24:56Z,verkauf,Leweling,2988,Stuttgart,,Paul Block,12770094,13195479,-425385,-3.2,history_players_naeherung
