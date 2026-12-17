@@ -1360,3 +1360,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13699323743,2026-12-16T16:29:06Z,kauf,Grifo,118,Freiburg,Felix,,11111199,5922127,5189072,87.6,history_players_naeherung
 13699386938,2026-12-16T16:42:45Z,kauf,Badé,4563,Leverkusen,Felix,,14111119,6748938,7362181,109.1,history_players_naeherung
 13699497788,2026-12-16T17:06:08Z,verkauf,Prömel,1671,Stuttgart,,Felix,15399164,15918005,-518841,-3.3,history_players_naeherung
+13703456756,2026-12-17T06:03:12Z,kauf,Capaldo,11512,Hamburg,nico,,14500000,8300801,6199199,74.7,history_players_naeherung
