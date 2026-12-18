@@ -1368,3 +1368,5 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13708550837,2026-12-17T21:23:55Z,verkauf,Gosens,7242,Schalke,,Felix,5664832,4979974,684858,13.8,history_players_naeherung
 13709710013,2026-12-18T00:35:15Z,verkauf,Riedl,15391,Dortmund,,Jonnhji,1571944,1178010,393934,33.4,history_players_naeherung
 13709710247,2026-12-18T00:35:31Z,verkauf,Nmecha,3069,Dortmund,,Jonnhji,33252684,33223151,29533,0.1,history_players_naeherung
+13715148785,2026-12-18T15:52:43Z,kauf,Gruber,10122,Mainz,Aaron,,12200000,11572972,627028,5.4,history_players_naeherung
+13715154878,2026-12-18T15:53:15Z,kauf,Neuhaus,2261,M'gladbach,Kai,Aaron,10000000,7998837,2001163,25.0,history_players_naeherung
