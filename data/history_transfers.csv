@@ -1373,3 +1373,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13716476852,2026-12-18T18:46:37Z,kauf,Gadou,15211,Dortmund,Aaron,Paul Block,26500000,26202980,297020,1.1,history_players_naeherung
 13716481247,2026-12-18T18:47:04Z,verkauf,Nkunku,2687,Leipzig,,Paul Block,30274870,30337221,-62351,-0.2,history_players_naeherung
 13718174108,2026-12-18T22:16:37Z,kauf,Lehmann,6149,Elversberg,Clainsman,,500000,500000,0,0.0,history_players_naeherung
+13737918470,2026-12-21T07:01:24Z,verkauf,Caci,3470,Mainz,,schwungzent,19795430,19755174,40256,0.2,history_players_naeherung
