@@ -1378,3 +1378,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13741858463,2026-12-21T17:25:19Z,verkauf,Onyedika,16369,Frankfurt,,Aaron,12602475,12771366,-168891,-1.3,history_players_naeherung
 13741863851,2026-12-21T17:25:29Z,verkauf,Marino,3336,Paderborn,,Aaron,7526502,7810239,-283737,-3.6,history_players_naeherung
 13743387908,2026-12-21T17:53:35Z,kauf,Karl,10789,Bayern,Aaron,,22554552,22534749,19803,0.1,history_players_naeherung
+13766184011,2026-12-22T20:27:17Z,kauf,Hložek,3471,Hoffenheim,Aaron,,9000000,8820648,179352,2.0,history_players_naeherung
