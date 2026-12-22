@@ -129,3 +129,4 @@ event_id,at,type,type_name,manager,player,player_id,amount,matchday,detail
 13751376239,2026-12-21T18:18:24Z,26,erfolg,Kai,,,,,Season points gold
 13751375954,2026-12-21T18:18:24Z,26,erfolg,Kai,,,,,Match day points gold
 13751375591,2026-12-21T18:18:24Z,26,erfolg,Kai,,,,,Match day points silver
+13762629521,2026-12-22T11:44:52Z,22,login_bonus,Kai,,,100000,142,
