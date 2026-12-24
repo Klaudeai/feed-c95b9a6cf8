@@ -1382,3 +1382,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13772276816,2026-12-23T14:20:57Z,kauf,Scheller,7320,Paderborn,Aaron,,12394000,12256472,137528,1.1,history_players_naeherung
 13780400081,2026-12-24T14:16:02Z,kauf,Rohr,3284,Elversberg,Aaron,,17000001,16485578,514423,3.1,history_players_naeherung
 13780432070,2026-12-24T14:22:26Z,verkauf,Møller Wolfe,14425,Hamburg,,Aaron,6385506,6865144,-479638,-7.0,history_players_naeherung
+13781215010,2026-12-24T16:55:49Z,kauf,Treu,6209,Freiburg,Aaron,,15500000,15155460,344540,2.3,history_players_naeherung
