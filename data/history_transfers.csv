@@ -1383,3 +1383,14 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13780400081,2026-12-24T14:16:02Z,kauf,Rohr,3284,Elversberg,Aaron,,17000001,16485578,514423,3.1,history_players_naeherung
 13780432070,2026-12-24T14:22:26Z,verkauf,Møller Wolfe,14425,Hamburg,,Aaron,6385506,6865144,-479638,-7.0,history_players_naeherung
 13781215010,2026-12-24T16:55:49Z,kauf,Treu,6209,Freiburg,Aaron,,15500000,15155460,344540,2.3,history_players_naeherung
+13797377927,2026-12-26T17:24:15Z,verkauf,Zentner,1590,Mainz,,nico,11999734,11615985,383749,3.3,history_players_naeherung
+13797378047,2026-12-26T17:24:22Z,verkauf,Mittelstädt,1664,Stuttgart,,nico,34180193,33707288,472905,1.4,history_players_naeherung
+13797387986,2026-12-26T17:26:22Z,verkauf,Diks,11010,M'gladbach,,nico,9724663,10421649,-696986,-6.7,history_players_naeherung
+13797388037,2026-12-26T17:26:27Z,verkauf,Capaldo,11512,Hamburg,,nico,10215130,9531469,683661,7.2,history_players_naeherung
+13797391919,2026-12-26T17:26:33Z,verkauf,Gutiérrez,3759,Leverkusen,,nico,30901516,30462339,439177,1.4,history_players_naeherung
+13797391994,2026-12-26T17:26:38Z,verkauf,Baumgartner,2275,Leipzig,,nico,18425185,17564564,860621,4.9,history_players_naeherung
+13797392063,2026-12-26T17:26:44Z,verkauf,Bischof,3120,Bayern,,nico,26040831,25735678,305153,1.2,history_players_naeherung
+13797392387,2026-12-26T17:26:48Z,verkauf,Olise,8329,Bayern,,nico,66833306,66678319,154987,0.2,history_players_naeherung
+13797392456,2026-12-26T17:26:53Z,verkauf,Maza,6061,Leverkusen,,nico,36961235,36455714,505521,1.4,history_players_naeherung
+13797392516,2026-12-26T17:26:58Z,verkauf,Uzun,6081,Frankfurt,,nico,25449574,24913417,536157,2.2,history_players_naeherung
+13797392603,2026-12-26T17:27:03Z,verkauf,Burkardt,2255,Frankfurt,,nico,30200014,29983754,216260,0.7,history_players_naeherung
