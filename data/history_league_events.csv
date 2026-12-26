@@ -132,3 +132,4 @@ event_id,at,type,type_name,manager,player,player_id,amount,matchday,detail
 13762629521,2026-12-22T11:44:52Z,22,login_bonus,Kai,,,100000,142,
 13779703931,2026-12-24T12:08:12Z,22,login_bonus,Kai,,,10000,1,
 13786940258,2026-12-25T10:00:18Z,22,login_bonus,Kai,,,20000,2,
+13794931031,2026-12-26T09:57:15Z,22,login_bonus,Kai,,,30000,3,
