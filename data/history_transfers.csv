@@ -1394,3 +1394,9 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13797392456,2026-12-26T17:26:53Z,verkauf,Maza,6061,Leverkusen,,nico,36961235,36455714,505521,1.4,history_players_naeherung
 13797392516,2026-12-26T17:26:58Z,verkauf,Uzun,6081,Frankfurt,,nico,25449574,24913417,536157,2.2,history_players_naeherung
 13797392603,2026-12-26T17:27:03Z,verkauf,Burkardt,2255,Frankfurt,,nico,30200014,29983754,216260,0.7,history_players_naeherung
+13819356278,2026-12-29T09:46:45Z,verkauf,Rômulo,11886,Leipzig,,Felix,22746217,21893665,852552,3.9,history_players_naeherung
+13819356779,2026-12-29T09:47:02Z,verkauf,Veerman,7737,Dortmund,,Felix,23346841,21767566,1579275,7.3,history_players_naeherung
+13819356905,2026-12-29T09:47:06Z,verkauf,Raum,2522,Leipzig,,Felix,34402734,33556063,846671,2.5,history_players_naeherung
+13819356989,2026-12-29T09:47:09Z,verkauf,Ginter,49,Freiburg,,Felix,31705673,31187572,518101,1.7,history_players_naeherung
+13819357349,2026-12-29T09:47:12Z,verkauf,Brown,3543,Bayern,,Felix,26213253,25571943,641310,2.5,history_players_naeherung
+13819360187,2026-12-29T09:47:15Z,verkauf,Dahmen,2195,Augsburg,,Felix,16140755,15243622,897133,5.9,history_players_naeherung
