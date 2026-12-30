@@ -1426,3 +1426,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13828268957,2026-12-30T12:06:27Z,verkauf,Jung,1858,Freiburg,,Felix,500000,500000,0,0.0,history_players_naeherung
 13828269164,2026-12-30T12:06:39Z,verkauf,Campbell,7441,Elversberg,,Felix,1560797,2234661,-673864,-30.2,history_players_naeherung
 13828269677,2026-12-30T12:06:53Z,verkauf,Leweling,2988,Stuttgart,,Felix,8631531,10707424,-2075893,-19.4,history_players_naeherung
+13828695212,2026-12-30T13:26:32Z,verkauf,Juranović,4598,Union Berlin,,Felix,1297318,500000,797318,159.5,history_players_naeherung
