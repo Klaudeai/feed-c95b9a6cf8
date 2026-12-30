@@ -1434,3 +1434,7 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13830486866,2026-12-30T19:17:30Z,verkauf,Götze,513,Frankfurt,,schwungzent,1981777,2516952,-535175,-21.3,history_players_naeherung
 13830491771,2026-12-30T19:18:06Z,verkauf,Inácio,11100,Dortmund,,schwungzent,500000,500000,0,0.0,history_players_naeherung
 13830492050,2026-12-30T19:18:18Z,verkauf,Lemke,13433,Hamburg,,schwungzent,514884,1050102,-535218,-51.0,history_players_naeherung
+13831544378,2026-12-30T22:17:14Z,verkauf,Hübers,2069,Köln,,Jonnhji,500000,500000,0,0.0,history_players_naeherung
+13831544408,2026-12-30T22:17:16Z,verkauf,Schmahl,8296,Elversberg,,Jonnhji,500000,500000,0,0.0,history_players_naeherung
+13831544474,2026-12-30T22:17:22Z,verkauf,Gray,15301,Union Berlin,,Jonnhji,500000,500000,0,0.0,history_players_naeherung
+13831544927,2026-12-30T22:17:35Z,verkauf,Fellhauer,6168,Augsburg,,Jonnhji,11872992,11450114,422878,3.7,history_players_naeherung
