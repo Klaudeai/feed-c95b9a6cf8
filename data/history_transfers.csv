@@ -1422,3 +1422,7 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13828084685,2026-12-30T11:33:18Z,verkauf,Ndiaye,12314,Bayern,,Kai,1077342,1973326,-895984,-45.4,history_players_naeherung
 13828085054,2026-12-30T11:33:27Z,verkauf,Gomis,10113,Leipzig,,Kai,11955310,13747253,-1791943,-13.0,history_players_naeherung
 13828091057,2026-12-30T11:34:25Z,verkauf,Lehmann,6149,Elversberg,,Kai,500000,500000,0,0.0,history_players_naeherung
+13828268912,2026-12-30T12:06:25Z,verkauf,Schubert,2471,Paderborn,,Felix,500000,500000,0,0.0,history_players_naeherung
+13828268957,2026-12-30T12:06:27Z,verkauf,Jung,1858,Freiburg,,Felix,500000,500000,0,0.0,history_players_naeherung
+13828269164,2026-12-30T12:06:39Z,verkauf,Campbell,7441,Elversberg,,Felix,1560797,2234661,-673864,-30.2,history_players_naeherung
+13828269677,2026-12-30T12:06:53Z,verkauf,Leweling,2988,Stuttgart,,Felix,8631531,10707424,-2075893,-19.4,history_players_naeherung
