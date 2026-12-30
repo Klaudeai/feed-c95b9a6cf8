@@ -1427,3 +1427,7 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13828269164,2026-12-30T12:06:39Z,verkauf,Campbell,7441,Elversberg,,Felix,1560797,2234661,-673864,-30.2,history_players_naeherung
 13828269677,2026-12-30T12:06:53Z,verkauf,Leweling,2988,Stuttgart,,Felix,8631531,10707424,-2075893,-19.4,history_players_naeherung
 13828695212,2026-12-30T13:26:32Z,verkauf,Juranović,4598,Union Berlin,,Felix,1297318,500000,797318,159.5,history_players_naeherung
+13829869955,2026-12-30T17:17:52Z,verkauf,Otávio,15589,Frankfurt,,1. FC Infantino,500000,500000,0,0.0,history_players_naeherung
+13829870039,2026-12-30T17:17:55Z,verkauf,Heskey,15373,Köln,,1. FC Infantino,500000,500000,0,0.0,history_players_naeherung
+13829873489,2026-12-30T17:17:57Z,verkauf,Nsoki,4352,Union Berlin,,1. FC Infantino,500000,500000,0,0.0,history_players_naeherung
+13829874185,2026-12-30T17:18:39Z,verkauf,Musiala,2804,Bayern,,1. FC Infantino,10802749,10287537,515212,5.0,history_players_naeherung
