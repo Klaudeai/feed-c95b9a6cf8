@@ -1419,3 +1419,6 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13827628931,2026-12-30T10:11:46Z,verkauf,Amaimouni,12294,Frankfurt,,Maurice,550966,967925,-416959,-43.1,history_players_naeherung
 13827629114,2026-12-30T10:11:54Z,verkauf,Potulski,11665,Mainz,,Maurice,2895913,3770814,-874901,-23.2,history_players_naeherung
 13827629429,2026-12-30T10:12:06Z,verkauf,El Mala,8273,Köln,,Maurice,1166904,1866400,-699496,-37.5,history_players_naeherung
+13828084685,2026-12-30T11:33:18Z,verkauf,Ndiaye,12314,Bayern,,Kai,1077342,1973326,-895984,-45.4,history_players_naeherung
+13828085054,2026-12-30T11:33:27Z,verkauf,Gomis,10113,Leipzig,,Kai,11955310,13747253,-1791943,-13.0,history_players_naeherung
+13828091057,2026-12-30T11:34:25Z,verkauf,Lehmann,6149,Elversberg,,Kai,500000,500000,0,0.0,history_players_naeherung
