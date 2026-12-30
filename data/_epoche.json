@@ -6,7 +6,25 @@
    "rsn": 1,
    "dt": "2026-08-07T16:27:53Z",
    "quelle": "overview.dt (Saisonstart)"
+  },
+  {
+   "start": "2026-12-30T09:23:52+00:00",
+   "nach_spieltag": 14,
+   "rsn": 1,
+   "dt": "2026-12-30T09:23:52Z",
+   "quelle": "overview.dt (exakt)",
+   "erkannt_am": "2026-12-30T11:12:58.214379+00:00"
   }
  ],
- "ereignisse": []
+ "ereignisse": [
+  {
+   "erkannt_am": "2026-12-30T11:12:58.214379+00:00",
+   "grund": "overview.dt",
+   "rsn": 1,
+   "dt": "2026-12-30T09:23:52Z",
+   "abweichung_weiterlaufen": 55389242,
+   "abweichung_neustart": -561758,
+   "entscheidung": "Neustart"
+  }
+ ]
 }
