@@ -1400,3 +1400,16 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13819356989,2026-12-29T09:47:09Z,verkauf,Ginter,49,Freiburg,,Felix,31705673,31187572,518101,1.7,history_players_naeherung
 13819357349,2026-12-29T09:47:12Z,verkauf,Brown,3543,Bayern,,Felix,26213253,25571943,641310,2.5,history_players_naeherung
 13819360187,2026-12-29T09:47:15Z,verkauf,Dahmen,2195,Augsburg,,Felix,16140755,15243622,897133,5.9,history_players_naeherung
+13827366443,2026-12-30T09:27:25Z,verkauf,Raab,3419,Union Berlin,,Paul Block,500000,500000,0,0.0,history_players_naeherung
+13827366620,2026-12-30T09:27:33Z,verkauf,Klostermann,1333,Leipzig,,Paul Block,500000,500000,0,0.0,history_players_naeherung
+13827366749,2026-12-30T09:27:36Z,verkauf,Ryerson,2395,Dortmund,,Paul Block,9694112,13035989,-3341877,-25.6,history_players_naeherung
+13827367208,2026-12-30T09:27:42Z,verkauf,Jatta,1889,Hamburg,,Paul Block,500000,500000,0,0.0,history_players_naeherung
+13827367367,2026-12-30T09:27:48Z,verkauf,Kömür,4654,Augsburg,,Paul Block,1603950,2101320,-497370,-23.7,history_players_naeherung
+13827371375,2026-12-30T09:27:52Z,verkauf,Michel,168,Paderborn,,Paul Block,500000,500000,0,0.0,history_players_naeherung
+13827371441,2026-12-30T09:27:55Z,verkauf,Pfeiffer,3232,Elversberg,,Paul Block,500000,500000,0,0.0,history_players_naeherung
+13827383633,2026-12-30T09:30:19Z,verkauf,Ulreich,383,Bayern,,Jonnhji,1758981,2668701,-909720,-34.1,history_players_naeherung
+13827383825,2026-12-30T09:30:25Z,verkauf,Gantenbein,8235,Schalke,,nico,500000,534308,-34308,-6.4,history_players_naeherung
+13827384017,2026-12-30T09:30:29Z,verkauf,Dina Ebimbe,4406,Schalke,,nico,500000,1259778,-759778,-60.3,history_players_naeherung
+13827384083,2026-12-30T09:30:32Z,verkauf,Leopold,3516,M'gladbach,,nico,500000,500000,0,0.0,history_players_naeherung
+13827384176,2026-12-30T09:30:35Z,verkauf,Sakar,9965,Augsburg,,nico,500000,500000,0,0.0,history_players_naeherung
+13827384263,2026-12-30T09:30:38Z,verkauf,Itten,3139,Bremen,,nico,500000,500000,0,0.0,history_players_naeherung
