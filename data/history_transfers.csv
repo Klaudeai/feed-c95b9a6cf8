@@ -1431,3 +1431,6 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13829870039,2026-12-30T17:17:55Z,verkauf,Heskey,15373,Köln,,1. FC Infantino,500000,500000,0,0.0,history_players_naeherung
 13829873489,2026-12-30T17:17:57Z,verkauf,Nsoki,4352,Union Berlin,,1. FC Infantino,500000,500000,0,0.0,history_players_naeherung
 13829874185,2026-12-30T17:18:39Z,verkauf,Musiala,2804,Bayern,,1. FC Infantino,10802749,10287537,515212,5.0,history_players_naeherung
+13830486866,2026-12-30T19:17:30Z,verkauf,Götze,513,Frankfurt,,schwungzent,1981777,2516952,-535175,-21.3,history_players_naeherung
+13830491771,2026-12-30T19:18:06Z,verkauf,Inácio,11100,Dortmund,,schwungzent,500000,500000,0,0.0,history_players_naeherung
+13830492050,2026-12-30T19:18:18Z,verkauf,Lemke,13433,Hamburg,,schwungzent,514884,1050102,-535218,-51.0,history_players_naeherung
