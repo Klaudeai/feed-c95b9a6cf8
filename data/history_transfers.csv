@@ -1413,3 +1413,9 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13827384083,2026-12-30T09:30:32Z,verkauf,Leopold,3516,M'gladbach,,nico,500000,500000,0,0.0,history_players_naeherung
 13827384176,2026-12-30T09:30:35Z,verkauf,Sakar,9965,Augsburg,,nico,500000,500000,0,0.0,history_players_naeherung
 13827384263,2026-12-30T09:30:38Z,verkauf,Itten,3139,Bremen,,nico,500000,500000,0,0.0,history_players_naeherung
+13827624341,2026-12-30T10:11:18Z,verkauf,Santos,7275,Frankfurt,,Maurice,2264136,515619,1748517,339.1,history_players_naeherung
+13827624440,2026-12-30T10:11:21Z,verkauf,Blaswich,4,Leverkusen,,Maurice,500000,500000,0,0.0,history_players_naeherung
+13827628787,2026-12-30T10:11:39Z,verkauf,Reggiani,13472,Dortmund,,Maurice,500000,500000,0,0.0,history_players_naeherung
+13827628931,2026-12-30T10:11:46Z,verkauf,Amaimouni,12294,Frankfurt,,Maurice,550966,967925,-416959,-43.1,history_players_naeherung
+13827629114,2026-12-30T10:11:54Z,verkauf,Potulski,11665,Mainz,,Maurice,2895913,3770814,-874901,-23.2,history_players_naeherung
+13827629429,2026-12-30T10:12:06Z,verkauf,El Mala,8273,Köln,,Maurice,1166904,1866400,-699496,-37.5,history_players_naeherung
