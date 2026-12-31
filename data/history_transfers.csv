@@ -1444,3 +1444,5 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13836389966,2026-12-31T12:18:29Z,verkauf,Castrop,2862,M'gladbach,,Felix,6278300,4648743,1629557,35.1,history_players_naeherung
 13836740558,2026-12-31T13:24:13Z,kauf,Nmecha,3069,Dortmund,Kai,,37163852,33505577,3658275,10.9,history_players_naeherung
 13837331489,2026-12-31T15:17:21Z,kauf,Sander,2560,M'gladbach,nico,,4856500,3880287,976213,25.2,history_players_naeherung
+13838037557,2026-12-31T17:39:31Z,verkauf,Condé,1745,Elversberg,,schwungzent,500000,500000,0,0.0,history_players_naeherung
+13838037881,2026-12-31T17:39:44Z,verkauf,Ben Seghir,11957,Leverkusen,,schwungzent,500000,500000,0,0.0,history_players_naeherung
