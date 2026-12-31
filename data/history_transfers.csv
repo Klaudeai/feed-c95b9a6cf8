@@ -1446,3 +1446,9 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13837331489,2026-12-31T15:17:21Z,kauf,Sander,2560,M'gladbach,nico,,4856500,3880287,976213,25.2,history_players_naeherung
 13838037557,2026-12-31T17:39:31Z,verkauf,Condé,1745,Elversberg,,schwungzent,500000,500000,0,0.0,history_players_naeherung
 13838037881,2026-12-31T17:39:44Z,verkauf,Ben Seghir,11957,Leverkusen,,schwungzent,500000,500000,0,0.0,history_players_naeherung
+13838484473,2026-12-31T19:09:35Z,verkauf,Omari,11752,Hamburg,,Aaron,2623645,3733545,-1109900,-29.7,history_players_naeherung
+13838484809,2026-12-31T19:09:39Z,verkauf,Vagnoman,2199,Stuttgart,,Aaron,6913576,8366060,-1452484,-17.4,history_players_naeherung
+13838484887,2026-12-31T19:09:42Z,verkauf,Gayret,14914,Paderborn,,Aaron,500000,500000,0,0.0,history_players_naeherung
+13838484959,2026-12-31T19:09:46Z,verkauf,Güther,13629,Union Berlin,,Aaron,500000,500000,0,0.0,history_players_naeherung
+13838485028,2026-12-31T19:09:50Z,verkauf,Irié,11007,Freiburg,,Aaron,2330904,3133133,-802229,-25.6,history_players_naeherung
+13838485112,2026-12-31T19:09:57Z,verkauf,Millgramm,12262,Paderborn,,Aaron,500000,500000,0,0.0,history_players_naeherung
