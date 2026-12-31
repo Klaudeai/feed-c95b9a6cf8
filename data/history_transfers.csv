@@ -1441,3 +1441,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13833046667,2026-12-31T02:05:36Z,kauf,Yamamoto,15196,Freiburg,Kai,,500010,500000,10,0.0,history_players_naeherung
 13835658413,2026-12-31T10:07:55Z,verkauf,Al Dakhil,9615,Stuttgart,,nico,500000,500000,0,0.0,history_players_naeherung
 13835679800,2026-12-31T10:11:18Z,verkauf,Undav,7158,Stuttgart,,nico,24044656,27373116,-3328460,-12.2,history_players_naeherung
+13836389966,2026-12-31T12:18:29Z,verkauf,Castrop,2862,M'gladbach,,Felix,6278300,4648743,1629557,35.1,history_players_naeherung
