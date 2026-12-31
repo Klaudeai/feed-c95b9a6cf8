@@ -1454,3 +1454,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13838485112,2026-12-31T19:09:57Z,verkauf,Millgramm,12262,Paderborn,,Aaron,500000,500000,0,0.0,history_players_naeherung
 13838779541,2026-12-31T20:09:43Z,kauf,Onyeka,7463,Elversberg,Felix,,12111119,9895208,2215911,22.4,history_players_naeherung
 13839233579,2026-12-31T21:40:04Z,kauf,Scally,2941,M'gladbach,Maurice,,9105591,9847867,-742276,-7.5,history_players_naeherung
+13839776273,2026-12-31T23:20:59Z,kauf,Führich,2172,Stuttgart,nico,,24858000,23389204,1468796,6.3,history_players_naeherung
