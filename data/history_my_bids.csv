@@ -144,5 +144,5 @@ player_id,player,team,position,bid_amount,market_value_at_bid,bid_vs_mv_pct,comp
 2275,Christoph Baumgartner,Leipzig,MF,21763338,19727448,10.3,1,2027-01-01T08:19:00+00:00,2026-12-31T01:01:34+00:00,2027-01-01T08:01:14+00:00,verloren,2027-01-01T08:20:00Z,22500000,nico,Kauf durch anderen Manager im Transfer-Archiv gefunden
 2560,Philipp Sander,M'gladbach,MF,4442787,4441674,0.0,1,2026-12-31T15:16:00+00:00,2026-12-31T01:01:34+00:00,2026-12-31T14:01:24+00:00,verloren,2026-12-31T15:17:21Z,4856500,nico,Kauf durch anderen Manager im Transfer-Archiv gefunden
 15196,Rihito Yamamoto,Freiburg,MF,500010,500000,0.0,1,2026-12-31T02:05:00+00:00,2026-12-31T01:01:34+00:00,2026-12-31T01:01:34+00:00,gewonnen,2026-12-31T02:05:36Z,500010,ich,eigener Kauf in squad.json gefunden
-7224,Lukeba Castello Jr.,Leipzig,ABW,22567003,21664728,4.2,1,2027-01-01T15:53:00+00:00,2027-01-01T15:31:07+00:00,2027-01-01T15:31:07+00:00,offen,,,,
-11255,Nikola Katic,Schalke,ABW,17298333,15897864,8.8,1,2027-01-01T20:41:00+00:00,2027-01-01T15:31:07+00:00,2027-01-01T15:31:07+00:00,offen,,,,
+11255,Nikola Katic,Schalke,ABW,17298333,15897864,8.8,1,2027-01-01T20:41:00+00:00,2027-01-01T15:31:07+00:00,2027-01-01T15:31:07+00:00,unklar,,,,"Gebot nicht mehr offen, noch kein passender Transfer gefunden"
+7224,Lukeba Castello Jr.,Leipzig,ABW,22567003,21664728,4.2,1,2027-01-01T15:53:00+00:00,2027-01-01T15:31:07+00:00,2027-01-01T15:31:07+00:00,gewonnen,2027-01-01T15:54:05Z,22567003,ich,eigener Kauf in squad.json gefunden
