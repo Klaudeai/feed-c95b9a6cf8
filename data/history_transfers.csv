@@ -1466,3 +1466,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13845288645,2027-01-01T15:56:08Z,verkauf,Yamamoto,15196,Freiburg,,Kai,500000,500000,0,0.0,history_players_naeherung
 13845515124,2027-01-01T16:39:00Z,kauf,Günther,3026,Elversberg,Aaron,,10500001,8486375,2013626,23.7,history_players_naeherung
 13846873290,2027-01-01T20:41:49Z,kauf,Katic,11255,Schalke,Kai,,17100683,14610911,2489772,17.0,history_players_naeherung
+13846997949,2027-01-01T21:03:13Z,verkauf,Stark,157,Bremen,,Kai,500000,500000,0,0.0,history_players_naeherung
