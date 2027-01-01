@@ -137,10 +137,10 @@ player_id,player,team,position,bid_amount,market_value_at_bid,bid_vs_mv_pct,comp
 2725,Sebastiaan Bornauw,Hamburg,ABW,11873659,11125190,6.7,1,2026-12-16T03:57:00+00:00,2026-12-15T21:01:16+00:00,2026-12-15T21:01:16+00:00,verloren,2026-12-16T03:57:52Z,17799999,Jonnhji,Kauf durch anderen Manager im Transfer-Archiv gefunden
 7745,Vladimír Coufal,Hoffenheim,ABW,28365585,23810241,19.1,1,2026-12-16T13:57:00+00:00,2026-12-15T21:01:16+00:00,2026-12-16T12:31:03+00:00,verloren,2026-12-16T13:58:09Z,41099999,Paul Block,Kauf durch anderen Manager im Transfer-Archiv gefunden
 2261,Florian Neuhaus,M'gladbach,MF,10000000,8707023,14.8,1,,2026-12-18T14:01:43+00:00,2026-12-18T14:01:43+00:00,gewonnen,2026-12-18T15:53:15Z,10000000,ich,eigener Kauf in squad.json gefunden
-60,Dominik Kohr,Mainz,ABW,3836533,3257698,17.8,1,2027-01-01T10:34:00+00:00,2026-12-30T12:01:23+00:00,2027-01-01T08:01:14+00:00,offen,,,,
+60,Dominik Kohr,Mainz,ABW,3836533,3257698,17.8,1,2027-01-01T10:34:00+00:00,2026-12-30T12:01:23+00:00,2027-01-01T08:31:08+00:00,offen,,,,
 3069,Felix Nmecha,Dortmund,MF,37163852,34741684,7.0,1,2026-12-31T13:23:00+00:00,2026-12-30T12:01:23+00:00,2026-12-31T02:31:10+00:00,gewonnen,2026-12-31T13:24:13Z,37163852,ich,eigener Kauf in squad.json gefunden
 12284,Keita Kosugi,Frankfurt,ABW,5437377,4549957,19.5,1,2027-01-01T07:53:00+00:00,2026-12-30T12:01:23+00:00,2026-12-31T15:31:21+00:00,verloren,2027-01-01T07:54:15Z,6150000,nico,Kauf durch anderen Manager im Transfer-Archiv gefunden
-1873,Gregor Kobel,Dortmund,TW,17438883,16654811,4.7,1,2027-01-01T09:49:00+00:00,2026-12-31T01:01:34+00:00,2027-01-01T08:01:14+00:00,offen,,,,
-2275,Christoph Baumgartner,Leipzig,MF,21763338,19727448,10.3,1,2027-01-01T08:19:00+00:00,2026-12-31T01:01:34+00:00,2027-01-01T08:01:14+00:00,offen,,,,
+1873,Gregor Kobel,Dortmund,TW,17438883,16654811,4.7,1,2027-01-01T09:49:00+00:00,2026-12-31T01:01:34+00:00,2027-01-01T08:31:08+00:00,offen,,,,
+2275,Christoph Baumgartner,Leipzig,MF,21763338,19727448,10.3,1,2027-01-01T08:19:00+00:00,2026-12-31T01:01:34+00:00,2027-01-01T08:01:14+00:00,verloren,2027-01-01T08:20:00Z,22500000,nico,Kauf durch anderen Manager im Transfer-Archiv gefunden
 2560,Philipp Sander,M'gladbach,MF,4442787,4441674,0.0,1,2026-12-31T15:16:00+00:00,2026-12-31T01:01:34+00:00,2026-12-31T14:01:24+00:00,verloren,2026-12-31T15:17:21Z,4856500,nico,Kauf durch anderen Manager im Transfer-Archiv gefunden
 15196,Rihito Yamamoto,Freiburg,MF,500010,500000,0.0,1,2026-12-31T02:05:00+00:00,2026-12-31T01:01:34+00:00,2026-12-31T01:01:34+00:00,gewonnen,2026-12-31T02:05:36Z,500010,ich,eigener Kauf in squad.json gefunden
