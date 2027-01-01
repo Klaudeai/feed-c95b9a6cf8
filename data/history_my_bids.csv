@@ -146,4 +146,4 @@ player_id,player,team,position,bid_amount,market_value_at_bid,bid_vs_mv_pct,comp
 15196,Rihito Yamamoto,Freiburg,MF,500010,500000,0.0,1,2026-12-31T02:05:00+00:00,2026-12-31T01:01:34+00:00,2026-12-31T01:01:34+00:00,gewonnen,2026-12-31T02:05:36Z,500010,ich,eigener Kauf in squad.json gefunden
 11255,Nikola Katic,Schalke,ABW,17100683,15897864,7.6,1,2027-01-01T20:41:00+00:00,2027-01-01T15:31:07+00:00,2027-01-01T17:01:41+00:00,gewonnen,2027-01-01T20:41:49Z,17100683,ich,eigener Kauf in squad.json gefunden
 7224,Lukeba Castello Jr.,Leipzig,ABW,22567003,21664728,4.2,1,2027-01-01T15:53:00+00:00,2027-01-01T15:31:07+00:00,2027-01-01T15:31:07+00:00,gewonnen,2027-01-01T15:54:05Z,22567003,ich,eigener Kauf in squad.json gefunden
-14300,Paul Okon-Engstler,Köln,MF,7633385,6876338,11.0,1,2027-01-02T16:14:00+00:00,2027-01-01T17:01:41+00:00,2027-01-01T17:01:41+00:00,unklar,,,,"Gebot nicht mehr offen, noch kein passender Transfer gefunden"
+14300,Paul Okon-Engstler,Köln,MF,7631282,7066457,8.0,1,2027-01-02T16:14:00+00:00,2027-01-01T17:01:41+00:00,2027-01-01T21:31:06+00:00,offen,,,,
