@@ -1457,3 +1457,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13839776273,2026-12-31T23:20:59Z,kauf,Führich,2172,Stuttgart,nico,,24858000,23389204,1468796,6.3,history_players_naeherung
 13842426668,2027-01-01T07:13:23Z,kauf,Rothe,3102,Union Berlin,nico,,7190009,5635750,1554259,27.6,history_players_naeherung
 13842622940,2027-01-01T07:54:15Z,kauf,Kosugi,12284,Frankfurt,nico,,6150000,2598884,3551116,136.6,history_players_naeherung
+13842758336,2027-01-01T08:20:00Z,kauf,Baumgartner,2275,Leipzig,nico,,22500000,17564564,4935436,28.1,history_players_naeherung
