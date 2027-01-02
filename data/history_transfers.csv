@@ -1469,3 +1469,4 @@ event_id,at,kind,player,player_id,team,buyer,seller,price,market_value_at_transf
 13846997949,2027-01-01T21:03:13Z,verkauf,Stark,157,Bremen,,Kai,500000,500000,0,0.0,history_players_naeherung
 13848652857,2027-01-02T00:59:47Z,kauf,Flekken,72,Leverkusen,nico,,13108080,10792559,2315521,21.5,history_players_naeherung
 13851454644,2027-01-02T09:43:31Z,verkauf,Sander,2560,M'gladbach,,nico,4547643,3880287,667356,17.2,history_players_naeherung
+13851773532,2027-01-02T10:34:59Z,kauf,Rohr,3284,Elversberg,Jonnhji,,17577999,16485578,1092421,6.6,history_players_naeherung
